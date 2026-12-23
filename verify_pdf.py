@@ -62,7 +62,7 @@ print('PASS: page boundaries, same-baseline check, embedded fonts, bridge IDs an
 
 # Test the rendered release as well as the source. Page breaks may vary by engine.
 compact=''.join(whole.split())
-assert 'Wecite144insubstantiveproseand65onlyintables,figuresornotes.' in compact
+assert 'wecite144insubstantiveproseand65onlyintables,figures,ornotes.' in compact.lower()
 assert '2026612027(APPT2026,LNCSvol.16693)1Recordtype' in compact
 assert 'Thesole2027entryistheLNCSvolumeforthe2026APPTsymposium[63]' in compact
 assert 'poster153664[38]' in compact and 'poster152812[81]' in compact
@@ -89,9 +89,9 @@ for page in doc.pages:
             links.add(str(action.get_object().get('/URI','')))
 horizon=re.findall(r'\\href\{([^}]+)\}',(root/'horizon_signals.tex').read_text(encoding='utf-8'))
 assert len(set(horizon))==13 and set(horizon)<=links, set(horizon)-links
-assert 'https://anonymous.4open.science/r/sok-llm-serving-artifacts-C58F/' in links
+assert 'https://anonymous.4open.science/r/sok-v9-3B2A/' in links
 assert 'https://doi.org/10.1007/978-3-030-25540-4_8' in links
-assert not any('github.com/' in link.lower() and 'sok-llm-serving-artifacts' in link.lower() for link in links)
+assert not any('github.com/' in link.lower() for link in links)
 assert len(doc.pages)==30
 print('PASS: 30 pages, 209 sequential references, 13 horizon links, abstract, tables, cross-references and agreement prose.')
 

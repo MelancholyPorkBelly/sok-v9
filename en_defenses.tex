@@ -7,7 +7,7 @@
 \toprule
 \thdr{Scope / Domain}&\thdr{Study and target}&\thdr{Reference and control}&\thdr{Protection evidence}&\thdr{Cost and unit}&\thdr{Residual exposure}\\
 \midrule
-LLM-native & User partitions~\cite{r14}, cache hits & Open sharing to per-user trees & 70B AUC at eight tokens fell from 0.995 to 0.499. At four tokens it fell to 0.365. & TTFT $+6.64$--$17.84\%$ (shared prefix), $+3.82$--$10.3\%$ (distinct) & Other queues, hardware and links can remain shared.\\
+LLM-native & User partitions~\cite{r14}, cache hits & Open sharing to per-user trees & 70B AUC at eight tokens fell from 0.995 to 0.499. At four tokens it fell to 0.365. & TTFT $+6.64$--$17.84\%$ (shared prefix), $+3.82$--$10.3\%$ (distinct) & Other queues, hardware, and links can remain shared.\\
 LLM-native&CacheSolidarity~\cite{r15}, cross-user hits&Strict per-user isolation to selective isolation&Enforces structural equivalence for entries meeting Theorem~4.1 conditions&Up to 70\% higher reuse and up to $\sim 30\%$ lower latency&Excludes first-entry hits and unflagged prefixes\\
 LLM-native&Embedding access~\cite{r12}, shared pages&Zero-copy loading disabled&Removes shared read-only physical page path on CPU host&Startup loading $+17\%$, multi-instance RAM $+32\%$&Steady-state per-request latency impact unmeasured\\
 Agent egress&Decoy requests~\cite{r42}, agent intent&No defense to five concurrent decoys&OBELS functional score fell 0.770 to 0.565; domain-type 0.735 to 0.590&Five extra agent queries per real prompt (bytes/delay separate)&Substantial residual behavioral similarity persists\\

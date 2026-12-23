@@ -88,7 +88,7 @@ for s in HORIZON_IDENTIFIERS:
     assert r'\href{'+url+'}{'+s+'}' in horizon_text
 intro=(ROOT/'en123.tex').read_text(encoding='utf-8')
 appendix=(ROOT/'en810.tex').read_text(encoding='utf-8')
-assert f'We cite {len(substantive_keys)} in substantive prose and {len(display_only)} only in tables, figures or notes.' in intro
+assert f'we cite {len(substantive_keys)} in substantive prose and {len(display_only)} only in tables, figures, or notes.' in intro.lower()
 assert f'{len(corpus)} archival records and {len(all_keys)} numbered references. Of these, {len(substantive_keys)} appear in prose and {len(display_only)} only in displays or notes.' in appendix
 assert 'We track 13 horizon signals' in intro and 'All 13 horizon signals' in appendix
 
@@ -96,7 +96,7 @@ with (ROOT/'p1_1_security_evidence_subset.csv').open(encoding='utf-8-sig',newlin
     security={r['cite_key'] for r in csv.DictReader(f)}
 assert len(security)==85 and security<=substantive_keys,security-substantive_keys
 assert len(substantive_keys-security)==59
-assert 'All 85 appear in prose.' in intro
+assert re.search(r'All 85\b[^.]*\bappear in prose\b', intro)
 
 # Membership in prose is a placement measure. It does not grade depth.
 with (ROOT/'citation_placement.csv').open('w',encoding='utf-8',newline='') as stream:

@@ -24,3 +24,5 @@ Run `python verify.py` with Python 3.10 or later. The script works on temporary 
 ## Deployment evidence
 
 Read [study prerequisites](study_prerequisites.csv) alongside Tables XXIV and XXV. The final set and Coder 2 each include eleven publications, with ten in common. The [sensitivity table](tier_sensitivity.csv) varies membership under one set of assumptions. [Horizon evidence](horizon_sensitivity.csv) remains outside all counts. [Outcome screening](prior_applicability.csv) concerns selected outcomes, independently of core membership. [Citation placement](citation_placement.csv) separates use in prose from display-only citations.
+
+Supplementary materials for review: https://anonymous.4open.science/r/sok-v9-3B2A/

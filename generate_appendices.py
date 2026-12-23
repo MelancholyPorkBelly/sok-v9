@@ -134,7 +134,7 @@ for i,(a,b) in enumerate(zip(cuts,cuts[1:]),1):
 \end{apptable}""")
     if i%2==0:
         parts.append(r"""\par\smallskip\footnotesize\noindent
-\textbf{Reading the bridge.} Core, adjacent and transfer are primary attack/audit scopes. A and D flag documented audit and defense contributions. C, E, H, N and P denote cache, execution, hardware, network and private inference. State requires shared state or batching. Host and GPU denote required co-residency. Persists means the path can survive tenant removal. Recovery and Class indicate content or class inference without established user attribution. Link requires supplied linkage. Unclear means attribution is unestablished. None means no matched prior. Uniform denotes the $1/116$ reference. A dash marks an unassessed or inapplicable field.\par\normalsize""")
+\textbf{Reading the bridge.} Core, adjacent, and transfer are primary attack/audit scopes. A and D flag documented audit and defense contributions. C, E, H, N, and P denote cache, execution, hardware, network, and private inference. State requires shared state or batching. Host and GPU denote required co-residency. Persists means the path can survive tenant removal. Recovery and Class indicate content or class inference without established user attribution. Link requires supplied linkage. Unclear means attribution is unestablished. None means no matched prior. Uniform denotes the $1/116$ reference. A dash marks an unassessed or inapplicable field.\par\normalsize""")
 BRIDGE_OUT.write_text('\n'.join(parts)+'\n',encoding='utf-8')
 print(f'Generated {len(rows)} records, {len(security)} security rows, 4 bridge tables')
 
