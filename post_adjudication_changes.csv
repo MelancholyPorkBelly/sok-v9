@@ -1,0 +1,7 @@
+﻿source_key,field,original,revised,basis
+r173,role_in_sok,survey/SoK,attack/audit,"CCS 2014, pp. 263-274; PDF pp. 5-7, 9-10"
+r173,scope_class,Survey / systematization context,Transferred Non-LLM Primitive,"CCS 2014, pp. 263-274; PDF pp. 5-7, 9-10"
+r173,counterfactual_verdict,Not assessed (survey/SoK),Survives Dedicated Physical Host,"CCS 2014, pp. 263-274; PDF pp. 5-7, 9-10"
+r173,attribution_status,Not assessed (background record),Not established in source record,"CCS 2014, pp. 263-274; PDF pp. 5-7, 9-10"
+r173,prior_baseline_status,Not assessed (background record),No matched prior-only baseline reported in source record,"CCS 2014, pp. 263-274; PDF pp. 5-7, 9-10"
+r173,observer_tier,A1/A4,A4,"CCS 2014, pp. 263-274; PDF pp. 5-7, 9-10"

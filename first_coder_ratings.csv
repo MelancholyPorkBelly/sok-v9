@@ -1,0 +1,211 @@
+﻿cite_key,role_in_sok,scope_class,counterfactual_verdict,attribution_status,prior_baseline_status,observer_tier
+r1,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),not specified
+r2,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),not specified
+r3,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),not specified
+r4,attack/audit,Core LLM-Serving Indirect Side Channel,Survives Dedicated Physical Host,Not established in source record,No matched prior-only baseline reported in source record,A4
+r5,attack/audit,Core LLM-Serving Indirect Side Channel,Requires Shared Host or Accelerator,Illness-class inference from expert-load traces; no whole-response recovery or concurrent-user attribution established,Uniform random prior 1/116 = 0.8621%; no matched class-frequency or template-aware baseline reported,A2
+r6,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),not specified
+r7,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),not specified
+r8,attack/audit,Core LLM-Serving Indirect Side Channel,Requires Cross-Tenant State or Batch Sharing,Content recovery reported; open-population user attribution untested,No matched prior-only baseline reported in source record,A1
+r9,attack/audit,Core LLM-Serving Indirect Side Channel,Requires Cross-Tenant State or Batch Sharing,Not established in source record,No matched prior-only baseline reported in source record,A1
+r10,attack/audit,Core LLM-Serving Indirect Side Channel,Survives Dedicated Physical Host,Not established in source record,No matched prior-only baseline reported in source record,A4
+r11,attack/audit,Core LLM-Serving Indirect Side Channel,Survives Dedicated Physical Host,Not established in source record,No matched prior-only baseline reported in source record,A3
+r12,attack/audit,Core LLM-Serving Indirect Side Channel,Requires Shared Host / Dedicated Accelerator,Content recovery reported; user attribution requires separate evidence,No matched prior-only baseline reported in source record,A2
+r13,attack/audit,Core LLM-Serving Indirect Side Channel,Requires Shared Accelerator,Not established in source record,No matched prior-only baseline reported in source record,A2
+r14,defense,Defense / mitigation context,Not applicable (defense evaluation),Not applicable (defense study),Not applicable (defense study),A1
+r15,defense,Defense / mitigation context,Not applicable (defense evaluation),Not applicable (defense study),Not applicable (defense study),A1
+r16,defense,Defense / mitigation context,Not applicable (defense evaluation),Not applicable (defense study),Not applicable (defense study),A4
+r17,defense,Defense / mitigation context,Not applicable (defense evaluation),Not applicable (defense study),Not applicable (defense study),A4
+r18,survey/SoK,Survey / systematization context,Not assessed (survey/SoK),Not assessed (background record),Not assessed (background record),not specified
+r19,survey/SoK,Survey / systematization context,Not assessed (survey/SoK),Not assessed (background record),Not assessed (background record),A1/A4
+r20,survey/SoK,Survey / systematization context,Not assessed (survey/SoK),Not assessed (background record),Not assessed (background record),not specified
+r21,survey/SoK,Survey / systematization context,Not assessed (survey/SoK),Not assessed (background record),Not assessed (background record),A2/A3
+r22,survey/SoK,Survey / systematization context,Not assessed (survey/SoK),Not assessed (background record),Not assessed (background record),not specified
+r23,benchmark/evaluation,Benchmark / evaluation context,Not assessed (benchmark/metric),Not applicable (benchmark/metric),Not applicable (benchmark/metric),A2/A3
+r24,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),A2/A3
+r25,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),not specified
+r26,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),not specified
+r28,benchmark/evaluation,Benchmark / evaluation context,Not assessed (benchmark/metric),Not applicable (benchmark/metric),Not applicable (benchmark/metric),A4
+r29,benchmark/evaluation,Benchmark / evaluation context,Not assessed (benchmark/metric),Not applicable (benchmark/metric),Not applicable (benchmark/metric),A4
+r30,attack/audit,Adjacent LLM Security Threat,Deployment-Dependent,Not established in source record,No matched prior-only baseline reported in source record,A3
+r31,attack/audit,Adjacent LLM Security Threat,Deployment-Dependent,Content recovery reported; user attribution requires separate evidence,No matched prior-only baseline reported in source record,A3
+r32,attack/audit,Adjacent LLM Security Threat,Deployment-Dependent,Content recovery reported; user attribution requires separate evidence,No matched prior-only baseline reported in source record,A3
+r33,attack/audit,Adjacent LLM Security Threat,Deployment-Dependent,Not established in source record,No matched prior-only baseline reported in source record,A2
+r34,attack/audit,Adjacent LLM Security Threat,Deployment-Dependent,Not established in source record,No matched prior-only baseline reported in source record,A3
+r35,attack/audit,Adjacent LLM Security Threat,Requires Cross-Tenant State or Batch Sharing,Not established in source record,No matched prior-only baseline reported in source record,A1
+r36,attack/audit,Adjacent LLM Security Threat,Requires Cross-Tenant State or Batch Sharing,Not established in source record,No matched prior-only baseline reported in source record,A1
+r37,attack/audit,Adjacent LLM Security Threat,Requires Cross-Tenant State or Batch Sharing,Not established in source record,No matched prior-only baseline reported in source record,A1
+r38,attack/audit,Adjacent LLM Security Threat,Requires Cross-Tenant State or Batch Sharing,Content recovery reported; user attribution requires separate evidence,No matched prior-only baseline reported in source record,A2
+r39,attack/audit,Adjacent LLM Security Threat,Survives Dedicated Physical Host,Not established in source record,No matched prior-only baseline reported in source record,A1
+r40,attack/audit,Transferred Non-LLM Primitive,Survives Dedicated Physical Host,Content recovery reported; user attribution requires separate evidence,No matched prior-only baseline reported in source record,Physical EM
+r41,attack/audit,Transferred Non-LLM Primitive,Requires Shared Accelerator,Not established in source record,No matched prior-only baseline reported in source record,A2
+r42,attack/audit,Core LLM-Serving Indirect Side Channel,Survives Dedicated Physical Host,Cross-session trait inference requires supplied session linkage; shared-gateway attribution untested,No matched prior-only baseline reported in source record,A4
+r43,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),not specified
+r44,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),not specified
+r45,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),not specified
+r46,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),not specified
+r47,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),not specified
+r48,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),A1/A4
+r49,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),not specified
+r50,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),A1/A4; A2/A3
+r51,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),not specified
+r52,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),A2/A3
+r53,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),not specified
+r54,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),not specified
+r55,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),not specified
+r56,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),not specified
+r57,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),not specified
+r58,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),not specified
+r59,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),not specified
+r60,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),not specified
+r61,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),not specified
+r62,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),A1/A4
+r63,attack/audit,Core LLM-Serving Indirect Side Channel,Requires Cross-Tenant State or Batch Sharing,Content recovery reported; user attribution requires separate evidence,No matched prior-only baseline reported in source record,A1
+r65,attack/audit,Core LLM-Serving Indirect Side Channel,Requires Cross-Tenant State or Batch Sharing,Content recovery reported; user attribution requires separate evidence,No matched prior-only baseline reported in source record,A1
+r66,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),not specified
+r67,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),not specified
+r68,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),not specified
+r69,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),not specified
+r70,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),not specified
+r71,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),not specified
+r72,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),A1/A4
+r73,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),not specified
+r74,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),not specified
+r75,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),not specified
+r76,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),not specified
+r77,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),not specified
+r78,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),not specified
+r79,attack/audit,Transferred Non-LLM Primitive,Requires Cross-Tenant State or Batch Sharing,Not established in source record,No matched prior-only baseline reported in source record,A1
+r80,defense,Defense / mitigation context,Not applicable (defense evaluation),Not applicable (defense study),Not applicable (defense study),A1
+r81,defense,Defense / mitigation context,Not applicable (defense evaluation),Not applicable (defense study),Not applicable (defense study),A1
+r82,attack/audit,Adjacent LLM Security Threat,Deployment-Dependent,Not established in source record,No matched prior-only baseline reported in source record,A1
+r83,defense,Defense / mitigation context,Not applicable (defense evaluation),Not applicable (defense study),Not applicable (defense study),A1
+r84,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),not specified
+r85,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),A1/A4
+r86,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),not specified
+r87,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),not specified
+r88,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),not specified
+r89,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),not specified
+r90,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),not specified
+r91,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),A1/A4
+r92,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),not specified
+r93,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),not specified
+r94,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),not specified
+r95,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),not specified
+r96,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),not specified
+r97,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),A1/A4
+r98,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),not specified
+r99,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),A2/A3
+r100,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),not specified
+r101,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),A2/A3
+r102,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),A2/A3
+r103,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),A1/A4
+r104,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),not specified
+r105,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),A1/A4
+r106,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),not specified
+r107,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),not specified
+r108,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),not specified
+r109,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),A2/A3
+r110,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),not specified
+r111,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),A1/A4
+r112,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),not specified
+r113,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),A2/A3
+r114,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),not specified
+r115,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),not specified
+r116,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),not specified
+r117,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),not specified
+r118,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),not specified
+r119,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),not specified
+r120,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),A2/A3
+r121,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),not specified
+r122,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),not specified
+r123,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),not specified
+r124,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),not specified
+r125,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),not specified
+r126,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),not specified
+r127,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),not specified
+r128,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),not specified
+r129,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),not specified
+r130,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),not specified
+r131,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),not specified
+r132,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),not specified
+r133,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),not specified
+r134,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),not specified
+r135,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),not specified
+r136,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),not specified
+r137,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),not specified
+r138,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),not specified
+r139,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),not specified
+r140,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),not specified
+r141,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),not specified
+r142,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),not specified
+r143,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),not specified
+r144,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),not specified
+r145,benchmark/evaluation,Benchmark / evaluation context,Not assessed (benchmark/metric),Not applicable (benchmark/metric),Not applicable (benchmark/metric),A1
+r146,benchmark/evaluation,Benchmark / evaluation context,Not assessed (benchmark/metric),Not applicable (benchmark/metric),Not applicable (benchmark/metric),A1
+r147,defense,Defense / mitigation context,Not applicable (defense evaluation),Not applicable (defense study),Not applicable (defense study),A4
+r148,attack/audit,Transferred Non-LLM Primitive,Requires Shared Accelerator,Not established in source record,No matched prior-only baseline reported in source record,A2
+r149,benchmark/evaluation,Benchmark / evaluation context,Not assessed (benchmark/metric),Not applicable (benchmark/metric),Not applicable (benchmark/metric),A2/A3
+r150,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),A2/A3
+r151,defense,Defense / mitigation context,Not applicable (defense evaluation),Not applicable (defense study),Not applicable (defense study),A2/A3
+r152,benchmark/evaluation,Benchmark / evaluation context,Not assessed (benchmark/metric),Not applicable (benchmark/metric),Not applicable (benchmark/metric),A2/A3
+r153,defense,Defense / mitigation context,Not applicable (defense evaluation),Not applicable (defense study),Not applicable (defense study),A3
+r154,defense,Defense / mitigation context,Not applicable (defense evaluation),Not applicable (defense study),Not applicable (defense study),A3
+r155,survey/SoK,Survey / systematization context,Not assessed (survey/SoK),Not assessed (background record),Not assessed (background record),A2/A3
+r156,defense,Defense / mitigation context,Not applicable (defense evaluation),Not applicable (defense study),Not applicable (defense study),A3
+r157,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),A1/A4; A2/A3
+r158,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),A2/A3
+r159,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),A2/A3
+r160,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),A1/A4; A2/A3
+r161,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),A1/A4; A2/A3
+r162,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),A2/A3
+r163,attack/audit,Transferred Non-LLM Primitive,Requires Shared Accelerator,Not established in source record,No matched prior-only baseline reported in source record,A2
+r164,attack/audit,Transferred Non-LLM Primitive,Requires Shared Accelerator,Not established in source record,No matched prior-only baseline reported in source record,A2
+r165,attack/audit,Transferred Non-LLM Primitive,Requires Shared Accelerator,Not established in source record,No matched prior-only baseline reported in source record,A2
+r166,attack/audit,Transferred Non-LLM Primitive,Requires Shared Accelerator,Content recovery reported; user attribution requires separate evidence,No matched prior-only baseline reported in source record,A2
+r167,attack/audit,Transferred Non-LLM Primitive,Survives Dedicated Physical Host,Not established in source record,No matched prior-only baseline reported in source record,A4
+r168,attack/audit,Transferred Non-LLM Primitive,Survives Dedicated Physical Host,Content recovery reported; user attribution requires separate evidence,No matched prior-only baseline reported in source record,A4
+r169,attack/audit,Transferred Non-LLM Primitive,Survives Dedicated Physical Host,Not established in source record,No matched prior-only baseline reported in source record,A4
+r170,attack/audit,Transferred Non-LLM Primitive,Survives Dedicated Physical Host,Not established in source record,No matched prior-only baseline reported in source record,A4
+r171,attack/audit,Transferred Non-LLM Primitive,Survives Dedicated Physical Host,Not established in source record,No matched prior-only baseline reported in source record,A4
+r172,attack/audit,Transferred Non-LLM Primitive,Survives Dedicated Physical Host,Not established in source record,No matched prior-only baseline reported in source record,A4
+r173,survey/SoK,Survey / systematization context,Not assessed (survey/SoK),Not assessed (background record),Not assessed (background record),A1/A4
+r174,attack/audit,Transferred Non-LLM Primitive,Survives Dedicated Physical Host,Not established in source record,No matched prior-only baseline reported in source record,A4
+r175,attack/audit,Transferred Non-LLM Primitive,Survives Dedicated Physical Host,Not established in source record,No matched prior-only baseline reported in source record,A1
+r176,defense,Defense / mitigation context,Not applicable (defense evaluation),Not applicable (defense study),Not applicable (defense study),A4
+r177,mechanism/performance,Mechanism / performance context,Not assessed (mechanism/background),Not assessed (background record),Not assessed (background record),A1/A4
+r178,defense,Defense / mitigation context,Not applicable (defense evaluation),Not applicable (defense study),Not applicable (defense study),A2/A3
+r179,defense,Defense / mitigation context,Not applicable (defense evaluation),Not applicable (defense study),Not applicable (defense study),A2/A3
+r180,defense,Defense / mitigation context,Not applicable (defense evaluation),Not applicable (defense study),Not applicable (defense study),A2/A3
+r181,defense,Defense / mitigation context,Not applicable (defense evaluation),Not applicable (defense study),Not applicable (defense study),A2/A3
+r182,defense,Defense / mitigation context,Not applicable (defense evaluation),Not applicable (defense study),Not applicable (defense study),A2/A3
+r183,defense,Defense / mitigation context,Not applicable (defense evaluation),Not applicable (defense study),Not applicable (defense study),A2/A3
+r184,defense,Defense / mitigation context,Not applicable (defense evaluation),Not applicable (defense study),Not applicable (defense study),A2/A3
+r185,defense,Defense / mitigation context,Not applicable (defense evaluation),Not applicable (defense study),Not applicable (defense study),A2/A3
+r186,defense,Defense / mitigation context,Not applicable (defense evaluation),Not applicable (defense study),Not applicable (defense study),A2/A3
+r187,defense,Defense / mitigation context,Not applicable (defense evaluation),Not applicable (defense study),Not applicable (defense study),A2/A3
+r188,defense,Defense / mitigation context,Not applicable (defense evaluation),Not applicable (defense study),Not applicable (defense study),A2
+r189,defense,Defense / mitigation context,Not applicable (defense evaluation),Not applicable (defense study),Not applicable (defense study),A2
+r190,defense,Defense / mitigation context,Not applicable (defense evaluation),Not applicable (defense study),Not applicable (defense study),A4
+r191,benchmark/evaluation,Benchmark / evaluation context,Not assessed (benchmark/metric),Not applicable (benchmark/metric),Not applicable (benchmark/metric),A4
+r192,benchmark/evaluation,Benchmark / evaluation context,Not assessed (benchmark/metric),Not applicable (benchmark/metric),Not applicable (benchmark/metric),A4
+r193,defense,Defense / mitigation context,Not applicable (defense evaluation),Not applicable (defense study),Not applicable (defense study),A4
+r194,defense,Defense / mitigation context,Not applicable (defense evaluation),Not applicable (defense study),Not applicable (defense study),A4
+r195,defense,Defense / mitigation context,Not applicable (defense evaluation),Not applicable (defense study),Not applicable (defense study),A4
+r196,defense,Defense / mitigation context,Not applicable (defense evaluation),Not applicable (defense study),Not applicable (defense study),A4
+r197,defense,Defense / mitigation context,Not applicable (defense evaluation),Not applicable (defense study),Not applicable (defense study),A4
+r198,defense,Defense / mitigation context,Not applicable (defense evaluation),Not applicable (defense study),Not applicable (defense study),A4
+r199,defense,Defense / mitigation context,Not applicable (defense evaluation),Not applicable (defense study),Not applicable (defense study),A4
+r200,defense,Defense / mitigation context,Not applicable (defense evaluation),Not applicable (defense study),Not applicable (defense study),A4
+r201,defense,Defense / mitigation context,Not applicable (defense evaluation),Not applicable (defense study),Not applicable (defense study),A4
+r202,defense,Defense / mitigation context,Not applicable (defense evaluation),Not applicable (defense study),Not applicable (defense study),A4
+r203,defense,Defense / mitigation context,Not applicable (defense evaluation),Not applicable (defense study),Not applicable (defense study),A4
+r204,defense,Defense / mitigation context,Not applicable (defense evaluation),Not applicable (defense study),Not applicable (defense study),A4
+r205,defense,Defense / mitigation context,Not applicable (defense evaluation),Not applicable (defense study),Not applicable (defense study),A3
+r206,defense,Defense / mitigation context,Not applicable (defense evaluation),Not applicable (defense study),Not applicable (defense study),A3
+r207,defense,Defense / mitigation context,Not applicable (defense evaluation),Not applicable (defense study),Not applicable (defense study),A3
+r208,defense,Defense / mitigation context,Not applicable (defense evaluation),Not applicable (defense study),Not applicable (defense study),A3
+r209,defense,Defense / mitigation context,Not applicable (defense evaluation),Not applicable (defense study),Not applicable (defense study),A3
+r210,defense,Defense / mitigation context,Not applicable (defense evaluation),Not applicable (defense study),Not applicable (defense study),A3
+r211,benchmark/evaluation,Benchmark / evaluation context,Not assessed (benchmark/metric),Not applicable (benchmark/metric),Not applicable (benchmark/metric),A2/A3
+r212,benchmark/evaluation,Benchmark / evaluation context,Not assessed (benchmark/metric),Not applicable (benchmark/metric),Not applicable (benchmark/metric),A4

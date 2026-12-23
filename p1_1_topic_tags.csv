@@ -1,0 +1,210 @@
+﻿matrix_id,manuscript_ref,cite_key,title,domain_topics,topic_count,evidence_role,scope_class,includes_defense,includes_attack_audit
+012,1,r1,Efficient Memory Management for Large Language Model Serving with PagedAttention,State reuse and caching; Scheduling and input-dependent execution,2,mechanism/performance,Mechanism / performance context,,
+013,2,r2,SGLang: Efficient Execution of Structured Language Model Programs,State reuse and caching,1,mechanism/performance,Mechanism / performance context,,
+036,3,r3,Orca: A Distributed Serving System for Transformer-Based Generative Models,Scheduling and input-dependent execution,1,mechanism/performance,Mechanism / performance context,,
+004,4,r4,What Was Your Prompt? A Remote Keylogging Attack on AI Assistants,Network and streaming delivery,1,attack/audit,Core LLM-Serving Indirect Side Channel,,true
+007,5,r5,MoEcho: Exploiting Side-Channel Attacks to Compromise User Privacy in Mixture-of-Experts LLMs,Scheduling and input-dependent execution; Hardware and isolation boundaries,2,attack/audit,Core LLM-Serving Indirect Side Channel,,true
+059,6,r6,Fast Inference from Transformers via Speculative Decoding,Scheduling and input-dependent execution,1,mechanism/performance,Mechanism / performance context,,
+037,7,r7,Taming Throughput-Latency Tradeoff in LLM Inference with Sarathi-Serve,Scheduling and input-dependent execution,1,mechanism/performance,Mechanism / performance context,,
+001,8,r8,I Know What You Asked: Prompt Leakage via KV-Cache Sharing in Multi-Tenant LLM Serving,State reuse and caching,1,attack/audit,Core LLM-Serving Indirect Side Channel,,true
+002,9,r9,Auditing Prompt Caching in Language Model APIs,State reuse and caching,1,attack/audit,Core LLM-Serving Indirect Side Channel,,true
+005,10,r10,From Length to Content: Token-Length Side-Channel Attacks on LLM API Merged Outputs,Network and streaming delivery,1,attack/audit,Core LLM-Serving Indirect Side Channel,,true
+009,11,r11,TDXRay: Microarchitectural Side-Channel Analysis of Intel TDX for Real-World Workloads,Hardware and isolation boundaries,1,attack/audit,Core LLM-Serving Indirect Side Channel,,true
+092,12,r12,I Know What You Said: Unveiling Hardware Cache Side-Channels in Local Large Language Model Inference,Hardware and isolation boundaries,1,attack/audit,Core LLM-Serving Indirect Side Channel,,true
+139,13,r13,Behind Bars: A Side-Channel Attack on NVIDIA MIG Cache Partitioning Using Memory Barriers,Hardware and isolation boundaries,1,attack/audit,Core LLM-Serving Indirect Side Channel,,true
+010,14,r14,Cache Partitioning for Mitigating Timing Side-Channel Attacks in LLM Serving Systems,State reuse and caching,1,defense,Defense / mitigation context,true,
+006,15,r15,CacheSolidarity: Preventing Prefix Caching Side Channels in Multi-Tenant LLM Serving Systems,State reuse and caching,1,defense,Defense / mitigation context,true,
+099,16,r16,NetShaper: A Differentially Private Network Side-Channel Mitigation System,Network and streaming delivery,1,defense,Defense / mitigation context,true,
+100,17,r17,Pacer: Comprehensive Network Side-Channel Mitigation in the Cloud,Network and streaming delivery,1,defense,Defense / mitigation context,true,
+089,18,r18,Privacy Side Channels in Machine Learning Systems,Methodology and cross-cutting scope,1,survey/SoK,Survey / systematization context,,
+107,19,r19,SoK: A Critical Evaluation of Efficient Website Fingerprinting Defenses,Network and streaming delivery; Methodology and cross-cutting scope,2,survey/SoK,Survey / systematization context,,
+207,20,r20,SoK: Software-Controlled Side Channels in LLM Inference,Methodology and cross-cutting scope,1,survey/SoK,Survey / systematization context,,
+125,21,r21,SoK: Analysis of Accelerator TEE Designs,Hardware and isolation boundaries; Methodology and cross-cutting scope,2,survey/SoK,Survey / systematization context,,
+152,22,r22,SoK: Private Transformer-based Model Inference,Cryptographic and private inference; Methodology and cross-cutting scope,2,survey/SoK,Survey / systematization context,,
+158,23,r23,Practice Makes (Im)Perfect: A Look Back at Benchmarking Practices for Microarchitectural Side-Channel Attacks,Hardware and isolation boundaries; Methodology and cross-cutting scope,2,benchmark/evaluation,Benchmark / evaluation context,,
+017,24,r24,Preble: Efficient Distributed Prompt Scheduling for LLM Serving,State reuse and caching; Scheduling and input-dependent execution,2,mechanism/performance,Mechanism / performance context,,
+048,25,r25,DistServe: Disaggregating Prefill and Decoding for Goodput-optimized Large Language Model Serving,Scheduling and input-dependent execution,1,mechanism/performance,Mechanism / performance context,,
+050,26,r26,Mooncake: Trading More Storage for Less Computation — A KVCache-centric Architecture for Serving LLM Chatbot,State reuse and caching; Scheduling and input-dependent execution,2,mechanism/performance,Mechanism / performance context,,
+108,27,r28,Measuring Information Leakage in Website Fingerprinting Attacks and Defenses,Network and streaming delivery; Methodology and cross-cutting scope,2,benchmark/evaluation,Benchmark / evaluation context,,
+157,28,r29,With Great Power Come Great Side Channels: Statistical Timing Side-Channel Analyses with Bounded Type-1 Errors,Methodology and cross-cutting scope,1,benchmark/evaluation,Benchmark / evaluation context,,
+090,29,r30,Shadow in the Cache: Unveiling and Mitigating Privacy Risks of KV-cache in LLM Inference,State reuse and caching,1,attack/audit,Adjacent LLM Security Threat,true,true
+208,30,r31,Prompt Inference Attack on Distributed Large Language Model Inference Frameworks,Scheduling and input-dependent execution,1,attack/audit,Adjacent LLM Security Threat,,true
+144,31,r32,Depth Gives a False Sense of Privacy: LLM Internal States Inversion,Scheduling and input-dependent execution,1,attack/audit,Adjacent LLM Security Threat,,true
+145,32,r33,Game of Arrows: On the (In-)Security of Weight Obfuscation for On-Device TEE-Shielded LLM Partition Algorithms,Hardware and isolation boundaries,1,attack/audit,Adjacent LLM Security Threat,,true
+146,33,r34,On the (In-)Security of the Shuffling Defense in the Transformer Secure Inference,Scheduling and input-dependent execution,1,attack/audit,Adjacent LLM Security Threat,,true
+087,34,r35,When Cache Poisoning Meets LLM Systems: Semantic Cache Poisoning and Its Countermeasures,State reuse and caching,1,attack/audit,Adjacent LLM Security Threat,,true
+091,35,r36,From Similarity to Vulnerability: Key Collision Attack on LLM Semantic Caching,State reuse and caching,1,attack/audit,Adjacent LLM Security Threat,,true
+142,36,r37,HijackKV: New Threat in Position-Independent KV Cache Reuse,State reuse and caching,1,attack/audit,Adjacent LLM Security Threat,,true
+088,37,r38,Architectural Backdoors for Within-Batch Data Stealing and Model Inference Manipulation,Scheduling and input-dependent execution,1,attack/audit,Adjacent LLM Security Threat,,true
+098,38,r39,Fingerprinting Inference Systems of Large Language Models,Scheduling and input-dependent execution,1,attack/audit,Adjacent LLM Security Threat,,true
+149,39,r40,Peering Inside the Black-Box: Long-Range and Scalable Model Architecture Snooping via GPU Electromagnetic Side-Channel,Hardware and isolation boundaries,1,attack/audit,Transferred Non-LLM Primitive,,true
+141,40,r41,NVBleed: Covert and Side-Channel Attacks on NVIDIA Multi-GPU Interconnect,Hardware and isolation boundaries,1,attack/audit,Transferred Non-LLM Primitive,,true
+097,41,r42,Network-Level Prompt and Trait Leakage in Local Research Agents,Network and streaming delivery,1,attack/audit,Core LLM-Serving Indirect Side Channel,,true
+014,42,r43,Prompt Cache: Modular Attention Reuse for Low-Latency Inference,State reuse and caching,1,mechanism/performance,Mechanism / performance context,,
+015,43,r44,RelayAttention for Efficient Large Language Model Serving with Long System Prompts,State reuse and caching,1,mechanism/performance,Mechanism / performance context,,
+016,44,r45,ChunkAttention: Efficient Self-Attention with Prefix-Aware KV Cache and Two-Phase Partition,State reuse and caching,1,mechanism/performance,Mechanism / performance context,,
+019,45,r46,BatchLLM: Optimizing Large Batched LLM Inference with Global Prefix Sharing and Throughput-oriented Token Batching,State reuse and caching; Scheduling and input-dependent execution,2,mechanism/performance,Mechanism / performance context,,
+018,46,r47,Marconi: Prefix Caching for the Era of Hybrid LLMs,State reuse and caching,1,mechanism/performance,Mechanism / performance context,,
+047,47,r48,Oneiros: KV Cache Optimization through Parameter Remapping for Multi-tenant LLM Serving,State reuse and caching,1,mechanism/performance,Mechanism / performance context,,
+027,48,r49,Strata: Hierarchical Context Caching for Long Context Language Model Serving,State reuse and caching,1,mechanism/performance,Mechanism / performance context,,
+025,49,r50,CacheGen: KV Cache Compression and Streaming for Fast Large Language Model Serving,State reuse and caching,1,mechanism/performance,Mechanism / performance context,,
+172,50,r51,ECHO: Efficient KV Cache Offloading with Lossless Prefetching for Serving Native Sparse Attention LLMs,State reuse and caching,1,mechanism/performance,Mechanism / performance context,,
+173,51,r52,"No Buffer, No Bottleneck: Efficient Zero-Copy KV Cache Offloading for Long-Context LLMs",State reuse and caching,1,mechanism/performance,Mechanism / performance context,,
+026,52,r53,DroidSpeak: KV Cache Sharing Across Fine-tuned Model Variants,State reuse and caching,1,mechanism/performance,Mechanism / performance context,,
+028,53,r54,KVFlow: Efficient Prefix Caching for Accelerating LLM-Based Multi-Agent Workflows,State reuse and caching,1,mechanism/performance,Mechanism / performance context,,
+167,54,r55,InfiniGen: Efficient Generative Inference of Large Language Models with Dynamic KV Cache Management,State reuse and caching,1,mechanism/performance,Mechanism / performance context,,
+168,55,r56,H2O: Heavy-Hitter Oracle for Efficient Generative Inference of Large Language Models,State reuse and caching,1,mechanism/performance,Mechanism / performance context,,
+169,56,r57,SnapKV: LLM Knows What You are Looking for Before Generation,State reuse and caching,1,mechanism/performance,Mechanism / performance context,,
+170,57,r58,NACL: A General and Effective KV Cache Eviction Framework for LLM at Inference Time,State reuse and caching,1,mechanism/performance,Mechanism / performance context,,
+171,58,r59,Layer-Condensed KV Cache for Efficient Inference of Large Language Models,State reuse and caching,1,mechanism/performance,Mechanism / performance context,,
+179,59,r60,Rethinking Key-Value Cache Compression Techniques for Large Language Model Serving,State reuse and caching,1,mechanism/performance,Mechanism / performance context,,
+020,60,r61,Stateful Large Language Model Serving with Pensieve,State reuse and caching,1,mechanism/performance,Mechanism / performance context,,
+021,61,r62,Cost-Efficient Large Language Model Serving for Multi-turn Conversations with CachedAttention,State reuse and caching,1,mechanism/performance,Mechanism / performance context,,
+209,62,r63,The Early Bird Catches the Leak: Unveiling Timing Side Channels in LLM Serving Systems,State reuse and caching,1,attack/audit,Core LLM-Serving Indirect Side Channel,,true
+003,63,r65,InputSnatch: Stealing Input in LLM Services via Cache-Sharing Timing Side-Channel Attacks,State reuse and caching,1,attack/audit,Core LLM-Serving Indirect Side Channel,,true
+022,64,r66,CacheBlend: Fast Large Language Model Serving for RAG with Cached Knowledge Fusion,State reuse and caching,1,mechanism/performance,Mechanism / performance context,,
+023,65,r67,EPIC: Efficient Position-Independent Caching for Serving Large Language Models,State reuse and caching,1,mechanism/performance,Mechanism / performance context,,
+024,66,r68,KVLink: Accelerating Large Language Models via Efficient KV Cache Reuse,State reuse and caching,1,mechanism/performance,Mechanism / performance context,,
+174,67,r69,TurboRAG: Accelerating Retrieval-Augmented Generation with Precomputed KV Caches for Chunked Text,State reuse and caching,1,mechanism/performance,Mechanism / performance context,,
+175,68,r70,SpecCache: Speculative KV Cache Reuse for Efficient RAG Serving,State reuse and caching,1,mechanism/performance,Mechanism / performance context,,
+177,69,r71,AdapShot: Adaptive Many-Shot In-Context Learning with Semantic-Aware KV Cache Reuse,State reuse and caching,1,mechanism/performance,Mechanism / performance context,,
+178,70,r72,"Cortex: Achieving Low-Latency, Cost-Efficient Remote Data Access For LLM via Semantic-Aware Knowledge Caching",State reuse and caching,1,mechanism/performance,Mechanism / performance context,,
+176,71,r73,When KV Cache Reuse Fails in Multi-Agent Systems: Cross-Candidate Interaction is Crucial for LLM Judges,State reuse and caching,1,mechanism/performance,Mechanism / performance context,,
+030,72,r74,SCALM: Towards Semantic Caching for Automated Chat Services with Large Language Models,State reuse and caching,1,mechanism/performance,Mechanism / performance context,,
+032,73,r75,Semantic Caching for Low-Cost LLM Serving: From Offline Learning to Online Adaptation,State reuse and caching,1,mechanism/performance,Mechanism / performance context,,
+206,74,r76,Continuous Semantic Caching for Low-Cost LLM Serving,State reuse and caching,1,mechanism/performance,Mechanism / performance context,,
+033,75,r77,IC-Cache: Efficient Large Language Model Serving via In-context Caching,State reuse and caching,1,mechanism/performance,Mechanism / performance context,,
+034,76,r78,Semantic Caching of Contextual Summaries for Efficient Question-Answering with Language Models,State reuse and caching,1,mechanism/performance,Mechanism / performance context,,
+143,77,r79,Attacks on Approximate Caches in Text-to-Image Diffusion Models,State reuse and caching,1,attack/audit,Transferred Non-LLM Primitive,,true
+029,78,r80,MeanCache: User-Centric Semantic Caching for LLM Web Services,State reuse and caching,1,defense,Defense / mitigation context,true,
+031,79,r81,vCache: Verified Semantic Prompt Caching,State reuse and caching,1,defense,Defense / mitigation context,true,
+086,80,r82,"Cache Me, Catch You: Cache Related Security Threats in LLM Serving Frameworks",State reuse and caching,1,attack/audit,Adjacent LLM Security Threat,true,true
+035,81,r83,LaCache: Robust Semantic Caching for LLM Serving,State reuse and caching,1,defense,Defense / mitigation context,true,
+038,82,r84,FastServe: Iteration-Level Preemptive Scheduling for Large Language Model Inference,Scheduling and input-dependent execution,1,mechanism/performance,Mechanism / performance context,,
+211,83,r85,TokenFlow: Responsive LLM Text Streaming Serving under Request Burst via Preemptive Scheduling,Scheduling and input-dependent execution,1,mechanism/performance,Mechanism / performance context,,
+043,84,r86,BATON: Enhancing Batch-wise Inference Efficiency for Large Language Models via Dynamic Re-batching,Scheduling and input-dependent execution,1,mechanism/performance,Mechanism / performance context,,
+055,85,r87,LoongServe: Efficiently Serving Long-Context Large Language Models with Elastic Sequence Parallelism,Scheduling and input-dependent execution,1,mechanism/performance,Mechanism / performance context,,
+200,86,r88,FastTree: Optimizing Attention Kernel and Runtime for Tree-Structured LLM Inference,Scheduling and input-dependent execution,1,mechanism/performance,Mechanism / performance context,,
+192,87,r89,BatchGen: An Architecture for Scalable and Efficient Batch Inference,Scheduling and input-dependent execution,1,mechanism/performance,Mechanism / performance context,,
+039,88,r90,Fairness in Serving Large Language Models,Scheduling and input-dependent execution,1,mechanism/performance,Mechanism / performance context,,
+042,89,r91,Queue Management for SLO-Oriented Large Language Model Serving,Scheduling and input-dependent execution,1,mechanism/performance,Mechanism / performance context,,
+041,90,r92,Llumnix: Dynamic Scheduling for Large Language Model Serving,Scheduling and input-dependent execution,1,mechanism/performance,Mechanism / performance context,,
+181,91,r93,JITServe: SLO-aware LLM Serving with Imprecise Request Information,Scheduling and input-dependent execution,1,mechanism/performance,Mechanism / performance context,,
+182,92,r94,Libra: Flexible Request Partitioning and Scheduling for Serving Unbalanced and Dynamic LLM Workloads,Scheduling and input-dependent execution,1,mechanism/performance,Mechanism / performance context,,
+184,93,r95,Simple Is Better: Multiplication May Be All You Need for LLM Request Scheduling,Scheduling and input-dependent execution,1,mechanism/performance,Mechanism / performance context,,
+040,94,r96,LLM Query Scheduling with Prefix Reuse and Latency Constraints,Scheduling and input-dependent execution; State reuse and caching,2,mechanism/performance,Mechanism / performance context,,
+201,95,r97,Apt-Serve: Adaptive Request Scheduling on Hybrid Cache for Scalable LLM Inference Serving,Scheduling and input-dependent execution; State reuse and caching,2,mechanism/performance,Mechanism / performance context,,
+054,96,r98,Parrot: Efficient Serving of LLM-based Applications with Semantic Variable,Scheduling and input-dependent execution,1,mechanism/performance,Mechanism / performance context,,
+183,97,r99,FlexLLM: Token-Level Co-Serving of LLM Inference and Finetuning with SLO Guarantees,Scheduling and input-dependent execution,1,mechanism/performance,Mechanism / performance context,,
+056,98,r100,AlpaServe: Statistical Multiplexing with Model Parallelism for Deep Learning Serving,Scheduling and input-dependent execution,1,mechanism/performance,Mechanism / performance context,,
+044,99,r101,MuxServe: Flexible Spatial-Temporal Multiplexing for Multiple LLM Serving,Scheduling and input-dependent execution; Hardware and isolation boundaries,2,mechanism/performance,Mechanism / performance context,,
+185,100,r102,Prism: Cost-Efficient Multi-LLM Serving via GPU Memory Ballooning,Scheduling and input-dependent execution; Hardware and isolation boundaries,2,mechanism/performance,Mechanism / performance context,,
+045,101,r103,Punica: Multi-Tenant LoRA Serving,Scheduling and input-dependent execution,1,mechanism/performance,Mechanism / performance context,,
+046,102,r104,S-LoRA: Scalable Serving of Thousands of LoRA Adapters,Scheduling and input-dependent execution,1,mechanism/performance,Mechanism / performance context,,
+180,103,r105,dLoRA: Dynamically Orchestrating Requests and Adapters for LoRA LLM Serving,Scheduling and input-dependent execution,1,mechanism/performance,Mechanism / performance context,,
+049,104,r106,Splitwise: Efficient Generative LLM Inference Using Phase Splitting,Scheduling and input-dependent execution,1,mechanism/performance,Mechanism / performance context,,
+051,105,r107,vAttention: Dynamic Memory Management for Serving LLMs without PagedAttention,Scheduling and input-dependent execution; State reuse and caching,2,mechanism/performance,Mechanism / performance context,,
+052,106,r108,FlashInfer: Efficient and Customizable Attention Engine for LLM Inference Serving,Scheduling and input-dependent execution; State reuse and caching,2,mechanism/performance,Mechanism / performance context,,
+053,107,r109,NanoFlow: Towards Optimal Large Language Model Serving Throughput,Scheduling and input-dependent execution,1,mechanism/performance,Mechanism / performance context,,
+189,108,r110,MorphServe: Efficient and Workload-Aware LLM Serving via Runtime Quantized Layer Swapping and KV Cache Resizing,Scheduling and input-dependent execution; State reuse and caching,2,mechanism/performance,Mechanism / performance context,,
+190,109,r111,Stream2LLM: Overlap Context Streaming and Prefill for Reduced Time-to-First-Token,Scheduling and input-dependent execution,1,mechanism/performance,Mechanism / performance context,,
+057,110,r112,ServeGen: Workload Characterization and Generation of Large Language Model Serving in Production,Scheduling and input-dependent execution; Methodology and cross-cutting scope,2,mechanism/performance,Mechanism / performance context,,
+058,111,r113,VIDUR: A LARGE-SCALE SIMULATION FRAMEWORK FOR LLM INFERENCE,Scheduling and input-dependent execution; Methodology and cross-cutting scope,2,mechanism/performance,Mechanism / performance context,,
+191,112,r114,ProfInfer: An eBPF-based Fine-Grained LLM Inference Profiler,Scheduling and input-dependent execution; Methodology and cross-cutting scope,2,mechanism/performance,Mechanism / performance context,,
+077,113,r115,Blockwise Parallel Decoding for Deep Autoregressive Models,Scheduling and input-dependent execution,1,mechanism/performance,Mechanism / performance context,,
+060,114,r116,SpecInfer: Accelerating Large Language Model Serving with Tree-based Speculative Inference and Verification,Scheduling and input-dependent execution,1,mechanism/performance,Mechanism / performance context,,
+061,115,r117,EAGLE: Speculative Sampling Requires Rethinking Feature Uncertainty,Scheduling and input-dependent execution,1,mechanism/performance,Mechanism / performance context,,
+079,116,r118,EAGLE-2: Faster Inference of Language Models with Dynamic Draft Trees,Scheduling and input-dependent execution,1,mechanism/performance,Mechanism / performance context,,
+080,117,r119,EAGLE-3: Scaling up Inference Acceleration of Large Language Models via Training-Time Test,Scheduling and input-dependent execution,1,mechanism/performance,Mechanism / performance context,,
+065,118,r120,Sequoia: Scalable and Robust Speculative Decoding,Scheduling and input-dependent execution,1,mechanism/performance,Mechanism / performance context,,
+204,119,r121,OPT-Tree: Speculative Decoding with Adaptive Draft Tree Structure,Scheduling and input-dependent execution,1,mechanism/performance,Mechanism / performance context,,
+078,120,r122,Medusa: Simple LLM Inference Acceleration Framework with Multiple Decoding Heads,Scheduling and input-dependent execution,1,mechanism/performance,Mechanism / performance context,,
+066,121,r123,LayerSkip: Enabling Early Exit Inference and Self-Speculative Decoding,Scheduling and input-dependent execution,1,mechanism/performance,Mechanism / performance context,,
+068,122,r124,Draft & Verify: Lossless Large Language Model Acceleration via Self-Speculative Decoding,Scheduling and input-dependent execution,1,mechanism/performance,Mechanism / performance context,,
+082,123,r125,Break the Sequential Dependency of LLM Inference Using Lookahead Decoding,Scheduling and input-dependent execution,1,mechanism/performance,Mechanism / performance context,,
+198,124,r126,Draft Model Knows When to Stop: Self-Verification Speculative Decoding for Long-Form Generation,Scheduling and input-dependent execution,1,mechanism/performance,Mechanism / performance context,,
+064,125,r127,REST: Retrieval-Based Speculative Decoding,Scheduling and input-dependent execution,1,mechanism/performance,Mechanism / performance context,,
+074,126,r128,SuffixDecoding: Extreme Speculative Decoding for Emerging AI Applications,Scheduling and input-dependent execution,1,mechanism/performance,Mechanism / performance context,,
+067,127,r129,DistillSpec: Improving Speculative Decoding via Knowledge Distillation,Scheduling and input-dependent execution,1,mechanism/performance,Mechanism / performance context,,
+197,128,r130,Ouroboros: Generating Longer Drafts Phrase by Phrase for Faster Speculative Decoding,Scheduling and input-dependent execution,1,mechanism/performance,Mechanism / performance context,,
+063,129,r131,Speculative Decoding with Big Little Decoder,Scheduling and input-dependent execution,1,mechanism/performance,Mechanism / performance context,,
+070,130,r132,SpecDec++: Boosting Speculative Decoding via Adaptive Candidate Lengths,Scheduling and input-dependent execution,1,mechanism/performance,Mechanism / performance context,,
+071,131,r133,PEARL: Parallel Speculative Decoding with Adaptive Draft Length,Scheduling and input-dependent execution,1,mechanism/performance,Mechanism / performance context,,
+072,132,r134,Block Verification Accelerates Speculative Decoding,Scheduling and input-dependent execution,1,mechanism/performance,Mechanism / performance context,,
+199,133,r135,SpecHub: Provable Acceleration to Multi-Draft Speculative Decoding,Scheduling and input-dependent execution,1,mechanism/performance,Mechanism / performance context,,
+069,134,r136,TriForce: Lossless Acceleration of Long Sequence Generation with Hierarchical Speculative Decoding,Scheduling and input-dependent execution; State reuse and caching,2,mechanism/performance,Mechanism / performance context,,
+081,135,r137,MagicDec: Breaking the Latency-Throughput Tradeoff for Long Context Generation with Speculative Decoding,Scheduling and input-dependent execution,1,mechanism/performance,Mechanism / performance context,,
+195,136,r138,LongSpec: Long-Context Lossless Speculative Decoding with Efficient Drafting and Verification,Scheduling and input-dependent execution,1,mechanism/performance,Mechanism / performance context,,
+196,137,r139,HeteroSpec: Leveraging Contextual Heterogeneity for Efficient Speculative Decoding,Scheduling and input-dependent execution,1,mechanism/performance,Mechanism / performance context,,
+193,138,r140,TETRIS: Optimal Draft Token Selection for Batch Speculative Decoding,Scheduling and input-dependent execution,1,mechanism/performance,Mechanism / performance context,,
+194,139,r141,AgentSpec: Speculative Decoding for Batch Inference of LLM Agents,Scheduling and input-dependent execution,1,mechanism/performance,Mechanism / performance context,,
+075,140,r142,AdaServe: Accelerating Multi-SLO LLM Serving with SLO-Customized Speculative Decoding,Scheduling and input-dependent execution,1,mechanism/performance,Mechanism / performance context,,
+062,141,r143,Online Speculative Decoding,Scheduling and input-dependent execution,1,mechanism/performance,Mechanism / performance context,,
+073,142,r144,How Speculative Can Speculative Decoding Be?,Scheduling and input-dependent execution,1,mechanism/performance,Mechanism / performance context,,
+011,143,r145,SPEED-Bench: A Unified and Diverse Benchmark for Speculative Decoding,Scheduling and input-dependent execution; Methodology and cross-cutting scope,2,benchmark/evaluation,Benchmark / evaluation context,,
+126,144,r146,Timing Channels in Adaptive Neural Networks,Scheduling and input-dependent execution,1,benchmark/evaluation,Benchmark / evaluation context,,
+127,145,r147,Prediction Privacy in Distributed Multi-Exit Neural Networks: Vulnerabilities and Solutions,Scheduling and input-dependent execution; Network and streaming delivery,2,defense,Defense / mitigation context,true,true
+148,146,r148,Invalidate+Compare: A Timer-Free GPU Cache Attack Primitive,Hardware and isolation boundaries,1,attack/audit,Transferred Non-LLM Primitive,,true
+120,147,r149,Security and Performance Implications of GPU Cache Eviction Priority Hints,Hardware and isolation boundaries,1,benchmark/evaluation,Benchmark / evaluation context,,
+188,148,r150,Inference in the Shadows: Taming Memory Bandwidth Contention in Mobile LLM Inference with Sereno,Hardware and isolation boundaries,1,mechanism/performance,Mechanism / performance context,,
+147,149,r151,Mitigating Ciphertext Side-Channel Attacks against TEE-Shielded Neural Networks,Hardware and isolation boundaries,1,defense,Defense / mitigation context,true,
+113,150,r152,Confidential LLM Inference: Performance and Cost Across CPU and GPU TEEs,Hardware and isolation boundaries,1,benchmark/evaluation,Benchmark / evaluation context,,
+124,151,r153,Graviton: Trusted Execution Environments on GPUs,Hardware and isolation boundaries,1,defense,Defense / mitigation context,true,
+151,152,r154,ACAI: Protecting Accelerator Execution with Arm Confidential Computing Architecture,Hardware and isolation boundaries,1,defense,Defense / mitigation context,true,
+115,153,r155,Securing AI Inference in the Cloud: Is CPU-GPU Confidential Computing Ready?,Hardware and isolation boundaries,1,survey/SoK,Survey / systematization context,,
+114,154,r156,Your Inference Request Will Become a Black Box: Confidential Inference for Cloud-based Large Language Models,Hardware and isolation boundaries; Scheduling and input-dependent execution,2,defense,Defense / mitigation context,true,
+083,155,r157,MISO: exploiting multi-instance GPU capability on multi-tenant GPU clusters,Hardware and isolation boundaries,1,mechanism/performance,Mechanism / performance context,,
+084,156,r158,Serving Heterogeneous Machine Learning Models on Multi-GPU Servers with Spatio-Temporal Sharing,Hardware and isolation boundaries; Scheduling and input-dependent execution,2,mechanism/performance,Mechanism / performance context,,
+085,157,r159,"Orion: Interference-aware, Fine-grained GPU Sharing for ML Applications",Hardware and isolation boundaries; Scheduling and input-dependent execution,2,mechanism/performance,Mechanism / performance context,,
+186,158,r160,Efficient Performance-Aware GPU Sharing with Compatibility and Isolation through Kernel Space Interception,Hardware and isolation boundaries,1,mechanism/performance,Mechanism / performance context,,
+118,159,r161,Guardian: Safe GPU Sharing in Multi-Tenant Environments,Hardware and isolation boundaries,1,mechanism/performance,Mechanism / performance context,,
+187,160,r162,"Nixie: Efficient, Transparent Temporal Multiplexing for Consumer GPUs",Hardware and isolation boundaries; Scheduling and input-dependent execution,2,mechanism/performance,Mechanism / performance context,,
+140,161,r163,TIMESLICE-SANDWICH: A GPU Side-Channel Attack Exploiting Time-Sliced Scheduling,Hardware and isolation boundaries; Scheduling and input-dependent execution,2,attack/audit,Transferred Non-LLM Primitive,,true
+122,162,r164,Exploiting TLBs in Virtualized GPUs for Cross-VM Side-Channel Attacks,Hardware and isolation boundaries,1,attack/audit,Transferred Non-LLM Primitive,,true
+121,163,r165,Spy in the GPU-box: Covert and Side Channel Attacks on Multi-GPU Systems,Hardware and isolation boundaries,1,attack/audit,Transferred Non-LLM Primitive,,true
+123,164,r166,Leaky Buddies: Cross-Component Covert Channels on Integrated CPU-GPU Systems,Hardware and isolation boundaries,1,attack/audit,Transferred Non-LLM Primitive,,true
+096,165,r167,Spot Me if You Can: Uncovering Spoken Phrases in Encrypted VoIP Conversations,Network and streaming delivery,1,attack/audit,Transferred Non-LLM Primitive,,true
+095,166,r168,"Side-Channel Leaks in Web Applications: A Reality Today, a Challenge Tomorrow",Network and streaming delivery,1,attack/audit,Transferred Non-LLM Primitive,,true
+163,167,r169,Spying through Your Voice Assistants: Realistic Voice Command Fingerprinting,Network and streaming delivery,1,attack/audit,Transferred Non-LLM Primitive,,true
+164,168,r170,Athena: Analyzing and Quantifying Side Channels of Transport Layer Protocols,Network and streaming delivery,1,attack/audit,Transferred Non-LLM Primitive,,true
+161,169,r171,An Input-Agnostic Hierarchical Deep Learning Framework for Traffic Fingerprinting,Network and streaming delivery,1,attack/audit,Transferred Non-LLM Primitive,,true
+162,170,r172,Subverting Website Fingerprinting Defenses with Robust Traffic Representation,Network and streaming delivery,1,attack/audit,Transferred Non-LLM Primitive,,true
+109,171,r173,A Critical Evaluation of Website Fingerprinting Attacks,Network and streaming delivery; Methodology and cross-cutting scope,2,attack/audit,Transferred Non-LLM Primitive,,true
+110,172,r174,Revisiting Assumptions for Website Fingerprinting Attacks,Network and streaming delivery,1,attack/audit,Transferred Non-LLM Primitive,,true
+165,173,r175,Time and Time Again: Leveraging TCP Timestamps to Improve Remote Timing Attacks,Network and streaming delivery,1,attack/audit,Transferred Non-LLM Primitive,,true
+155,174,r176,"PlanetServe: A Decentralized, Scalable, and Privacy-Preserving Overlay for Democratizing Large Language Model Serving",Network and streaming delivery; State reuse and caching,2,defense,Defense / mitigation context,true,
+076,175,r177,"Streaming, Fast and Slow: Cognitive Load-Aware Streaming for Efficient LLM Serving",Network and streaming delivery; Scheduling and input-dependent execution,2,mechanism/performance,Mechanism / performance context,,
+128,176,r178,Time Protection: The Missing OS Abstraction,Hardware and isolation boundaries,1,defense,Defense / mitigation context,true,
+129,177,r179,Principled Microarchitectural Isolation on Cloud CPUs,Hardware and isolation boundaries,1,defense,Defense / mitigation context,true,
+132,178,r180,TimeCache: Using Time to Eliminate Cache Side Channels when Sharing Software,Hardware and isolation boundaries,1,defense,Defense / mitigation context,true,
+133,179,r181,DAWG: A Defense Against Cache Timing Attacks in Speculative Execution Processors,Hardware and isolation boundaries,1,defense,Defense / mitigation context,true,
+134,180,r182,Chunked-Cache: On-Demand and Scalable Cache Isolation for Security Architectures,Hardware and isolation boundaries,1,defense,Defense / mitigation context,true,
+135,181,r183,HybCache: Hybrid Side-Channel-Resilient Caches for Trusted Execution Environments,Hardware and isolation boundaries,1,defense,Defense / mitigation context,true,
+150,182,r184,Composable Cachelets: Protecting Enclaves from Cache Side-Channel Attacks,Hardware and isolation boundaries,1,defense,Defense / mitigation context,true,
+136,183,r185,A Software Approach to Defeating Side Channels in Last-Level Caches,Hardware and isolation boundaries,1,defense,Defense / mitigation context,true,
+137,184,r186,Düppel: retrofitting commodity operating systems to mitigate cache side channels in the cloud,Hardware and isolation boundaries,1,defense,Defense / mitigation context,true,
+138,185,r187,DAGguise: mitigating memory timing side channels,Hardware and isolation boundaries,1,defense,Defense / mitigation context,true,
+119,186,r188,GPUGuard: Mitigating Contention-Based Side and Covert Channel Attacks on GPUs,Hardware and isolation boundaries,1,defense,Defense / mitigation context,true,
+212,187,r189,Efficient Memory Side-Channel Protection for Embedding Generation in Machine Learning,Hardware and isolation boundaries,1,defense,Defense / mitigation context,true,
+101,188,r190,Traffic Morphing: An Efficient Defense Against Statistical Traffic Analysis,Network and streaming delivery,1,defense,Defense / mitigation context,true,
+102,189,r191,Effective attacks and provable defenses for website fingerprinting,Network and streaming delivery; Methodology and cross-cutting scope,2,benchmark/evaluation,Benchmark / evaluation context,,
+103,190,r192,A Systematic Approach to Developing and Evaluating Website Fingerprinting Defenses,Network and streaming delivery; Methodology and cross-cutting scope,2,benchmark/evaluation,Benchmark / evaluation context,,
+104,191,r193,Toward an Efficient Website Fingerprinting Defense,Network and streaming delivery,1,defense,Defense / mitigation context,true,
+105,192,r194,Walkie-talkie: an efficient defense against passive website fingerprinting attacks,Network and streaming delivery,1,defense,Defense / mitigation context,true,
+106,193,r195,Surakav: Generating Realistic Traces for a Strong Website Fingerprinting Defense,Network and streaming delivery,1,defense,Defense / mitigation context,true,
+202,194,r196,RegulaTor: A Straightforward Website Fingerprinting Defense,Network and streaming delivery,1,defense,Defense / mitigation context,true,
+159,195,r197,Zero-delay Lightweight Defenses against Website Fingerprinting,Network and streaming delivery,1,defense,Defense / mitigation context,true,
+205,196,r198,Website Fingerprinting Defenses at the Application Layer,Network and streaming delivery,1,defense,Defense / mitigation context,true,
+160,197,r199,QCSD: A QUIC Client-Side Website-Fingerprinting Defence Framework,Network and streaming delivery,1,defense,Defense / mitigation context,true,
+166,198,r200,Near-Optimal Constrained Padding for Object Retrievals with Dependencies,Network and streaming delivery,1,defense,Defense / mitigation context,true,
+111,199,r201,Mitigating Network Side Channel Leakage for Stream Processing Systems in Trusted Execution Environments,Network and streaming delivery; Hardware and isolation boundaries,2,defense,Defense / mitigation context,true,
+130,200,r202,Predictive mitigation of timing channels in interactive systems,Scheduling and input-dependent execution; Methodology and cross-cutting scope,2,defense,Defense / mitigation context,true,
+131,201,r203,Quantitative Mitigation of Timing Side Channels,Scheduling and input-dependent execution; Methodology and cross-cutting scope,2,defense,Defense / mitigation context,true,
+112,202,r204,Cease at the Ultimate Goodness: Towards Efficient Website Fingerprinting Defense via Iterative Mutual Information Minimization,Network and streaming delivery,1,defense,Defense / mitigation context,true,
+153,203,r205,SMASH: Scalable Maliciously Secure Hybrid Multi-party Computation Framework for Privacy-Preserving Large Language Models,Cryptographic and private inference,1,defense,Defense / mitigation context,true,
+116,204,r206,BumbleBee: Secure Two-party Inference Framework for Large Transformers,Cryptographic and private inference,1,defense,Defense / mitigation context,true,
+117,205,r207,Nimbus: Secure and Efficient Two-Party Inference for Transformers,Cryptographic and private inference,1,defense,Defense / mitigation context,true,
+154,206,r208,Breaking the Layer Barrier: Remodeling Private Transformer Inference with Hybrid CKKS and MPC,Cryptographic and private inference,1,defense,Defense / mitigation context,true,
+093,207,r209,MPCache: MPC-Friendly KV Cache Eviction for Efficient Private LLM Inference,Cryptographic and private inference; State reuse and caching,2,defense,Defense / mitigation context,true,
+156,208,r211,CacheQL: Quantifying and Localizing Cache Side-Channel Vulnerabilities in Production Software,Hardware and isolation boundaries; Methodology and cross-cutting scope,2,benchmark/evaluation,Benchmark / evaluation context,,
+203,209,r212,"Bayes, not Naïve: Security Bounds on Website Fingerprinting Defenses",Network and streaming delivery; Methodology and cross-cutting scope,2,benchmark/evaluation,Benchmark / evaluation context,,

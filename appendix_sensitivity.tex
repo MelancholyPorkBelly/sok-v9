@@ -1,0 +1,37 @@
+\section*{Appendix C: Study Membership and Evidence Boundaries}
+\noindent A study counts once when at least one reported observation meets the tier's prerequisites. Two publications can examine the same mechanism, and a single publication can examine several. For example,~\cite{r8} and~\cite{r9} both concern prefix reuse, whereas~\cite{r63} and~\cite{r65} also consider semantic reuse. The rows below preserve these overlaps.
+
+\begin{apptable}
+\caption{Prerequisites for the union of the two core study sets. Columns 1--5 denote deployment tiers.}
+\label{tab:membership}
+\footnotesize\setlength{\tabcolsep}{3.2pt}\renewcommand{\arraystretch}{1.18}
+\begin{tabularx}{\linewidth}{@{}rlL{.202\linewidth}cYccccc@{}}
+\toprule
+\thdr{Ref.}&\thdr{Core set}&\thdr{Evidence}&\thdr{Observer}&\thdr{Required condition}&\thdr{1}&\thdr{2}&\thdr{3}&\thdr{4}&\thdr{5}\\
+\midrule
+\studyrows
+\bottomrule
+\end{tabularx}
+\tnote{1 indicates compatibility under the original observation model. 0 marks a missing prerequisite and ? an unspecified permission. Tier 1 allows all shared settings but leaves direct memory access unspecified. From Tier 2 onward, cache isolation covers both prefix and semantic state. Tiers 2 and 3 can retain shared CPU pages. Tier 4 excludes both plaintext tenant memory access and a second MIG tenant. Tier 5 removes the untrusted host. The analysis holds network visibility fixed.}
+\end{apptable}
+\begin{apptable}
+\caption{Sensitivity to core membership with the same prerequisite rules in every row}
+\label{tab:membership-sensitivity}
+\tabform
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule
+\thdr{Core set}&\thdr{Studies}&\thdr{Tier 1}&\thdr{Tier 2}&\thdr{Tier 3}&\thdr{Tier 4}&\thdr{Tier 5}\\
+\midrule
+\tierrows
+\bottomrule
+\end{tabular*}
+\tnote{Counts include each applicable study once. The upper endpoint assumes direct access to plaintext KV tensors. These ranges represent scenario choices, not confidence intervals. The stronger host-visibility scenario in Table~\ref{tab:deployment-matrix} is separate.}
+\end{apptable}
+
+\noindent The final and Coder 1 core sets coincide. Coder 2 treated~\cite{r13} as a transferred primitive and included~\cite{r30}, which assumes access to KV tensors (Sec.~III, Threat Model, PDF p.~3). Neither host privilege alone nor cache sharing establishes that access. None of the 21 observer disagreements falls in the final core set. This comparison varies membership only. We hold the hardware requirements of~\cite{r12} fixed. The comparison cannot establish that the original decisions were unbiased.
+
+\subsection*{When a prior-only comparison applies}
+We screened a representative outcome for each attack or audit after coding, using the study objective and the recorded task. We identified 27 candidates for predicting a target from observations, including ten core studies. Six other outcomes concern exposure audits, integrity, throughput or timing precision. Six remain unresolved because their units, mixed tasks or information measures need a separate comparison rule. For example,~\cite{r9} tests service exposure while~\cite{r8} scores recovery of prompt content. We found no reported matched comparison in either the full 39 or the 27 candidates. These judgments concern the selected outcome only. The supplement records each decision in \texttt{prior\_applicability.csv}.
+
+\subsection*{Search coverage and limits}
+The retained record covers the November 19 seed collection, title and abstract searches, OpenAlex lookups, proceedings scans and the December 15, 2026 inclusion cutoff. A repeat search can combine LLM inference or serving with timing, contention, traffic, caching, batching, speculative decoding, sparse execution or streaming. A separate search covers transferable defenses and benchmarks. These terms reconstruct the themes in Section~II-A. Exact early queries and all exclusions were not retained. The venue and year counts in \texttt{included\_venues.csv} cover included papers only. We cannot estimate recall.

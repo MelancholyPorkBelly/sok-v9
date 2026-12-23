@@ -1,0 +1,210 @@
+﻿manuscript_ref,library_id,title,venue,status,permanent_url,verification_state,evidence_note,v6_original_ref
+1,012,Efficient Memory Management for Large Language Model Serving with PagedAttention,SOSP 2023,已出版,https://doi.org/10.1145/3600006.3613165,Published archival record,,1
+2,013,SGLang: Efficient Execution of Structured Language Model Programs,NeurIPS 2024,已出版,https://proceedings.neurips.cc/paper_files/paper/2024/hash/724be4472168f31ba1c9ac630f15dec8-Abstract-Conference.html,Published archival record,,2
+3,036,Orca: A Distributed Serving System for Transformer-Based Generative Models,OSDI 2022,已出版,https://www.usenix.org/conference/osdi22/presentation/yu,Published archival record,,3
+4,004,What Was Your Prompt? A Remote Keylogging Attack on AI Assistants,USENIX Security 2024,已出版,https://www.usenix.org/conference/usenixsecurity24/presentation/weiss,Published archival record,,4
+5,007,MoEcho: Exploiting Side-Channel Attacks to Compromise User Privacy in Mixture-of-Experts LLMs,ACM CCS 2025,已出版,https://doi.org/10.1145/3719027.3765174,Published archival record,,5
+6,059,Fast Inference from Transformers via Speculative Decoding,ICML 2023,已出版,https://proceedings.mlr.press/v202/leviathan23a.html,Published archival record,,6
+7,037,Taming Throughput-Latency Tradeoff in LLM Inference with Sarathi-Serve,OSDI 2024,已出版,https://www.usenix.org/conference/osdi24/presentation/agrawal,Published archival record,,7
+8,001,I Know What You Asked: Prompt Leakage via KV-Cache Sharing in Multi-Tenant LLM Serving,NDSS 2025,已出版,https://www.ndss-symposium.org/ndss-paper/i-know-what-you-asked-prompt-leakage-via-kv-cache-sharing-in-multi-tenant-llm-serving/,Published archival record,,8
+9,002,Auditing Prompt Caching in Language Model APIs,ICML 2025,已出版,https://proceedings.mlr.press/v267/gu25b.html,Published archival record,,9
+10,005,From Length to Content: Token-Length Side-Channel Attacks on LLM API Merged Outputs,USENIX Security 2026,已出版,https://www.usenix.org/conference/usenixsecurity26/presentation/li-sijia,Published archival record,,10
+11,009,TDXRay: Microarchitectural Side-Channel Analysis of Intel TDX for Real-World Workloads,IEEE S&P 2026,已出版,https://doi.org/10.1109/SP63933.2026.00170,Published archival record,,11
+12,092,I Know What You Said: Unveiling Hardware Cache Side-Channels in Local Large Language Model Inference,USENIX Security 2025,已出版,https://www.usenix.org/conference/usenixsecurity25/presentation/gao-zibo,Published archival record,,12
+13,139,Behind Bars: A Side-Channel Attack on NVIDIA MIG Cache Partitioning Using Memory Barriers,USENIX Security 2026,已出版,https://www.usenix.org/conference/usenixsecurity26/presentation/gu-cheng,Published archival record,,13
+14,010,Cache Partitioning for Mitigating Timing Side-Channel Attacks in LLM Serving Systems,ICFTIC 2024,已出版,https://doi.org/10.1109/ICFTIC64248.2024.10913329,Published archival record,,14
+15,006,CacheSolidarity: Preventing Prefix Caching Side Channels in Multi-Tenant LLM Serving Systems,Middleware 2026,已出版,https://doi.org/10.1145/3801927.3858638,Published archival record,DOI is the persistent publication identifier; acceptance-list URL removed from the formal record.,15
+16,099,NetShaper: A Differentially Private Network Side-Channel Mitigation System,USENIX Security 2024,已出版,https://www.usenix.org/conference/usenixsecurity24/presentation/sabzi,Published archival record,,16
+17,100,Pacer: Comprehensive Network Side-Channel Mitigation in the Cloud,USENIX Security 2022,已出版,https://www.usenix.org/conference/usenixsecurity22/presentation/mehta,Published archival record,,17
+18,089,Privacy Side Channels in Machine Learning Systems,USENIX Security 2024,已出版,https://www.usenix.org/conference/usenixsecurity24/presentation/debenedetti,Published archival record,,18
+19,107,SoK: A Critical Evaluation of Efficient Website Fingerprinting Defenses,IEEE S&P 2023,已出版,https://doi.org/10.1109/sp46215.2023.10179289,Published archival record,,19
+20,207,SoK: Software-Controlled Side Channels in LLM Inference,HS3 / ESORICS Workshops 2026,workshop paper (verify proceedings),https://hs3-workshop.github.io/2026-papers/hs3-2026-smahi-llm-sc.pdf,verified official PDF,"HS3 official page and full text PDF are available; Springer LNCS post-proceedings planned, DOI unavailable at verification time.",20
+21,125,SoK: Analysis of Accelerator TEE Designs,NDSS 2026,已出版,https://doi.org/10.14722/ndss.2026.241424,Published archival record,,21
+22,152,SoK: Private Transformer-based Model Inference,USENIX Security 2026,已出版,https://www.usenix.org/conference/usenixsecurity26/presentation/chen-yuntian,Published archival record,,22
+23,158,Practice Makes (Im)Perfect: A Look Back at Benchmarking Practices for Microarchitectural Side-Channel Attacks,ACM CCS 2026,已出版,https://doi.org/10.1145/3830454.3846555,Published archival record,,23
+24,017,Preble: Efficient Distributed Prompt Scheduling for LLM Serving,ICLR 2025,已出版,https://proceedings.iclr.cc/paper_files/paper/2025/hash/5bc342f48de8264779952fac378f96dc-Abstract-Conference.html,Published archival record,,24
+25,048,DistServe: Disaggregating Prefill and Decoding for Goodput-optimized Large Language Model Serving,OSDI 2024,已出版,https://www.usenix.org/conference/osdi24/presentation/zhong-yinmin,Published archival record,,25
+26,050,Mooncake: Trading More Storage for Less Computation — A KVCache-centric Architecture for Serving LLM Chatbot,FAST 2025,已出版,https://www.usenix.org/conference/fast25/presentation/qin,Published archival record,,26
+27,108,Measuring Information Leakage in Website Fingerprinting Attacks and Defenses,ACM CCS 2018,已出版,https://doi.org/10.1145/3243734.3243832,Published archival record,,28
+28,157,With Great Power Come Great Side Channels: Statistical Timing Side-Channel Analyses with Bounded Type-1 Errors,USENIX Security 2024,已出版,https://www.usenix.org/conference/usenixsecurity24/presentation/dunsche,Published archival record,,29
+29,090,Shadow in the Cache: Unveiling and Mitigating Privacy Risks of KV-cache in LLM Inference,NDSS 2026,已出版,https://www.ndss-symposium.org/ndss-paper/shadow-in-the-cache-unveiling-and-mitigating-privacy-risks-of-kv-cache-in-llm-inference/,Published archival record,,30
+30,208,Prompt Inference Attack on Distributed Large Language Model Inference Frameworks,ACM CCS 2025,已出版,https://doi.org/10.1145/3719027.3744820,Published archival record,,31
+31,144,Depth Gives a False Sense of Privacy: LLM Internal States Inversion,USENIX Security 2025,已出版,https://www.usenix.org/conference/usenixsecurity25/presentation/dong-tian,Published archival record,,32
+32,145,Game of Arrows: On the (In-)Security of Weight Obfuscation for On-Device TEE-Shielded LLM Partition Algorithms,USENIX Security 2025,已出版,https://www.usenix.org/conference/usenixsecurity25/presentation/wang-pengli,Published archival record,,33
+33,146,On the (In-)Security of the Shuffling Defense in the Transformer Secure Inference,ACL 2026,已出版,https://aclanthology.org/2026.acl-long.1341/,Published archival record,,34
+34,087,When Cache Poisoning Meets LLM Systems: Semantic Cache Poisoning and Its Countermeasures,NDSS 2026,已出版,https://doi.org/10.14722/ndss.2026.240200,Published archival record,,35
+35,091,From Similarity to Vulnerability: Key Collision Attack on LLM Semantic Caching,ICML 2026,已出版,https://proceedings.mlr.press/v306/zhang26dt.html,Published archival record,,36
+36,142,HijackKV: New Threat in Position-Independent KV Cache Reuse,USENIX Security 2026,已出版,https://www.usenix.org/conference/usenixsecurity26/presentation/zhang-yichi,Published archival record,,37
+37,088,Architectural Backdoors for Within-Batch Data Stealing and Model Inference Manipulation,IEEE SaTML 2026,已出版,https://doi.org/10.1109/SaTML68715.2026.00069,Published archival record,,38
+38,098,Fingerprinting Inference Systems of Large Language Models,NeurIPS 2026,已录用,https://neurips.cc/virtual/2026/poster/153664,verified arXiv and official page,arXiv:2605.29979 and official NeurIPS 2026 program listing.,39
+39,149,Peering Inside the Black-Box: Long-Range and Scalable Model Architecture Snooping via GPU Electromagnetic Side-Channel,NDSS 2026,已出版,https://www.ndss-symposium.org/ndss-paper/peering-inside-the-black-box-long-range-and-scalable-model-architecture-snooping-via-gpu-electromagnetic-side-channel/,Published archival record,,40
+40,141,NVBleed: Covert and Side-Channel Attacks on NVIDIA Multi-GPU Interconnect,ACM CCS 2026,已出版,https://doi.org/10.1145/3830454.3832603,Published archival record,,41
+41,097,Network-Level Prompt and Trait Leakage in Local Research Agents,USENIX Security 2026,已出版,https://www.usenix.org/conference/usenixsecurity26/presentation/jeong,Published archival record,,42
+42,014,Prompt Cache: Modular Attention Reuse for Low-Latency Inference,MLSys 2024,已出版,https://proceedings.mlsys.org/paper_files/paper/2024/hash/a66caa1703fe34705a4368c3014c1966-Abstract-Conference.html,Published archival record,,43
+43,015,RelayAttention for Efficient Large Language Model Serving with Long System Prompts,ACL 2024,已出版,https://doi.org/10.18653/v1/2024.acl-long.270,Published archival record,,44
+44,016,ChunkAttention: Efficient Self-Attention with Prefix-Aware KV Cache and Two-Phase Partition,ACL 2024,已出版,https://doi.org/10.18653/v1/2024.acl-long.623,Published archival record,,45
+45,019,BatchLLM: Optimizing Large Batched LLM Inference with Global Prefix Sharing and Throughput-oriented Token Batching,MLSys 2026,已出版,https://proceedings.mlsys.org/paper_files/paper/2026/hash/5b7ae1758452854dee4e962207d38304-Abstract-Conference.html,Published archival record,,46
+46,018,Marconi: Prefix Caching for the Era of Hybrid LLMs,MLSys 2025,已出版,https://proceedings.mlsys.org/paper_files/paper/2025/hash/7c180af017258d239bac6248d1eb26ac-Abstract-Conference.html,Published archival record,,47
+47,047,Oneiros: KV Cache Optimization through Parameter Remapping for Multi-tenant LLM Serving,SoCC 2025,已出版,https://doi.org/10.1145/3772052.3772215,Published archival record,,48
+48,027,Strata: Hierarchical Context Caching for Long Context Language Model Serving,OSDI 2026,已出版,https://www.usenix.org/conference/osdi26/presentation/xie-zhiqiang,Published archival record,,49
+49,025,CacheGen: KV Cache Compression and Streaming for Fast Large Language Model Serving,SIGCOMM 2024,已出版,https://doi.org/10.1145/3651890.3672274,Published archival record,,50
+50,172,ECHO: Efficient KV Cache Offloading with Lossless Prefetching for Serving Native Sparse Attention LLMs,OSDI 2026,已出版,https://www.usenix.org/conference/osdi26/presentation/liu-guangda,Published archival record,,51
+51,173,"No Buffer, No Bottleneck: Efficient Zero-Copy KV Cache Offloading for Long-Context LLMs",OSDI 2026,已出版,https://www.usenix.org/conference/osdi26/presentation/luo,Published archival record,,52
+52,026,DroidSpeak: KV Cache Sharing Across Fine-tuned Model Variants,NSDI 2026,已出版,https://www.usenix.org/conference/nsdi26/presentation/liu-yuhan,Published archival record,,53
+53,028,KVFlow: Efficient Prefix Caching for Accelerating LLM-Based Multi-Agent Workflows,NeurIPS 2025,已出版,https://doi.org/10.52202/085713-4208,Published archival record,,54
+54,167,InfiniGen: Efficient Generative Inference of Large Language Models with Dynamic KV Cache Management,OSDI 2024,已出版,https://www.usenix.org/conference/osdi24/presentation/lee,Published archival record,,55
+55,168,H2O: Heavy-Hitter Oracle for Efficient Generative Inference of Large Language Models,NeurIPS 2023,已出版,https://proceedings.neurips.cc/paper_files/paper/2023/hash/6ceefa7b15572587b78ecfcebb2827f8-Abstract-Conference.html,Published archival record,,56
+56,169,SnapKV: LLM Knows What You are Looking for Before Generation,NeurIPS 2024,已出版,https://proceedings.neurips.cc/paper_files/paper/2024/hash/28ab418242603e0f7323e54185d19bde-Abstract-Conference.html,Published archival record,,57
+57,170,NACL: A General and Effective KV Cache Eviction Framework for LLM at Inference Time,ACL 2024,已出版,https://aclanthology.org/2024.acl-long.428/,Published archival record,,58
+58,171,Layer-Condensed KV Cache for Efficient Inference of Large Language Models,ACL 2024,已出版,https://aclanthology.org/2024.acl-long.602/,Published archival record,,59
+59,179,Rethinking Key-Value Cache Compression Techniques for Large Language Model Serving,MLSys 2025,已出版,https://proceedings.mlsys.org/paper_files/paper/2025/hash/26289c647c6828e862e271ca3c490486-Abstract-Conference.html,Published archival record,,60
+60,020,Stateful Large Language Model Serving with Pensieve,EuroSys 2025,已出版,https://doi.org/10.1145/3689031.3696086,Published archival record,,61
+61,021,Cost-Efficient Large Language Model Serving for Multi-turn Conversations with CachedAttention,USENIX ATC 2024,已出版,https://www.usenix.org/conference/atc24/presentation/gao-bin-cost,Published archival record,,62
+62,209,The Early Bird Catches the Leak: Unveiling Timing Side Channels in LLM Serving Systems,IEEE TIFS 2025,已出版,https://doi.org/10.1109/TIFS.2025.3622954,Published archival record,,63
+63,003,InputSnatch: Stealing Input in LLM Services via Cache-Sharing Timing Side-Channel Attacks,APPT 2027,已出版,https://link.springer.com/chapter/10.1007/978-981-92-4805-6_32,Published archival record,,65
+64,022,CacheBlend: Fast Large Language Model Serving for RAG with Cached Knowledge Fusion,EuroSys 2025,已出版,https://doi.org/10.1145/3689031.3696098,Published archival record,,66
+65,023,EPIC: Efficient Position-Independent Caching for Serving Large Language Models,ICML 2025,已出版,https://proceedings.mlr.press/v267/hu25j.html,Published archival record,,67
+66,024,KVLink: Accelerating Large Language Models via Efficient KV Cache Reuse,NeurIPS 2025,已出版,https://doi.org/10.52202/085713-4461,Published archival record,,68
+67,174,TurboRAG: Accelerating Retrieval-Augmented Generation with Precomputed KV Caches for Chunked Text,EMNLP 2025,已出版,https://aclanthology.org/2025.emnlp-main.334/,Published archival record,,69
+68,175,SpecCache: Speculative KV Cache Reuse for Efficient RAG Serving,ACL 2026,已出版,https://aclanthology.org/2026.acl-long.859/,Published archival record,,70
+69,177,AdapShot: Adaptive Many-Shot In-Context Learning with Semantic-Aware KV Cache Reuse,ACL 2026,已出版,https://aclanthology.org/2026.acl-long.1990/,Published archival record,,71
+70,178,"Cortex: Achieving Low-Latency, Cost-Efficient Remote Data Access For LLM via Semantic-Aware Knowledge Caching",NSDI 2026,已出版,https://www.usenix.org/conference/nsdi26/presentation/ruan-cortex,Published archival record,,72
+71,176,When KV Cache Reuse Fails in Multi-Agent Systems: Cross-Candidate Interaction is Crucial for LLM Judges,ACL 2026,已出版,https://aclanthology.org/2026.acl-long.327/,Published archival record,,73
+72,030,SCALM: Towards Semantic Caching for Automated Chat Services with Large Language Models,IWQoS 2024,已出版,https://doi.org/10.1109/IWQoS61813.2024.10682957,Published archival record,,74
+73,032,Semantic Caching for Low-Cost LLM Serving: From Offline Learning to Online Adaptation,INFOCOM 2026,已出版,https://doi.org/10.1109/INFOCOM59046.2026.11571467,Published archival record,,75
+74,206,Continuous Semantic Caching for Low-Cost LLM Serving,MobiHoc 2026,主会录用,https://doi.org/10.1145/3842721.3849656,Published archival record,Keep acceptance evidence outside formal bibliography,76
+75,033,IC-Cache: Efficient Large Language Model Serving via In-context Caching,SOSP 2025,已出版,https://doi.org/10.1145/3731569.3764829,Published archival record,DOI is the persistent publication identifier; acceptance-list URL removed from the formal record.,77
+76,034,Semantic Caching of Contextual Summaries for Efficient Question-Answering with Language Models,ICCCN 2026,已出版,https://doi.org/10.1109/ICCCN69946.2026.11662998,Published archival record,,78
+77,143,Attacks on Approximate Caches in Text-to-Image Diffusion Models,USENIX Security 2026,已出版,https://www.usenix.org/conference/usenixsecurity26/presentation/sun-desen,Published archival record,,79
+78,029,MeanCache: User-Centric Semantic Caching for LLM Web Services,IPDPS 2025,已出版,https://doi.org/10.1109/ipdps64566.2025.00117,Published archival record,,80
+79,031,vCache: Verified Semantic Prompt Caching,ICLR 2026,已出版,https://proceedings.iclr.cc/paper_files/paper/2026/hash/9559cd2116de7a8f5672eac3fcd232cc-Abstract-Conference.html,Published archival record,,81
+80,086,"Cache Me, Catch You: Cache Related Security Threats in LLM Serving Frameworks",NDSS 2026,已出版,https://www.ndss-symposium.org/ndss-paper/cache-me-catch-you-cache-related-security-threats-in-llm-serving-frameworks/,Published archival record,,82
+81,035,LaCache: Robust Semantic Caching for LLM Serving,NeurIPS 2026,已录用,https://neurips.cc/virtual/2026/poster/152812,verified arXiv and official page,arXiv:2608.01718 and official NeurIPS 2026 program listing.,83
+82,038,FastServe: Iteration-Level Preemptive Scheduling for Large Language Model Inference,NSDI 2026,已出版,https://www.usenix.org/conference/nsdi26/presentation/wu-bingyang,Published archival record,USENIX NSDI 2026 archival proceedings (pp. 57-74).,84
+83,211,TokenFlow: Responsive LLM Text Streaming Serving under Request Burst via Preemptive Scheduling,EuroSys 2026,已出版,https://doi.org/10.1145/3767295.3769328,Published archival record,,85
+84,043,BATON: Enhancing Batch-wise Inference Efficiency for Large Language Models via Dynamic Re-batching,WWW 2025,已出版,https://doi.org/10.1145/3696410.3714950,Published archival record,,86
+85,055,LoongServe: Efficiently Serving Long-Context Large Language Models with Elastic Sequence Parallelism,SOSP 2024,已出版,https://doi.org/10.1145/3694715.3695948,Published archival record,,87
+86,200,FastTree: Optimizing Attention Kernel and Runtime for Tree-Structured LLM Inference,MLSys 2025,已出版,https://proceedings.mlsys.org/paper_files/paper/2025/hash/96894468eb44631a32d7ebd56f9892c7-Abstract-Conference.html,Published archival record,,88
+87,192,BatchGen: An Architecture for Scalable and Efficient Batch Inference,OSDI 2026,已出版,https://www.usenix.org/conference/osdi26/presentation/xu-tairan,Published archival record,,89
+88,039,Fairness in Serving Large Language Models,OSDI 2024,已出版,https://www.usenix.org/conference/osdi24/presentation/sheng,Published archival record,,90
+89,042,Queue Management for SLO-Oriented Large Language Model Serving,SoCC 2024,已出版,https://doi.org/10.1145/3698038.3698523,Published archival record,,91
+90,041,Llumnix: Dynamic Scheduling for Large Language Model Serving,OSDI 2024,已出版,https://www.usenix.org/conference/osdi24/presentation/sun-biao,Published archival record,,92
+91,181,JITServe: SLO-aware LLM Serving with Imprecise Request Information,NSDI 2026,已出版,https://www.usenix.org/conference/nsdi26/presentation/zhang-wei,Published archival record,,93
+92,182,Libra: Flexible Request Partitioning and Scheduling for Serving Unbalanced and Dynamic LLM Workloads,NSDI 2026,已出版,https://www.usenix.org/conference/nsdi26/presentation/ruan-libra,Published archival record,,94
+93,184,Simple Is Better: Multiplication May Be All You Need for LLM Request Scheduling,OSDI 2026,已出版,https://www.usenix.org/conference/osdi26/presentation/zhang-dingyan,Published archival record,,95
+94,040,LLM Query Scheduling with Prefix Reuse and Latency Constraints,NeurIPS 2025,已出版,https://papers.nips.cc/paper_files/paper/2025/hash/878bbdf6227315995c207561211ddb53-Abstract-Conference.html,Published archival record,,96
+95,201,Apt-Serve: Adaptive Request Scheduling on Hybrid Cache for Scalable LLM Inference Serving,SIGMOD 2025,研究论文录用，正式发表在 PACMMOD,https://doi.org/10.1145/3725394,Published archival record,Keep acceptance evidence outside formal bibliography,97
+96,054,Parrot: Efficient Serving of LLM-based Applications with Semantic Variable,OSDI 2024,已出版,https://www.usenix.org/conference/osdi24/presentation/lin-chaofan,Published archival record,,98
+97,183,FlexLLM: Token-Level Co-Serving of LLM Inference and Finetuning with SLO Guarantees,NSDI 2026,已出版,https://www.usenix.org/conference/nsdi26/presentation/oliaro,Published archival record,,99
+98,056,AlpaServe: Statistical Multiplexing with Model Parallelism for Deep Learning Serving,OSDI 2023,已出版,https://www.usenix.org/conference/osdi23/presentation/li-zhouhan,Published archival record,,100
+99,044,MuxServe: Flexible Spatial-Temporal Multiplexing for Multiple LLM Serving,ICML 2024,已出版,https://proceedings.mlr.press/v235/duan24a.html,Published archival record,,101
+100,185,Prism: Cost-Efficient Multi-LLM Serving via GPU Memory Ballooning,OSDI 2026,已出版,https://www.usenix.org/conference/osdi26/presentation/yu-shan,Published archival record,,102
+101,045,Punica: Multi-Tenant LoRA Serving,MLSys 2024,已出版,https://proceedings.mlsys.org/paper_files/paper/2024/hash/054de805fcceb78a201f5e9d53c85908-Abstract-Conference.html,Published archival record,,103
+102,046,S-LoRA: Scalable Serving of Thousands of LoRA Adapters,MLSys 2024,已出版,https://proceedings.mlsys.org/paper_files/paper/2024/hash/906419cd502575b617cc489a1a696a67-Abstract-Conference.html,Published archival record,,104
+103,180,dLoRA: Dynamically Orchestrating Requests and Adapters for LoRA LLM Serving,OSDI 2024,已出版,https://www.usenix.org/conference/osdi24/presentation/wu-bingyang,Published archival record,,105
+104,049,Splitwise: Efficient Generative LLM Inference Using Phase Splitting,ISCA 2024,已出版,https://doi.org/10.1109/isca59077.2024.00019,Published archival record,,106
+105,051,vAttention: Dynamic Memory Management for Serving LLMs without PagedAttention,ASPLOS 2025,已出版,https://doi.org/10.1145/3669940.3707256,Published archival record,,107
+106,052,FlashInfer: Efficient and Customizable Attention Engine for LLM Inference Serving,MLSys 2025,已出版,https://proceedings.mlsys.org/paper_files/paper/2025/hash/dbf02b21d77409a2db30e56866a8ab3a-Abstract-Conference.html,Published archival record,,108
+107,053,NanoFlow: Towards Optimal Large Language Model Serving Throughput,OSDI 2025,已出版,https://www.usenix.org/conference/osdi25/presentation/zhu-kan,Published archival record,,109
+108,189,MorphServe: Efficient and Workload-Aware LLM Serving via Runtime Quantized Layer Swapping and KV Cache Resizing,MLSys 2026,已出版,https://proceedings.mlsys.org/paper_files/paper/2026/hash/8144a9d62e506af0fcdeac0e456b2710-Abstract-Conference.html,Published archival record,,110
+109,190,Stream2LLM: Overlap Context Streaming and Prefill for Reduced Time-to-First-Token,MLSys 2026,已出版,https://proceedings.mlsys.org/paper_files/paper/2026/hash/3b3889d313ba9476c12c2d77ea66b24f-Abstract-Conference.html,Published archival record,,111
+110,057,ServeGen: Workload Characterization and Generation of Large Language Model Serving in Production,NSDI 2026,已出版,https://www.usenix.org/conference/nsdi26/presentation/xiang-servegen,Published archival record,,112
+111,058,VIDUR: A LARGE-SCALE SIMULATION FRAMEWORK FOR LLM INFERENCE,MLSys 2024,已出版,https://proceedings.mlsys.org/paper_files/paper/2024/hash/b74a8de47d2b3c928360e0a011f48351-Abstract-Conference.html,Published archival record,,113
+112,191,ProfInfer: An eBPF-based Fine-Grained LLM Inference Profiler,MLSys 2026,已出版,https://proceedings.mlsys.org/paper_files/paper/2026/hash/03dbc11a22e79cd38bea53cf518c2371-Abstract-Conference.html,Published archival record,,114
+113,077,Blockwise Parallel Decoding for Deep Autoregressive Models,NeurIPS 2018,已出版,https://papers.nips.cc/paper_files/paper/2018/hash/c4127b9194fe8562c64dc0f5bf2c93bc-Abstract.html,Published archival record,,115
+114,060,SpecInfer: Accelerating Large Language Model Serving with Tree-based Speculative Inference and Verification,ASPLOS 2024,已出版,https://doi.org/10.1145/3620666.3651335,Published archival record,,116
+115,061,EAGLE: Speculative Sampling Requires Rethinking Feature Uncertainty,ICML 2024,已出版,https://proceedings.mlr.press/v235/li24bt.html,Published archival record,,117
+116,079,EAGLE-2: Faster Inference of Language Models with Dynamic Draft Trees,EMNLP 2024,已出版,https://doi.org/10.18653/v1/2024.emnlp-main.422,Published archival record,,118
+117,080,EAGLE-3: Scaling up Inference Acceleration of Large Language Models via Training-Time Test,NeurIPS 2025,已出版,https://proceedings.neurips.cc/paper_files/paper/2025/hash/c7b5a35ea98b62512a869c19ea7b03cb-Abstract-Conference.html,Published archival record,,119
+118,065,Sequoia: Scalable and Robust Speculative Decoding,NeurIPS 2024,已出版,https://proceedings.neurips.cc/paper_files/paper/2024/hash/ea1f5f0878d43ff4fb8bf64ef4a2326c-Abstract-Conference.html,Published archival record,,120
+119,204,OPT-Tree: Speculative Decoding with Adaptive Draft Tree Structure,ACL 2025 · TACL 展示,论文由 TACL 录用并发表，列入 ACL 的 TACL 论文名单,https://doi.org/10.1162/tacl_a_00735,Published archival record,Keep acceptance evidence outside formal bibliography,121
+120,078,Medusa: Simple LLM Inference Acceleration Framework with Multiple Decoding Heads,ICML 2024,已出版,https://proceedings.mlr.press/v235/cai24b.html,Published archival record,,122
+121,066,LayerSkip: Enabling Early Exit Inference and Self-Speculative Decoding,ACL 2024,已出版,https://doi.org/10.18653/v1/2024.acl-long.681,Published archival record,,123
+122,068,Draft & Verify: Lossless Large Language Model Acceleration via Self-Speculative Decoding,ACL 2024,已出版,https://doi.org/10.18653/v1/2024.acl-long.607,Published archival record,,124
+123,082,Break the Sequential Dependency of LLM Inference Using Lookahead Decoding,ICML 2024,已出版,https://proceedings.mlr.press/v235/fu24a.html,Published archival record,,125
+124,198,Draft Model Knows When to Stop: Self-Verification Speculative Decoding for Long-Form Generation,EMNLP 2025,已出版,https://aclanthology.org/2025.emnlp-main.844/,Published archival record,,126
+125,064,REST: Retrieval-Based Speculative Decoding,NAACL 2024,已出版,https://doi.org/10.18653/v1/2024.naacl-long.88,Published archival record,,127
+126,074,SuffixDecoding: Extreme Speculative Decoding for Emerging AI Applications,NeurIPS 2025,已出版,https://doi.org/10.52202/085713-4211,Published archival record,,128
+127,067,DistillSpec: Improving Speculative Decoding via Knowledge Distillation,ICLR 2024,已出版,https://proceedings.iclr.cc/paper_files/paper/2024/hash/8766fbc68e1ed1cdef712ce273e0a363-Abstract-Conference.html,Published archival record,,129
+128,197,Ouroboros: Generating Longer Drafts Phrase by Phrase for Faster Speculative Decoding,EMNLP 2024,已出版,https://aclanthology.org/2024.emnlp-main.742/,Published archival record,,130
+129,063,Speculative Decoding with Big Little Decoder,NeurIPS 2023,已出版,https://doi.org/10.52202/075280-1705,Published archival record,,131
+130,070,SpecDec++: Boosting Speculative Decoding via Adaptive Candidate Lengths,COLM 2025,已出版,https://openreview.net/forum?id=Y131N9fUbU,Published archival record,,132
+131,071,PEARL: Parallel Speculative Decoding with Adaptive Draft Length,ICLR 2025,已出版,https://proceedings.iclr.cc/paper_files/paper/2025/hash/03b1043052700b1a471996b0baf309d4-Abstract-Conference.html,Published archival record,,133
+132,072,Block Verification Accelerates Speculative Decoding,ICLR 2025,已出版,https://proceedings.iclr.cc/paper_files/paper/2025/hash/3e710b42b1a9ed898f607ec0f4fcc971-Abstract-Conference.html,Published archival record,,134
+133,199,SpecHub: Provable Acceleration to Multi-Draft Speculative Decoding,EMNLP 2024,已出版,https://aclanthology.org/2024.emnlp-main.1148/,Published archival record,,135
+134,069,TriForce: Lossless Acceleration of Long Sequence Generation with Hierarchical Speculative Decoding,COLM 2024,已出版,https://openreview.net/forum?id=HVK6nl3i97,Published archival record,,136
+135,081,MagicDec: Breaking the Latency-Throughput Tradeoff for Long Context Generation with Speculative Decoding,ICLR 2025,已出版,https://proceedings.iclr.cc/paper_files/paper/2025/hash/13f972adf12bdf886583d48cd528002f-Abstract-Conference.html,Published archival record,,137
+136,195,LongSpec: Long-Context Lossless Speculative Decoding with Efficient Drafting and Verification,ACL 2026,已出版,https://aclanthology.org/2026.acl-long.83/,Published archival record,,138
+137,196,HeteroSpec: Leveraging Contextual Heterogeneity for Efficient Speculative Decoding,ACL 2026,已出版,https://aclanthology.org/2026.acl-long.589/,Published archival record,,139
+138,193,TETRIS: Optimal Draft Token Selection for Batch Speculative Decoding,ACL 2025,已出版,https://aclanthology.org/2025.acl-long.1598/,Published archival record,,140
+139,194,AgentSpec: Speculative Decoding for Batch Inference of LLM Agents,EMNLP 2026,已出版,https://aclanthology.org/2026.emnlp-main.585/,Published archival record,,141
+140,075,AdaServe: Accelerating Multi-SLO LLM Serving with SLO-Customized Speculative Decoding,EuroSys 2026,已出版,https://doi.org/10.1145/3767295.3769315,Published archival record,,142
+141,062,Online Speculative Decoding,ICML 2024,已出版,https://proceedings.mlr.press/v235/liu24y.html,Published archival record,,143
+142,073,How Speculative Can Speculative Decoding Be?,LREC-COLING 2024,已出版,https://aclanthology.org/2024.lrec-main.725/,Published archival record,,144
+143,011,SPEED-Bench: A Unified and Diverse Benchmark for Speculative Decoding,ICML 2026,已出版,https://proceedings.mlr.press/v306/abramovich26a.html,Published archival record,,145
+144,126,Timing Channels in Adaptive Neural Networks,NDSS 2024,已出版,https://doi.org/10.14722/ndss.2024.24125,Published archival record,,146
+145,127,Prediction Privacy in Distributed Multi-Exit Neural Networks: Vulnerabilities and Solutions,ACM CCS 2023,已出版,https://doi.org/10.1145/3576915.3623069,Published archival record,,147
+146,148,Invalidate+Compare: A Timer-Free GPU Cache Attack Primitive,USENIX Security 2024,已出版,https://www.usenix.org/conference/usenixsecurity24/presentation/zhang-zhenkai,Published archival record,,148
+147,120,Security and Performance Implications of GPU Cache Eviction Priority Hints,MICRO 2025,已出版,https://doi.org/10.1145/3725843.3756116,Published archival record,,149
+148,188,Inference in the Shadows: Taming Memory Bandwidth Contention in Mobile LLM Inference with Sereno,OSDI 2026,已出版,https://www.usenix.org/conference/osdi26/presentation/xin,Published archival record,,150
+149,147,Mitigating Ciphertext Side-Channel Attacks against TEE-Shielded Neural Networks,ACM CCS 2026,已出版,https://doi.org/10.1145/3830454.3846817,Published archival record,,151
+150,113,Confidential LLM Inference: Performance and Cost Across CPU and GPU TEEs,IISWC 2025,已出版,https://doi.org/10.1109/iiswc66894.2025.00017,Published archival record,,152
+151,124,Graviton: Trusted Execution Environments on GPUs,OSDI 2018,已出版,https://www.usenix.org/conference/osdi18/presentation/volos,Published archival record,,153
+152,151,ACAI: Protecting Accelerator Execution with Arm Confidential Computing Architecture,USENIX Security 2024,已出版,https://www.usenix.org/conference/usenixsecurity24/presentation/sridhara,Published archival record,,154
+153,115,Securing AI Inference in the Cloud: Is CPU-GPU Confidential Computing Ready?,IEEE CLOUD 2024,已出版,https://doi.org/10.1109/cloud62652.2024.00028,Published archival record,,155
+154,114,Your Inference Request Will Become a Black Box: Confidential Inference for Cloud-based Large Language Models,ACL 2026,已出版,https://doi.org/10.18653/v1/2026.acl-long.4,Published archival record,,156
+155,083,MISO: exploiting multi-instance GPU capability on multi-tenant GPU clusters,SoCC 2022,已出版,https://doi.org/10.1145/3542929.3563510,Published archival record,,157
+156,084,Serving Heterogeneous Machine Learning Models on Multi-GPU Servers with Spatio-Temporal Sharing,USENIX ATC 2022,已出版,https://www.usenix.org/conference/atc22/presentation/choi-seungbeom,Published archival record,,158
+157,085,"Orion: Interference-aware, Fine-grained GPU Sharing for ML Applications",EuroSys 2024,已出版,https://doi.org/10.1145/3627703.3629578,Published archival record,,159
+158,186,Efficient Performance-Aware GPU Sharing with Compatibility and Isolation through Kernel Space Interception,USENIX ATC 2025,已出版,https://www.usenix.org/conference/atc25/presentation/zhang-shulai,Published archival record,,160
+159,118,Guardian: Safe GPU Sharing in Multi-Tenant Environments,Middleware 2024,已出版,https://doi.org/10.1145/3652892.3700768,Published archival record,,161
+160,187,"Nixie: Efficient, Transparent Temporal Multiplexing for Consumer GPUs",OSDI 2026,已出版,https://www.usenix.org/conference/osdi26/presentation/xu-yechen,Published archival record,,162
+161,140,TIMESLICE-SANDWICH: A GPU Side-Channel Attack Exploiting Time-Sliced Scheduling,USENIX Security 2026,已出版,https://www.usenix.org/conference/usenixsecurity26/presentation/kim-hodong,Published archival record,,163
+162,122,Exploiting TLBs in Virtualized GPUs for Cross-VM Side-Channel Attacks,NDSS 2026,已出版,https://doi.org/10.14722/ndss.2026.231480,Published archival record,,164
+163,121,Spy in the GPU-box: Covert and Side Channel Attacks on Multi-GPU Systems,ISCA 2023,已出版,https://doi.org/10.1145/3579371.3589080,Published archival record,,165
+164,123,Leaky Buddies: Cross-Component Covert Channels on Integrated CPU-GPU Systems,ISCA 2021,已出版,https://doi.org/10.1109/isca52012.2021.00080,Published archival record,,166
+165,096,Spot Me if You Can: Uncovering Spoken Phrases in Encrypted VoIP Conversations,IEEE S&P 2008,已出版,https://doi.org/10.1109/SP.2008.21,Published archival record,,167
+166,095,"Side-Channel Leaks in Web Applications: A Reality Today, a Challenge Tomorrow",IEEE S&P 2010,已出版,https://doi.org/10.1109/SP.2010.20,Published archival record,,168
+167,163,Spying through Your Voice Assistants: Realistic Voice Command Fingerprinting,USENIX Security 2023,已出版,https://www.usenix.org/conference/usenixsecurity23/presentation/ahmed-dilawer,Published archival record,,169
+168,164,Athena: Analyzing and Quantifying Side Channels of Transport Layer Protocols,USENIX Security 2024,已出版,https://www.usenix.org/conference/usenixsecurity24/presentation/yu-feiyang,Published archival record,,170
+169,161,An Input-Agnostic Hierarchical Deep Learning Framework for Traffic Fingerprinting,USENIX Security 2023,已出版,https://www.usenix.org/conference/usenixsecurity23/presentation/qu,Published archival record,,171
+170,162,Subverting Website Fingerprinting Defenses with Robust Traffic Representation,USENIX Security 2023,已出版,https://www.usenix.org/conference/usenixsecurity23/presentation/shen-meng,Published archival record,,172
+171,109,A Critical Evaluation of Website Fingerprinting Attacks,ACM CCS 2014,已出版,https://doi.org/10.1145/2660267.2660368,Published archival record,,173
+172,110,Revisiting Assumptions for Website Fingerprinting Attacks,AsiaCCS 2019,已出版,https://doi.org/10.1145/3321705.3329802,Published archival record,,174
+173,165,Time and Time Again: Leveraging TCP Timestamps to Improve Remote Timing Attacks,NDSS 2026,已出版,https://www.ndss-symposium.org/ndss-paper/time-and-time-again-leveraging-tcp-timestamps-to-improve-remote-timing-attacks/,Published archival record,,175
+174,155,"PlanetServe: A Decentralized, Scalable, and Privacy-Preserving Overlay for Democratizing Large Language Model Serving",NSDI 2026,已出版,https://www.usenix.org/conference/nsdi26/presentation/fang,Published archival record,,176
+175,076,"Streaming, Fast and Slow: Cognitive Load-Aware Streaming for Efficient LLM Serving",UIST 2025,已出版,https://doi.org/10.1145/3746059.3747721,Published archival record,,177
+176,128,Time Protection: The Missing OS Abstraction,EuroSys 2019,已出版,https://doi.org/10.1145/3302424.3303976,Published archival record,,178
+177,129,Principled Microarchitectural Isolation on Cloud CPUs,ACM CCS 2024,已出版,https://doi.org/10.1145/3658644.3690183,Published archival record,,179
+178,132,TimeCache: Using Time to Eliminate Cache Side Channels when Sharing Software,ISCA 2021,已出版,https://doi.org/10.1109/isca52012.2021.00037,Published archival record,,180
+179,133,DAWG: A Defense Against Cache Timing Attacks in Speculative Execution Processors,MICRO 2018,已出版,https://doi.org/10.1109/micro.2018.00083,Published archival record,,181
+180,134,Chunked-Cache: On-Demand and Scalable Cache Isolation for Security Architectures,NDSS 2022,已出版,https://doi.org/10.14722/ndss.2022.23110,Published archival record,,182
+181,135,HybCache: Hybrid Side-Channel-Resilient Caches for Trusted Execution Environments,USENIX Security 2020,已出版,https://www.usenix.org/conference/usenixsecurity20/presentation/dessouky,Published archival record,,183
+182,150,Composable Cachelets: Protecting Enclaves from Cache Side-Channel Attacks,USENIX Security 2022,已出版,https://www.usenix.org/conference/usenixsecurity22/presentation/townley,Published archival record,,184
+183,136,A Software Approach to Defeating Side Channels in Last-Level Caches,ACM CCS 2016,已出版,https://doi.org/10.1145/2976749.2978324,Published archival record,,185
+184,137,Düppel: retrofitting commodity operating systems to mitigate cache side channels in the cloud,ACM CCS 2013,已出版,https://doi.org/10.1145/2508859.2516741,Published archival record,,186
+185,138,DAGguise: mitigating memory timing side channels,ASPLOS 2022,已出版,https://doi.org/10.1145/3503222.3507747,Published archival record,,187
+186,119,GPUGuard: Mitigating Contention-Based Side and Covert Channel Attacks on GPUs,ICS 2019,已出版,https://doi.org/10.1145/3330345.3330389,Published archival record,,188
+187,212,Efficient Memory Side-Channel Protection for Embedding Generation in Machine Learning,HPCA 2025,已出版,https://doi.org/10.1109/HPCA61900.2025.00041,Published archival record,,189
+188,101,Traffic Morphing: An Efficient Defense Against Statistical Traffic Analysis,NDSS 2009,已出版,https://www.ndss-symposium.org/ndss2009/traffic-morphing-efficient-defense-against-statistical-traffic-analysis/,Published archival record,,190
+189,102,Effective attacks and provable defenses for website fingerprinting,USENIX Security 2014,已出版,https://www.usenix.org/conference/usenixsecurity14/technical-sessions/presentation/wang_tao,Published archival record,,191
+190,103,A Systematic Approach to Developing and Evaluating Website Fingerprinting Defenses,ACM CCS 2014,已出版,https://doi.org/10.1145/2660267.2660362,Published archival record,,192
+191,104,Toward an Efficient Website Fingerprinting Defense,ESORICS 2016,已出版,https://doi.org/10.1007/978-3-319-45744-4_2,Published archival record,,193
+192,105,Walkie-talkie: an efficient defense against passive website fingerprinting attacks,USENIX Security 2017,已出版,https://www.usenix.org/conference/usenixsecurity17/technical-sessions/presentation/wang-tao,Published archival record,,194
+193,106,Surakav: Generating Realistic Traces for a Strong Website Fingerprinting Defense,IEEE S&P 2022,已出版,https://doi.org/10.1109/sp46214.2022.9833722,Published archival record,,195
+194,202,RegulaTor: A Straightforward Website Fingerprinting Defense,PETS 2022,会议录用，正式发表在 PoPETs,https://doi.org/10.2478/popets-2022-0049,Published archival record,Keep acceptance evidence outside formal bibliography,196
+195,159,Zero-delay Lightweight Defenses against Website Fingerprinting,USENIX Security 2020,已出版,https://www.usenix.org/conference/usenixsecurity20/presentation/gong,Published archival record,,197
+196,205,Website Fingerprinting Defenses at the Application Layer,PETS 2017,会议录用，正式发表在 PoPETs,https://doi.org/10.1515/popets-2017-0023,Published archival record,Keep acceptance evidence outside formal bibliography,198
+197,160,QCSD: A QUIC Client-Side Website-Fingerprinting Defence Framework,USENIX Security 2022,已出版,https://www.usenix.org/conference/usenixsecurity22/presentation/smith,Published archival record,,199
+198,166,Near-Optimal Constrained Padding for Object Retrievals with Dependencies,USENIX Security 2024,已出版,https://www.usenix.org/conference/usenixsecurity24/presentation/jain,Published archival record,,200
+199,111,Mitigating Network Side Channel Leakage for Stream Processing Systems in Trusted Execution Environments,DEBS 2018,已出版,https://doi.org/10.1145/3210284.3210286,Published archival record,,201
+200,130,Predictive mitigation of timing channels in interactive systems,ACM CCS 2011,已出版,https://doi.org/10.1145/2046707.2046772,Published archival record,,202
+201,131,Quantitative Mitigation of Timing Side Channels,CAV 2019,已出版,https://doi.org/10.1007/978-3-030-25540-4_8,Published archival record,,203
+202,112,Cease at the Ultimate Goodness: Towards Efficient Website Fingerprinting Defense via Iterative Mutual Information Minimization,NDSS 2026,已出版,https://www.ndss-symposium.org/ndss-paper/cease-at-the-ultimate-goodness-towards-efficient-website-fingerprinting-defense-via-iterative-mutual-information-minimization/,Published archival record,,204
+203,153,SMASH: Scalable Maliciously Secure Hybrid Multi-party Computation Framework for Privacy-Preserving Large Language Models,USENIX Security 2026,已出版,https://www.usenix.org/conference/usenixsecurity26/presentation/lv,Published archival record,,205
+204,116,BumbleBee: Secure Two-party Inference Framework for Large Transformers,NDSS 2025,已出版,https://doi.org/10.14722/ndss.2025.230057,Published archival record,,206
+205,117,Nimbus: Secure and Efficient Two-Party Inference for Transformers,NeurIPS 2024,已出版,https://doi.org/10.52202/079017-0680,Published archival record,,207
+206,154,Breaking the Layer Barrier: Remodeling Private Transformer Inference with Hybrid CKKS and MPC,USENIX Security 2025,已出版,https://www.usenix.org/conference/usenixsecurity25/presentation/xu-tianshi,Published archival record,,208
+207,093,MPCache: MPC-Friendly KV Cache Eviction for Efficient Private LLM Inference,NeurIPS 2025,已出版,https://proceedings.neurips.cc/paper_files/paper/2025/hash/8c2df4c35cdbee764ebb9e9d0acd5197-Abstract-Conference.html,Published archival record,,209
+208,156,CacheQL: Quantifying and Localizing Cache Side-Channel Vulnerabilities in Production Software,USENIX Security 2023,已出版,https://www.usenix.org/conference/usenixsecurity23/presentation/yuan-yuanyuan-cacheql,Published archival record,USENIX Security 2023 archival proceedings (pp. 2009-2026).,211
+209,203,"Bayes, not Naïve: Security Bounds on Website Fingerprinting Defenses",PETS 2017,会议录用，正式发表在 PoPETs,https://doi.org/10.1515/popets-2017-0046,Published archival record,Keep acceptance evidence outside formal bibliography,212

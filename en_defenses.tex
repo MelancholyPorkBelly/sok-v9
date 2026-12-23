@@ -1,0 +1,21 @@
+\begin{table*}[t]
+\centering
+\caption{Protection objectives, reference policies, security outcomes, and serving costs across representative defenses}
+\label{tab:defense}
+\tabform
+\begin{tabularx}{\linewidth}{@{}L{.113\linewidth}L{.133\linewidth}L{.146\linewidth}L{.19\linewidth}L{.165\linewidth}Y@{}}
+\toprule
+\thdr{Scope / Domain}&\thdr{Study and target}&\thdr{Reference and control}&\thdr{Protection evidence}&\thdr{Cost and unit}&\thdr{Residual exposure}\\
+\midrule
+LLM-native & User partitions~\cite{r14}, cache hits & Open sharing to per-user trees & 70B AUC at eight tokens fell from 0.995 to 0.499. At four tokens it fell to 0.365. & TTFT $+6.64$--$17.84\%$ (shared prefix), $+3.82$--$10.3\%$ (distinct) & Other queues, hardware and links can remain shared.\\
+LLM-native&CacheSolidarity~\cite{r15}, cross-user hits&Strict per-user isolation to selective isolation&Enforces structural equivalence for entries meeting Theorem~4.1 conditions&Up to 70\% higher reuse and up to $\sim 30\%$ lower latency&Excludes first-entry hits and unflagged prefixes\\
+LLM-native&Embedding access~\cite{r12}, shared pages&Zero-copy loading disabled&Removes shared read-only physical page path on CPU host&Startup loading $+17\%$, multi-instance RAM $+32\%$&Steady-state per-request latency impact unmeasured\\
+Agent egress&Decoy requests~\cite{r42}, agent intent&No defense to five concurrent decoys&OBELS functional score fell 0.770 to 0.565; domain-type 0.735 to 0.590&Five extra agent queries per real prompt (bytes/delay separate)&Substantial residual behavioral similarity persists\\
+\midrule
+Adjacent KV&KV-Cloak~\cite{r30}, exposed KV state&Plaintext KV tensors to fused masked KV&Inversion from leaked tensors fell near random-noise floor&15.41~ms/GB ($\sim 0.45\%$ prefill latency at block size 16)&Cache-hit timing distinguishability not evaluated\\
+Confidential computing&Confidential inference~\cite{r152}, plaintext access&Bare metal to TDX; standard to CC GPU&Restricts direct memory access; microarchitectural traces untested&1-socket TDX 5.51\%--10.68\%; H100 CC loss 4.36\%--7.89\% (128-token prompt, varies with batch size)&Host tokenization/sparsity and HBM/NVLink gaps remain\\
+Transferred WF&FRUGAL~\cite{r204}, website identity&Unshaped to MI-minimizing traffic shaping&Undefended DF fell 98.27\% to 2.68\% (30\% BWO); under adversarial retraining, 43.93\% at 30\% and 9.42\% at 80\% BWO&30\% BWO (undefended); 80\% BWO for $<10\%$ adaptive DF&Evaluated on static websites; LLM text recovery untested\\
+\bottomrule
+\end{tabularx}
+\tnote{TTFT measures time to first token. Bandwidth overhead (BWO) measures additional traffic. A percentage in one unit cannot rank controls measured in the other. Results retain the reference policies and workload conditions of the individual studies.}
+\end{table*}

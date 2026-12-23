@@ -1,0 +1,12 @@
+4 & Both & Response lengths & A4 & Observable encrypted stream & 1 & 1 & 1 & 1 & 1\\
+5 & Both & Expert activity & A2 & Co-residency on CPU or GPU & 1 & 1 & 1 & 0 & 0\\
+8 & Both & Prefix reuse & A1 & Cross-user prefix state & 1 & 0 & 0 & 0 & 0\\
+9 & Both & Prefix reuse (audit) & A1 & Cross-user prefix state & 1 & 0 & 0 & 0 & 0\\
+10 & Both & Response lengths & A4 & Observable encrypted stream & 1 & 1 & 1 & 1 & 1\\
+11 & Both & CPU tokenization & A3 & Untrusted host with the reported visibility & 1 & 1 & 1 & 1 & 0\\
+12 & Both & Embedding access & A2 & Shared read-only CPU pages & 1 & 1 & 1 & 0 & 0\\
+13 & Final only & Accelerator sharing & A2 & Two MIG instances on the same GPU & 1 & 1 & 0 & 0 & 0\\
+29 & Coder 2 only & Direct KV access & A3 & Readable KV tensors beyond timing alone & ? & ? & ? & 0 & 0\\
+41 & Both & Agent egress & A4 & Observable outbound traffic & 1 & 1 & 1 & 1 & 1\\
+62 & Both & Prefix and semantic reuse & A1 & Cross-user cache state & 1 & 0 & 0 & 0 & 0\\
+63 & Both & Prefix and semantic reuse & A1 & Cross-user cache state & 1 & 0 & 0 & 0 & 0\\

@@ -1,0 +1,64 @@
+﻿source_key,field,field_key,coder_1_label,coder_2_label,normalized_coder_1_label,normalized_coder_2_label
+r113,Role,role_in_sok,mechanism/performance,benchmark/evaluation,mechanism/performance,benchmark/evaluation
+r146,Role,role_in_sok,benchmark/evaluation,attack/audit,benchmark/evaluation,attack/audit
+r147,Role,role_in_sok,defense,attack/audit,defense,attack/audit
+r149,Role,role_in_sok,benchmark/evaluation,attack/audit,benchmark/evaluation,attack/audit
+r152,Role,role_in_sok,benchmark/evaluation,defense,benchmark/evaluation,defense
+r170,Role,role_in_sok,attack/audit,benchmark/evaluation,attack/audit,benchmark/evaluation
+r211,Role,role_in_sok,benchmark/evaluation,defense,benchmark/evaluation,defense
+r13,Scope class,scope_class,Core LLM-Serving Indirect Side Channel,Transferred Non-LLM Primitive,Core LLM-Serving Indirect Side Channel,Transferred Non-LLM Primitive
+r146,Scope class,scope_class,Benchmark / evaluation context,Transferred Non-LLM Primitive,Benchmark / evaluation context,Transferred Non-LLM Primitive
+r152,Scope class,scope_class,Benchmark / evaluation context,Defense / mitigation context,Benchmark / evaluation context,Defense / mitigation context
+r191,Scope class,scope_class,Benchmark / evaluation context,Mechanism / performance context,Benchmark / evaluation context,Mechanism / performance context
+r211,Scope class,scope_class,Benchmark / evaluation context,Defense / mitigation context,Benchmark / evaluation context,Defense / mitigation context
+r30,Scope class,scope_class,Adjacent LLM Security Threat,Core LLM-Serving Indirect Side Channel,Adjacent LLM Security Threat,Core LLM-Serving Indirect Side Channel
+r146,Counterfactual verdict,counterfactual_verdict,Not assessed (benchmark/metric),Survives Dedicated Physical Host,Not assessed (benchmark/metric),Survives Dedicated Physical Host
+r160,Counterfactual verdict,counterfactual_verdict,Not assessed (mechanism/background),Not applicable (defense study),Not assessed/background,Not applicable/defense
+r170,Counterfactual verdict,counterfactual_verdict,Survives Dedicated Physical Host,Not assessed (benchmark/metric),Survives Dedicated Physical Host,Not assessed (benchmark/metric)
+r191,Counterfactual verdict,counterfactual_verdict,Not assessed (benchmark/metric),Not applicable (mechanism/performance study),Not assessed (benchmark/metric),Not assessed/background
+r29,Counterfactual verdict,counterfactual_verdict,Not assessed (benchmark/metric),Deployment-Dependent,Not assessed (benchmark/metric),Deployment-Dependent
+r112,Attribution status,attribution_status,Not assessed (background record),Not applicable (benchmark/metric),Not assessed/background,Not applicable (benchmark/metric)
+r114,Attribution status,attribution_status,Not assessed (background record),Not applicable (benchmark/metric),Not assessed/background,Not applicable (benchmark/metric)
+r146,Attribution status,attribution_status,Not applicable (benchmark/metric),Not established in source record,Not applicable (benchmark/metric),Not established in source record
+r149,Attribution status,attribution_status,Not applicable (benchmark/metric),Not established in source record,Not applicable (benchmark/metric),Not established in source record
+r152,Attribution status,attribution_status,Not applicable (benchmark/metric),Not applicable (defense study),Not applicable (benchmark/metric),Not applicable (defense study)
+r166,Attribution status,attribution_status,Content recovery reported; user attribution requires separate evidence,Not established in source record,Content recovery reported; user attribution requires separate evidence,Not established in source record
+r170,Attribution status,attribution_status,Not established in source record,Not applicable (benchmark/metric),Not established in source record,Not applicable (benchmark/metric)
+r172,Attribution status,attribution_status,Not established in source record,Cross-session trait inference requires supplied session linkage; shared-gateway attribution untested,Not established in source record,Cross-session trait inference requires supplied session linkage; shared-gateway attribution untested
+r173,Attribution status,attribution_status,Not assessed (background record),Not applicable (benchmark/metric),Not assessed/background,Not applicable (benchmark/metric)
+r29,Attribution status,attribution_status,Not applicable (benchmark/metric),Not established in source record,Not applicable (benchmark/metric),Not established in source record
+r5,Attribution status,attribution_status,Illness-class inference from expert-load traces; no whole-response recovery or concurrent-user attribution established,Not established in source record,Illness-class inference from expert-load traces; no whole-response recovery or concurrent-user attribution established,Not established in source record
+r80,Attribution status,attribution_status,Not applicable (defense study),Not applicable (mechanism/performance study),Not applicable (defense study),Not assessed/background
+r81,Attribution status,attribution_status,Not applicable (defense study),Not applicable (mechanism/performance study),Not applicable (defense study),Not assessed/background
+r82,Attribution status,attribution_status,Not established in source record,Not applicable (defense study),Not established in source record,Not applicable (defense study)
+r112,Prior-baseline status,prior_baseline_status,Not assessed (background record),Conditional prior baseline reported,Not assessed/background,Conditional prior baseline reported
+r146,Prior-baseline status,prior_baseline_status,Not applicable (benchmark/metric),No matched prior-only baseline reported in source record,Not applicable (benchmark/metric),No matched prior-only baseline reported in source record
+r147,Prior-baseline status,prior_baseline_status,Not applicable (defense study),No matched prior-only baseline reported in source record,Not applicable (defense study),No matched prior-only baseline reported in source record
+r152,Prior-baseline status,prior_baseline_status,Not applicable (benchmark/metric),Not applicable (defense study),Not applicable (benchmark/metric),Not applicable (defense study)
+r161,Prior-baseline status,prior_baseline_status,Not assessed (background record),Not applicable (defense study),Not assessed/background,Not applicable (defense study)
+r174,Prior-baseline status,prior_baseline_status,No matched prior-only baseline reported in source record,Conditional prior baseline reported,No matched prior-only baseline reported in source record,Conditional prior baseline reported
+r191,Prior-baseline status,prior_baseline_status,Not applicable (benchmark/metric),Not applicable (mechanism/performance study),Not applicable (benchmark/metric),Not assessed/background
+r23,Prior-baseline status,prior_baseline_status,Not applicable (benchmark/metric),Not applicable (survey/SoK),Not applicable (benchmark/metric),Not applicable (survey/SoK)
+r28,Prior-baseline status,prior_baseline_status,Not applicable (benchmark/metric),Conditional prior baseline reported,Not applicable (benchmark/metric),Conditional prior baseline reported
+r5,Prior-baseline status,prior_baseline_status,Uniform random prior 1/116 = 0.8621%; no matched class-frequency or template-aware baseline reported,No matched prior-only baseline reported in source record,Uniform random prior 1/116 = 0.8621%; no matched class-frequency or template-aware baseline reported,No matched prior-only baseline reported in source record
+r102,Observer tier,observer_tier,A2/A3,not specified,A2/A3,not specified
+r113,Observer tier,observer_tier,A2/A3,not specified,A2/A3,not specified
+r120,Observer tier,observer_tier,A2/A3,not specified,A2/A3,not specified
+r146,Observer tier,observer_tier,A1,A4,A1,A4
+r152,Observer tier,observer_tier,A2/A3,not specified,A2/A3,not specified
+r162,Observer tier,observer_tier,A2/A3,not specified,A2/A3,not specified
+r175,Observer tier,observer_tier,A1,A4,A1,A4
+r176,Observer tier,observer_tier,A4,not specified,A4,not specified
+r181,Observer tier,observer_tier,A2/A3,not specified,A2/A3,not specified
+r182,Observer tier,observer_tier,A2/A3,not specified,A2/A3,not specified
+r187,Observer tier,observer_tier,A2/A3,not specified,A2/A3,not specified
+r189,Observer tier,observer_tier,A2,not specified,A2,not specified
+r191,Observer tier,observer_tier,A4,not specified,A4,not specified
+r194,Observer tier,observer_tier,A4,not specified,A4,not specified
+r209,Observer tier,observer_tier,A3,not specified,A3,not specified
+r211,Observer tier,observer_tier,A2/A3,not specified,A2/A3,not specified
+r212,Observer tier,observer_tier,A4,not specified,A4,not specified
+r52,Observer tier,observer_tier,A2/A3,not specified,A2/A3,not specified
+r81,Observer tier,observer_tier,A1,not specified,A1,not specified
+r82,Observer tier,observer_tier,A1,not specified,A1,not specified
+r97,Observer tier,observer_tier,A1/A4,not specified,A1/A4,not specified

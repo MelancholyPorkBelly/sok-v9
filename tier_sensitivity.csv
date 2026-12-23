@@ -1,0 +1,16 @@
+membership,n,tier,compatible,including_unresolved,unresolved
+Final,11,1,11,11,0
+Final,11,2,7,7,0
+Final,11,3,6,6,0
+Final,11,4,4,4,0
+Final,11,5,3,3,0
+Coder 2,11,1,10,11,1
+Coder 2,11,2,6,7,1
+Coder 2,11,3,6,7,1
+Coder 2,11,4,4,4,0
+Coder 2,11,5,3,3,0
+Intersection,10,1,10,10,0
+Intersection,10,2,6,6,0
+Intersection,10,3,6,6,0
+Intersection,10,4,4,4,0
+Intersection,10,5,3,3,0

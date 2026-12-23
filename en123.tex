@@ -1,0 +1,184 @@
+\begin{abstract}
+Multi-tenant large language model (LLM) services share caches, schedulers and hardware to lower inference costs. Which disclosures disappear when other tenants leave? Of 209 archival publications through December 15, 2026, 85 provide security evidence and 124 supply context. We apply a tenant-removal counterfactual to 11 core studies of indirect observation, holding workload, observer privileges and network visibility fixed. Four studies require cross-tenant cache reuse and three require co-residency on a host or accelerator. In a dedicated confidential VM on an untrusted host, four studies retain their observation prerequisites. Three of these concern network traffic and remain applicable on a trusted dedicated host. These counts measure the coverage of published evidence. Overlapping mechanisms preclude interpreting the fractions as estimates of risk. We found no matched comparison of predictions with and without a trace on the same examples given the same background knowledge. The incremental value of a trace therefore remains uncertain. We distinguish content recovery from attribution to concurrent users and organize the evidence in a five-tier deployment matrix that relates isolation choices to the conditions and costs reported in each study.
+\end{abstract}
+\begin{IEEEkeywords}
+LLM serving, side channels, tenant isolation, prefix caching, traffic analysis, privacy evaluation
+\end{IEEEkeywords}
+
+\section{Introduction}
+
+Suppose two competing firms submit prompts prefixed with the same public regulatory filing to a hosted LLM API. When the serving runtime shares KV states across organizational boundaries to skip redundant prefill computation, the second caller receives its first token noticeably sooner~\cite{r1,r2}. Although the underlying filing is public, the timing of a rival's interest in it can be commercially sensitive. Even after spotting a faster reply, however, a remote caller still faces two hurdles. It must verify that an earlier request truly populated the cache, and it must determine which customer among many possible readers triggered that hit.
+
+This example reflects a structural mismatch in production inference stacks. Serving runtimes pool memory, decoding slots, and accelerator hardware to cut cost per token, while authorization policies draw narrow boundaries between tenants. Continuous batching~\cite{r3} and chunked prefill~\cite{r7} couple waiting times across active requests. At the model layer, speculative verification~\cite{r6} and Mixture-of-Experts (MoE) routing~\cite{r5} tie compute work to input content, while encrypted streaming~\cite{r4} exposes generation progress over the wire. Whether any resulting timing or size shift constitutes a privacy breach depends on what a concrete adversary learns about a secret beyond authorized outputs and prior knowledge.
+
+Published attack metrics rarely translate directly into deployment risk because existing studies frequently blur exposure, attribution, and cost baselines. Consider exposure versus text recovery. In an autumn 2024 audit of 17 commercial APIs, Gu et al.~\cite{r9} confirmed cross-user global prefix sharing on at least one endpoint at seven providers. That audit established broad cross-user exposure, yet it did not measure how many live customer prompts an attacker could actually reconstruct. Reconstruction depends heavily on candidate priors and query budgets~\cite{r8}; even on identical complete GPT-4o responses, Li et al.~\cite{r10} found that 15.81\% of inferred outputs cleared a 0.9 semantic cosine-similarity bar while only 3.48\% matched verbatim. A parallel gap separates hardware telemetry from user attribution. Unprivileged co-resident processes and untrusted hypervisors observe very different slices of execution~\cite{r5,r11,r12}, and extracting an exact output length from a single isolated request on a partitioned GPU leaves open how to assign completion events when dozens of tenants decode concurrently~\cite{r13}.
+
+Defense overhead measurements are equally sensitive to the reference policy. Partitioning caches by user raises time to first token (TTFT) relative to open sharing~\cite{r14}, whereas selective isolation lowers latency relative to strict per-user isolation~\cite{r15}. Traffic-shaping bandwidth overhead likewise cannot be interpreted without stating whether the protected unit is a static webpage or a streamed response~\cite{r16,r17}.
+
+Prior systematizations examine privacy across the broader machine-learning lifecycle~\cite{r18}, website-fingerprinting defenses~\cite{r19}, and software-controlled inference channels~\cite{r20}. We test a stricter architectural question: if all co-tenants are removed while the victim's workload, independent host privileges, and network links remain fixed, which leakage paths disappear and which endure? Four research questions organize our synthesis:
+\begin{questions}
+\item \textbf{RQ1.} Which serving optimizations cause execution or delivery traces to vary with protected inputs or outputs, and at which system layers do those traces appear?
+\item \textbf{RQ2.} Which disclosures strictly depend on cross-tenant sharing, and how do host privileges, concurrency, and isolation boundaries govern signal visibility and user attribution?
+\item \textbf{RQ3.} How much predictive gain does a trace provide beyond authorized disclosures and realistic priors, and what statistical bounds can be extracted from published measurements?
+\item \textbf{RQ4.} Where does each mitigation intervene, and how should residual leakage and serving overhead be calibrated across reference policies and deployment tiers?
+\end{questions}
+
+\study{Contributions.}We distinguish 11 core studies from 11 studies of adjacent threats and 17 studies of transferred primitives using the tenant-removal test. We examine whether reported metrics isolate the information contributed by a trace and whether studies establish user attribution under concurrency. Finally, we connect the evidence to five deployment tiers and compare defense costs against their stated reference policies.
+
+Sections~II and~III present our corpus protocol and formal side-channel criteria. Sections~IV--VII analyze the four variation sources, Section~VIII compares defenses and performs secondary statistical calibration, Section~IX derives deployment architectures and open evaluation protocols, and Section~X concludes.
+
+\section{Literature Selection and Synthesis}
+\subsection{Corpus Construction and Evidence Coding}
+
+We began from a seed collection of 205 archival papers compiled on November 19, 2026 via keyword searches over titles and abstracts, OpenAlex bibliographic indexing, and manual scans of security, systems, architecture, and machine-learning proceedings. Three search strands guided collection: indirect timing, contention, and traffic attacks against LLM inference; serving optimizations covering prefix and semantic caching, continuous batching, speculative decoding, sparse execution, and streaming; and transferable non-LLM work in hardware isolation, statistical timing analysis, traffic shaping, and cryptographic inference whenever a concrete observer model, bound, or defense maps onto serving.
+
+After deduplicating versions by normalized title, DOI, and version-independent preprint ID, initial screening retained 138 of 250 main-conference candidates. Targeted expansion brought the working library to 200, and a second pass over earlier candidates yielded 205 records. We added four archival studies covering distributed activation inversion~\cite{r31}, cache timing~\cite{r63}, burst preemption~\cite{r85}, and embedding protection~\cite{r189}. We also included the HS3 workshop systematization by Smahi and M\"uhlberg~\cite{r20}, while dropping one workshop candidate whose full-text PDF could not be obtained. Every remaining archival record carries a verifiable publication or formal acceptance record plus a local PDF, totaling 209 formal corpus records as of December 15, 2026.
+
+We track 13 horizon signals separately (Table~\ref{tab:horizon-signals}). We selected public manuscripts available by the cutoff that examine a serving mechanism, a deployment boundary or a defense directly relevant to this review and lacked verifiable archival status in our screening. This targeted selection includes emerging evidence on speculative decoding, sparse execution and network delivery. Four studies address cache isolation and its limits (SafeKV, CachePrune, Isonomy and \emph{Where the Savings Go}). None enters the bibliography, corpus counts or agreement estimates. For SparSEEty, NDSS 2027 acceptance status was not publicly verifiable at cutoff. For Cachemir (arXiv:2602.11470), the available acceptance claim came from an author deposit.
+
+Table~\ref{tab:corpus} summarizes the 209 archival works by year, objective record type, research community, and semantically audited analytical domain. The corpus contains 200 conference proceedings papers, six journal articles, one workshop paper~\cite{r20} and two accepted papers awaiting proceedings. We count a pending paper only when a public venue program identifies it. The NeurIPS 2026 program lists \emph{Fingerprinting Inference Systems of Large Language Models} as poster~153664~\cite{r39} and \emph{LaCache} as poster~152812~\cite{r83}. Each publication belongs to one research community. A manual review assigned 248 domain labels across the 209 publications. The review distinguished hardware caches from software KV reuse, hardware isolation from private inference protocols, and network traffic from neural networks. Excluding the two pending archival papers leaves 207 records, including 83 security studies (38 attacks or audits, 42 defenses and three boundary benchmarks). The 11 core studies remain, alongside ten adjacent and 17 transferred studies.
+
+\begin{table}[t]
+\centering
+\caption{Archival corpus by bibliographic year, objective record type, research community, and semantically audited analytical domain}
+\label{tab:corpus}
+\tabform
+\begin{tabularx}{\linewidth}{@{}L{.23\linewidth}Yr@{}}
+\toprule
+\thdr{Dimension}&\thdr{Category}&\thdr{Count}\\
+\midrule
+Year&2008--2021&26\\
+&2022&10\\
+&2023&12\\
+&2024&54\\
+&2025&45\\
+&2026&61\\
+&2027 (APPT 2026, LNCS vol.~16693)&1\\
+\midrule
+Record type&Archival conference proceedings&200\\
+&Archival journals&6\\
+&Accepted conference papers (proceedings pending)&2\\
+&Workshop paper&1\\
+\midrule
+Research&Systems and architecture&76\\
+community&Security and privacy&71\\
+&Machine learning and NLP&56\\
+&Networking and web&6\\
+\midrule
+Analytical&Scheduling and input-dependent execution&86\\
+domain&State reuse and caching&60\\
+(overlap&Hardware and isolation boundaries&44\\
+allowed)&Network and streaming delivery&33\\
+&Methodology and cross-cutting scope&19\\
+&Cryptographic and private inference&6\\
+\bottomrule
+\end{tabularx}
+\tnote{Year, record-type, and community blocks each sum to 209 archival works. Year follows the volume or scheduled conference year. The sole 2027 entry is the LNCS volume for the 2026 APPT symposium~\cite{r65}. The two accepted archival conference records with proceedings pending are~\cite{r39,r83}, and the six journals are~\cite{r63,r97,r121,r196,r198,r212}. Analytical-domain counts (248 assignments) are computed from the semantic audit.}
+\end{table}
+
+Each publication receives one primary role. The 209 records comprise 39 attacks or audits, 43 defenses, 110 mechanism or performance papers, 11 benchmarks and six surveys. All 209 numbered references belong to the archival corpus. We cite 144 in substantive prose and 65 only in tables, figures or notes. The 85 security records include the first two groups and three empirical boundary benchmarks~\cite{r146,r149,r152}. All 85 appear in prose. Of the 124 contextual studies, 59 appear in prose and 65 only in displays or notes. Among attacks and audits, 11 concern indirect LLM-serving channels, 11 concern adjacent threats and 17 test mechanisms outside LLM serving. Each publication counts once per tier even when it reports multiple outcomes or shares a mechanism with another study (Appendix~C).
+
+Two coders independently rated the 209 archival records using a shared codebook. We report exact-label and normalized agreement before adjudication for six categorical fields (Table~\ref{tab:interrater}). Background labels can dominate aggregate agreement. For example, mapped attribution agreement is 93.3\% overall and 86.8\% among the original 38 attacks or audits. After label normalization, 63 field-level disagreements remained across 39 records. The initial adjudication retained Coder 1's label for all 63 cases under the prespecified workflow. We therefore do not claim symmetric consensus or third-party arbitration. Subsequent source review changed one primary role, and the final taxonomy uses the adjudicated labels.
+
+We classify studies that test assumptions on new empirical measurements as audits. Both website-fingerprinting studies~\cite{r173,r174} qualify. Ju\'arez et al.~\cite{r173} test the effects of page age, browser versions and concurrent tabs, although Coder 1 and the independent second coder initially listed the paper as a survey. Its reassignment adds one transferred audit. Secondary flags retain the defense contributions in~\cite{r30,r82} and the empirical privacy analysis in~\cite{r147} without double counting publications.
+
+The same framework covers all 209 archival papers. Variation source identifies what makes the trace input-dependent. A1 denotes a remote tenant, A2 a co-resident observer, A3 a privileged host and A4 a passive network observer. For each claim we record the protected target, trace, task unit, sharing prerequisites, attribution evidence and availability of a matched $(D,K)$ baseline. Appendix~A defines the fields and prints the security subset. The versioned CSV provides all 209 archival rows.
+
+\subsection{Relationship to Prior Systematizations}
+
+Existing reviews address adjacent layers of machine-learning privacy without resolving multi-tenant LLM serving isolation. Debenedetti et al.~\cite{r18} analyze privacy side channels across data filtering, training, and general ML deployment, whereas Mathews et al.~\cite{r19} critically evaluate website-fingerprinting defenses. Systematizations of accelerator TEEs by Wang et al.~\cite{r21}, private Transformer protocols by Chen et al.~\cite{r22}, and microarchitectural benchmarking pitfalls by Fayolle et al.~\cite{r23} inform our treatment of attestation gaps, cryptographic cost baselines, and experimental confounders.
+
+The closest prior work is the HS3 workshop SoK by Smahi and M\"uhlberg~\cite{r20}, which surveyed software-controlled inference side channels up to May 27, 2026. Their core corpus counts ten peer-reviewed studies contributing 13 coded paths (twelve attacks and one exposure audit in Sections~3.2--3.3 of~\cite{r20}), supplemented by twelve emerging studies (eleven preprints) and three boundary cases. Whereas Smahi and M\"uhlberg organize leakage paths primarily by the triggering inference decision and observation layer, we shift the organizing axis to \emph{tenant-removal counterfactuals} and \emph{defense calibration}. Specifically, we ask which paths vanish when other tenants are removed, how concurrent decoding breaks request-to-user attribution, what exact statistical bounds emerge from secondary re-analysis of published counts, and how defense overheads compare once normalized to matching protection objectives and reference policies. Table~\ref{tab:prior} summarizes these differences in analytical focus.
+
+\begin{table*}[t]
+\centering
+\caption{Comparison of analytical emphasis across related systematizations}
+\label{tab:prior}
+\tabform
+\begin{tabularx}{\textwidth}{@{}L{.14\textwidth}L{.20\textwidth}L{.20\textwidth}L{.20\textwidth}Y@{}}
+\toprule
+\textbf{Work} & \textbf{Scope / threat layer} & \textbf{Tenant-removal counterfactual} & \textbf{Attribution analysis} & \textbf{Defense calibration}\\
+\midrule
+Debenedetti et al.~\cite{r18} & Privacy side channels across the ML lifecycle & Broad lifecycle focus; tenant removal is not an organizing axis & Lifecycle observer/target splits; multi-tenant serving attribution out of scope & General ML mitigations; serving reference-policy matching not primary\\
+Mathews et al.~\cite{r19} & Website-fingerprinting defense effectiveness & Web-browsing scope; multi-tenant removal does not apply & Site/activity classification; LLM user-request linkage out of scope & Traffic-defense cost and deployability; serving latency not comparison unit\\
+Smahi and M\"uhlberg~\cite{r20} & Software-controlled LLM inference side channels & Path taxonomy by inference decision and layer; no dedicated-host test & Explicit adversary positions; concurrent batch attribution left open & Qualitative defense comparison; no reference-policy cost normalization\\
+Wang et al.~\cite{r21} & Accelerator TEE trust, isolation, and attestation & Hardware trust boundary; single-tenant serving counterfactual out of scope & Host vs.\ device trust boundaries; request attribution out of scope & Attestation and TEE stage overheads; serving baselines not normalized\\
+Chen et al.~\cite{r22} & Private Transformer inference (MPC/FHE) & Cryptographic trust models; cross-tenant serving counterfactual out of scope & Explicit protocol parties; streaming metadata attribution separate & Cryptographic cost and adversary models; TTFT and traffic leakage separate\\
+This SoK & Multi-tenant LLM serving across four variation sources & Removes other tenants while fixing workload, privileges, and links & Decouples detection, content recovery, and concurrent-user attribution & Calibrates objective, reference policy, statistical bounds, and deployment tier\\
+\bottomrule
+\end{tabularx}
+\tnote{Entries capture primary analytical focus rather than implying that prior systematizations contain no observations along adjacent axes.}
+\end{table*}
+
+\section{System Model and Side-Channel Criteria}
+
+Autoregressive LLM serving executes in two stages. A compute-heavy prefill pass processes the prompt, and a memory-bound decoding loop generates output tokens one step at a time. PagedAttention~\cite{r1} and SGLang~\cite{r2} exploit prefix locality through paged KV blocks and radix trees, while Orca~\cite{r3} schedules active requests across shared decoding steps. At cluster scale, Preble~\cite{r24} dispatches queries across distributed replicas, DistServe~\cite{r25} separates prefill from decoding pools, and Mooncake~\cite{r26} retains reusable KV blocks across tiered storage. Multiple organizations often share one model replica, yet a single enterprise may also isolate internal departments. We therefore define a \emph{tenant} strictly by the service's authorization boundary and track accounts, processes, and physical devices independently.
+
+\begin{table}[t]
+\centering
+\caption{Variables specifying a testable side-channel claim}
+\label{tab:symbols}
+\tabform
+\begin{tabularx}{\linewidth}{@{}lL{.28\linewidth}Y@{}}
+\toprule
+\thdr{Term}&\thdr{Meaning}&\thdr{Illustrative instance}\\
+\midrule
+$S$&Protected variable&Whether organization $X$ queried document $d$\\
+$A$&Observer capability&Remote tenant, co-resident process, host, or link monitor\\
+$D$&Authorized disclosures&Caller's own response or permitted total length\\
+$K$&Prior knowledge&Public template, candidate list, or domain base rates\\
+$O$&Observable trace&TTFT, cache/memory activity, or encrypted packet sizes\\
+$C$&System conditions&Model, sharing scope, load, and probing budget\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Secrets, Priors, and Incremental Information}
+
+Fix an observer $A$ operating under system and measurement conditions $C$ (Table~\ref{tab:symbols}). An indirect side channel exists when a protected input, output, or usage event $S$ perturbs execution or transmission such that the indirect trace $O$ gives $A$ information about $S$ beyond authorized disclosures $D$ and prior knowledge $K$. If a service policy already permits a network observer to see total response length, for example, evaluating a chunk-length attack asks whether the intermediate packet sequence leaks content \emph{conditional} on that total length. Under a fixed data distribution and configuration, conditional mutual information expresses this statistical dependence~\cite{r28}:
+\begin{equation}
+ I(S;O\mid D,K,C)>0 .
+ \label{eq:mi}
+\end{equation}
+
+To establish that a specific optimization causes~\eqref{eq:mi}, an experiment must hold request mix, routing, and background load constant. Measurements collected across different traffic windows easily confound cache or scheduling effects with ambient demand shifts, and any configuration detail hidden from the real adversary may stratify evaluation but must never enter the attacker's predictor.
+
+For an empirical higher-is-better metric evaluated on a fixed test split, workload, and training budget, let $m_0$ be the score using $(D,K)$ alone and $m_1$ the score with $(D,K,O)$. Their paired difference $\Delta m = m_1 - m_0$ and its uncertainty quantify how much the trace aids that predictor on that specific task, without serving as a bit-level measurement of~\eqref{eq:mi}. Uniform random guessing sets an artificially weak floor whenever prompts follow templates or skewed class frequencies, and comparing two trace-using attacks reveals only their relative order. When an existing study omits a matched $(D,K)$ baseline, we retain raw $m_1$ scores and pair them with bounded prior-sensitivity checks in Section~VIII-C; sample size and statistical power equally constrain null claims~\cite{r29}.
+
+\begin{figure*}[t]
+\centering\includegraphics[width=\textwidth]{fig1_en.pdf}
+\caption{Sources of observable variation and observer positions across an LLM serving stack. Hardware resources support both state reuse and execution; outbound agent requests branch separately. Capabilities A1--A4 can coexist within a single adversary.}
+\label{fig:model}
+\end{figure*}
+
+\subsection{Classification Unit and Threat Boundaries}
+
+We classify each testable claim by its underlying source of observable variation and record the observer's vantage point separately. A shorter TTFT triggered by a prefix hit stems from state reuse even when measured across a network, whereas chunk-size variation stems from network delivery. For MoE routing and activation sparsity~\cite{r5}, together with the horizon signal SparSEEty (arXiv:2608.02995), we record both input-dependent execution and the hardware privilege needed to observe it, and we retain multi-labels whenever an experiment couples mechanisms.
+
+Core indirect side-channel counts stay accurate only when adjacent LLM security risks are separated explicitly into three boundary classes. First, direct internal-state exposure bypasses timing or contention channels altogether. Shadow in the Cache~\cite{r30} reads plaintext KV tensors in storage or transit, distributed activation-inversion attacks~\cite{r31,r32} invert exposed intermediate tensors, and weight-obfuscation or shuffling breaks~\cite{r33,r34} recover protected internal parameters directly. Second, cache-integrity and weight-backdoor threats corrupt outputs or plant deliberate cross-query flows. Semantic cache poisoning and key collisions~\cite{r35,r36}, HijackKV response hijacking~\cite{r37}, cache-threat audits with hit-review defenses~\cite{r82}, and architectural within-batch backdoors~\cite{r38} violate integrity or rely on malicious weights. Third, stack fingerprinting narrows an adversary's configuration prior $K$ without recovering a peer's prompt indirectly. Wimbauer et al.~\cite{r39} identify the serving engine and hardware from returned plaintext text, while Xiao et al.~\cite{r40} infer model topology via external GPU electromagnetic probes. These eleven LLM-specific risks~\cite{r30,r31,r32,r33,r34,r35,r36,r37,r38,r39,r82} are coded as adjacent threats, and~\cite{r40} is coded as a transferred physical primitive.
+
+\subsection{Tenant-Removal Counterfactual and Attribution}
+
+\begin{table}[t]
+\centering
+\caption{Observer privilege tiers and conditions required for attribution}
+\label{tab:observer}
+\tabform
+\begin{tabularx}{\linewidth}{@{}L{.24\linewidth}L{.29\linewidth}Y@{}}
+\toprule
+\thdr{Observer}&\thdr{Visible trace}&\thdr{Attribution condition}\\
+\midrule
+A1 Remote tenant&Own TTFT and completion order&Reachability of shared domain; isolation from queueing noise\\
+A2 Co-resident party&CPU, GPU, or interconnect activity&Confirmed resource overlap; separation of concurrent requests\\
+A3 Privileged host&VM page faults and execution traps&Events surviving across the CVM/TEE boundary\\
+A4 Network observer&Ciphertext sizes, timing, or DNS/SNI&Visibility of target link; session-to-user linkage\\
+\bottomrule
+\end{tabularx}
+\tnote{Physical EM observation~\cite{r40} requires proximity. We use it as a transferred boundary case outside the 11 core studies and the five-tier counts.}
+\end{table}
+
+Figure~\ref{fig:model} and Table~\ref{tab:observer} separate runtime mechanism from adversary privilege. Batch membership is a scheduling relationship, hardware co-location is a placement relationship, and hypervisor access is a privilege tier. A remote API tenant can measure its own request latency without knowing which physical node serves it~\cite{r9}; conversely, two partitioned instances sharing one physical GPU may never enter the same decoding batch~\cite{r13}, and separate accelerators can still interact across a multi-GPU interconnect~\cite{r41}.
+
+To test whether multi-tenancy actually drives a disclosure, we apply a simple counterfactual. Remove all other tenants while keeping the victim's workload, the observer's independent privileges, and the network links intact. Any channel that necessarily disappears under this removal depends on cross-tenant sharing (such as cross-account prefix cache hits or shared batch scheduling). Any channel whose observation conditions persist (for instance, a network monitor reading encrypted chunks or an untrusted host faulting confidential-VM pages) survives on a dedicated physical host. Where a mechanism can run either privately or shared and an evaluation leaves deployment scope open, such as online draft-model adaptation~\cite{r143}, we mark the path deployment-dependent. Because a shared host with a dedicated GPU, a spatially partitioned GPU, and a dedicated physical host enforce markedly different boundaries, we track those isolation tiers separately throughout our synthesis.
+
+Security evaluations also need to distinguish three non-interchangeable tasks: \emph{detection} (confirming that a secret state perturbs the trace), \emph{content inference} (reconstructing tokens, fields, or intent), and \emph{attribution} (linking the inferred activity to a specific tenant or request). These tasks follow no fixed hierarchy. A gateway-level network adversary can trivially identify which client owns an encrypted stream yet struggle to recover verbatim text~\cite{r10,r42}, whereas a remote cache prober may confirm that a sensitive prompt was queried recently while remaining unable to tell which organization submitted it~\cite{r8}.

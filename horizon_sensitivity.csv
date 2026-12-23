@@ -1,0 +1,14 @@
+study,public_record,evidence,implication_and_limit
+SafeKV,https://arxiv.org/abs/2508.08438,Control,Tiers 1–2. Selective reuse changes the cost comparator.
+CachePrune,https://arxiv.org/abs/2605.23640,Control,Tiers 1–2. Fine-grained sharing depends on what is retained.
+Isonomy,https://arxiv.org/abs/2611.27596,Control,Tier 2. Throughput depends on the prefill configuration.
+Where the Savings Go,https://arxiv.org/abs/2611.20291,Limit,Tiers 1–2. Hiding hits can change the savings from reuse.
+API reseller cache study,https://arxiv.org/abs/2608.20732,Boundary,Tier 1. Resellers can extend the scope of shared state.
+Wei et al.,https://arxiv.org/abs/2411.01076,Speculation,Visible packet lengths may matter even on a dedicated host.
+Carlini and Nasr,https://arxiv.org/abs/2410.17175,Timing,Optimizations can interact. Batching alone remains unresolved.
+Yona et al.,https://arxiv.org/abs/2410.22884,Co-batching,Tier 1. MoE results depend on how requests share a batch.
+Zhang et al.,https://arxiv.org/abs/2412.15431,Timing,Length effects alone cannot establish speculative decoding.
+SparSEEty,https://arxiv.org/abs/2608.02995,Host,Tiers 3–4. Sparse execution in TDX adds conditional evidence. The joint H100 setting remains untested.
+McDonald and Bar Or,https://arxiv.org/abs/2511.03675,Network,Tier 5. Topic evidence depends on visible stream metadata.
+Soleimani et al.,https://eprint.iacr.org/2025/167,Network,Tier 5. Interactive delivery can change what is observable.
+Cachemir,https://arxiv.org/abs/2602.11470,Cost,Encrypted decoding uses a different trust and cost model.

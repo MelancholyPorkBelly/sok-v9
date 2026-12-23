@@ -1,0 +1,53 @@
+﻿field,raw_label,normalized_label
+role_in_sok,attack/audit,attack/audit
+role_in_sok,benchmark/evaluation,benchmark/evaluation
+role_in_sok,defense,defense
+role_in_sok,mechanism/performance,mechanism/performance
+role_in_sok,survey/SoK,survey/SoK
+scope_class,Adjacent LLM Security Threat,Adjacent LLM Security Threat
+scope_class,Benchmark / evaluation context,Benchmark / evaluation context
+scope_class,Core LLM-Serving Indirect Side Channel,Core LLM-Serving Indirect Side Channel
+scope_class,Defense / mitigation context,Defense / mitigation context
+scope_class,Mechanism / performance context,Mechanism / performance context
+scope_class,Survey / SoK context,Survey / SoK context
+scope_class,Survey / systematization context,Survey / SoK context
+scope_class,Transferred Non-LLM Primitive,Transferred Non-LLM Primitive
+counterfactual_verdict,Deployment-Dependent,Deployment-Dependent
+counterfactual_verdict,Not applicable (defense evaluation),Not applicable/defense
+counterfactual_verdict,Not applicable (defense study),Not applicable/defense
+counterfactual_verdict,Not applicable (mechanism/performance study),Not assessed/background
+counterfactual_verdict,Not applicable (survey/SoK),Not assessed/background
+counterfactual_verdict,Not assessed (benchmark/metric),Not assessed (benchmark/metric)
+counterfactual_verdict,Not assessed (mechanism/background),Not assessed/background
+counterfactual_verdict,Not assessed (survey/SoK),Not assessed/background
+counterfactual_verdict,Requires Cross-Tenant State or Batch Sharing,Requires Cross-Tenant State or Batch Sharing
+counterfactual_verdict,Requires Shared Accelerator,Requires Shared Accelerator
+counterfactual_verdict,Requires Shared Host / Dedicated Accelerator,Requires Shared Host / Dedicated Accelerator
+counterfactual_verdict,Requires Shared Host or Accelerator,Requires Shared Host / Dedicated Accelerator
+counterfactual_verdict,Survives Dedicated Physical Host,Survives Dedicated Physical Host
+attribution_status,Content recovery reported; open-population user attribution untested,Content recovery reported; open-population user attribution untested
+attribution_status,Content recovery reported; user attribution requires separate evidence,Content recovery reported; user attribution requires separate evidence
+attribution_status,Cross-session trait inference requires supplied session linkage; shared-gateway attribution untested,Cross-session trait inference requires supplied session linkage; shared-gateway attribution untested
+attribution_status,Illness-class inference from expert-load traces; no whole-response recovery or concurrent-user attribution established,Illness-class inference from expert-load traces; no whole-response recovery or concurrent-user attribution established
+attribution_status,Not applicable (benchmark/metric),Not applicable (benchmark/metric)
+attribution_status,Not applicable (defense study),Not applicable (defense study)
+attribution_status,Not applicable (mechanism/performance study),Not assessed/background
+attribution_status,Not assessed (background record),Not assessed/background
+attribution_status,Not established in source record,Not established in source record
+prior_baseline_status,Conditional prior baseline reported,Conditional prior baseline reported
+prior_baseline_status,No matched prior-only baseline reported in source record,No matched prior-only baseline reported in source record
+prior_baseline_status,Not applicable (benchmark/metric),Not applicable (benchmark/metric)
+prior_baseline_status,Not applicable (defense study),Not applicable (defense study)
+prior_baseline_status,Not applicable (mechanism/performance study),Not assessed/background
+prior_baseline_status,Not applicable (survey/SoK),Not applicable (survey/SoK)
+prior_baseline_status,Not assessed (background record),Not assessed/background
+prior_baseline_status,Uniform random prior 1/116 = 0.8621%; no matched class-frequency or template-aware baseline reported,Uniform random prior 1/116 = 0.8621%; no matched class-frequency or template-aware baseline reported
+observer_tier,A1,A1
+observer_tier,A1/A4,A1/A4
+observer_tier,A1/A4; A2/A3,A1/A4; A2/A3
+observer_tier,A2,A2
+observer_tier,A2/A3,A2/A3
+observer_tier,A3,A3
+observer_tier,A4,A4
+observer_tier,Physical EM,Physical EM
+observer_tier,not specified,not specified

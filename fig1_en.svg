@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1536" height="525" viewBox="0 0 512 175" role="img">
+<title>Shared resources and observation points in LLM serving</title>
+<rect x="0.5" y="0.5" width="511" height="174" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0.8"/>
+<text x="2" y="10" text-anchor="start" font-family="Calibri, Arial, sans-serif" font-size="9.0" font-weight="700" fill="#04645F">Remote request and client-visible timing  /  A1</text>
+<text x="365" y="10" text-anchor="start" font-family="Calibri, Arial, sans-serif" font-size="9.0" font-weight="700" fill="#04645F">Network visibility  /  A4</text>
+<rect x="1" y="17" width="70" height="39" fill="#F0F5F8" stroke="#B4C9D1" stroke-width="0.8"/>
+<text x="36" y="32" text-anchor="middle" font-family="Calibri, Arial, sans-serif" font-size="10.55" font-weight="700" fill="#142E43">Request</text>
+<text x="36" y="46" text-anchor="middle" font-family="Calibri, Arial, sans-serif" font-size="8.9" font-weight="400" fill="#475F70">Tenant scope</text>
+<polyline points="71,36 88,36" fill="none" stroke="#04645F" stroke-width="1.1"/>
+<polyline points="84,33.2 88,36 84,38.8" fill="none" stroke="#04645F" stroke-width="1.1"/>
+<rect x="89" y="17" width="104" height="39" fill="#EAF4F2" stroke="#69A09C" stroke-width="0.8"/>
+<text x="141" y="32" text-anchor="middle" font-family="Calibri, Arial, sans-serif" font-size="10.55" font-weight="700" fill="#04645F">State reuse</text>
+<text x="141" y="46" text-anchor="middle" font-family="Calibri, Arial, sans-serif" font-size="8.850000000000001" font-weight="400" fill="#475F70">Prefix, semantic cache</text>
+<polyline points="193,36 210,36" fill="none" stroke="#04645F" stroke-width="1.1"/>
+<polyline points="206,33.2 210,36 206,38.8" fill="none" stroke="#04645F" stroke-width="1.1"/>
+<rect x="211" y="17" width="123" height="39" fill="#EAF4F2" stroke="#69A09C" stroke-width="0.8"/>
+<text x="272.5" y="32" text-anchor="middle" font-family="Calibri, Arial, sans-serif" font-size="10.25" font-weight="700" fill="#04645F">Scheduling / execution</text>
+<text x="272.5" y="46" text-anchor="middle" font-family="Calibri, Arial, sans-serif" font-size="8.75" font-weight="400" fill="#475F70">Batching, speculation, MoE</text>
+<polyline points="334,36 364,36" fill="none" stroke="#04645F" stroke-width="1.1"/>
+<polyline points="360,33.2 364,36 360,38.8" fill="none" stroke="#04645F" stroke-width="1.1"/>
+<polyline points="349,36 349,89 364,89" fill="none" stroke="#95451F" stroke-width="1.1" stroke-dasharray="3 2"/>
+<polyline points="360,86.2 364,89 360,91.8" fill="none" stroke="#95451F" stroke-width="1.1"/>
+<rect x="365" y="17" width="146" height="39" fill="#F0F5F8" stroke="#94ADBA" stroke-width="0.8"/>
+<text x="438" y="32" text-anchor="middle" font-family="Calibri, Arial, sans-serif" font-size="10.350000000000001" font-weight="700" fill="#142E43">Client response</text>
+<text x="438" y="46" text-anchor="middle" font-family="Calibri, Arial, sans-serif" font-size="9.100000000000001" font-weight="400" fill="#475F70">Chunk sizes and timing</text>
+<rect x="365" y="70" width="146" height="38" fill="#FCF4ED" stroke="#BD9478" stroke-width="0.8"/>
+<text x="438" y="85" text-anchor="middle" font-family="Calibri, Arial, sans-serif" font-size="9.850000000000001" font-weight="700" fill="#95451F">Optional agent requests</text>
+<text x="438" y="99" text-anchor="middle" font-family="Calibri, Arial, sans-serif" font-size="9.05" font-weight="400" fill="#475F70">Domains and request order</text>
+<polyline points="141,56 141,70" fill="none" stroke="#475F70" stroke-width="1.1" stroke-dasharray="3 2"/>
+<polyline points="272.5,56 272.5,70" fill="none" stroke="#475F70" stroke-width="1.1" stroke-dasharray="3 2"/>
+<rect x="1" y="70" width="333" height="38" fill="#F0F5F8" stroke="#94ADBA" stroke-width="0.8"/>
+<text x="167.5" y="85" text-anchor="middle" font-family="Calibri, Arial, sans-serif" font-size="10.0" font-weight="700" fill="#142E43">Hardware resources and isolation boundaries  /  A2, A3</text>
+<text x="167.5" y="99" text-anchor="middle" font-family="Calibri, Arial, sans-serif" font-size="9.100000000000001" font-weight="400" fill="#475F70">GPU partitions, memory hierarchy, host-visible behavior</text>
+<polyline points="1,119 511,119" fill="none" stroke="#B4C9D1" stroke-width="1.1"/>
+<text x="2" y="134" text-anchor="start" font-family="Calibri, Arial, sans-serif" font-size="9.05" font-weight="400" fill="#142E43">A1   Remote tenant observing its own requests</text>
+<text x="255" y="134" text-anchor="start" font-family="Calibri, Arial, sans-serif" font-size="9.05" font-weight="400" fill="#142E43">A2   Co-resident process or unprivileged GPU tenant</text>
+<text x="2" y="151" text-anchor="start" font-family="Calibri, Arial, sans-serif" font-size="9.05" font-weight="400" fill="#142E43">A3   Host with privileged access</text>
+<text x="255" y="151" text-anchor="start" font-family="Calibri, Arial, sans-serif" font-size="9.05" font-weight="400" fill="#142E43">A4   Network observer on the relevant link</text>
+<text x="2" y="170" text-anchor="start" font-family="Calibri, Arial, sans-serif" font-size="8.600000000000001" font-weight="400" fill="#475F70">Solid arrows show the request path. The dashed arrow marks optional egress. Hardware supports state reuse and execution.</text>
+</svg>

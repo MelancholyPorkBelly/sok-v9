@@ -1,0 +1,285 @@
+{
+  "Clopper_Pearson": [
+    {
+      "source_key": "r9",
+      "successes": 7,
+      "n": 17,
+      "rate": 0.4117647058823529,
+      "cp95": [
+        0.18443696178394675,
+        0.6707528460532426
+      ]
+    },
+    {
+      "source_key": "r8",
+      "successes": 56,
+      "n": 180,
+      "rate": 0.3111111111111111,
+      "cp95": [
+        0.2443323897714113,
+        0.38423538434096893
+      ]
+    },
+    {
+      "source_key": "r11",
+      "successes": 287,
+      "n": 500,
+      "rate": 0.574,
+      "cp95": [
+        0.5293257673533489,
+        0.6177941867678569
+      ]
+    },
+    {
+      "source_key": "r11",
+      "successes": 316,
+      "n": 500,
+      "rate": 0.632,
+      "cp95": [
+        0.5880470747957602,
+        0.674381966038992
+      ]
+    },
+    {
+      "source_key": "r38",
+      "successes": 269,
+      "n": 663,
+      "rate": 0.4057315233785822,
+      "cp95": [
+        0.368092175485331,
+        0.44421386885441094
+      ]
+    },
+    {
+      "source_key": "r38",
+      "successes": 269,
+      "n": 630,
+      "rate": 0.42698412698412697,
+      "cp95": [
+        0.3879861917343208,
+        0.46666945271817084
+      ]
+    }
+  ],
+  "MoEcho": [
+    {
+      "condition": "Unstructured",
+      "n": 2000,
+      "correct": 1130,
+      "count_basis": "reconstructed from rounded rate",
+      "m1": 0.565,
+      "raw_wilson_ci_m1": [
+        0.5431687610798582,
+        0.5865820227735788
+      ],
+      "conditional_m0": 0.25,
+      "delta_m": 0.31499999999999995,
+      "uniform_shifted_interval": [
+        0.5345480714246859,
+        0.5779613331184065
+      ],
+      "matched_prior_only_available": false
+    },
+    {
+      "condition": "Unstructured",
+      "n": 2000,
+      "correct": 1130,
+      "count_basis": "reconstructed from rounded rate",
+      "m1": 0.565,
+      "raw_wilson_ci_m1": [
+        0.5431687610798582,
+        0.5865820227735788
+      ],
+      "conditional_m0": 0.5,
+      "delta_m": 0.06499999999999995,
+      "uniform_shifted_interval": [
+        0.5345480714246859,
+        0.5779613331184065
+      ],
+      "matched_prior_only_available": false
+    },
+    {
+      "condition": "Templated",
+      "n": 2000,
+      "correct": 1998,
+      "count_basis": "reconstructed from rounded rate",
+      "m1": 0.999,
+      "raw_wilson_ci_m1": [
+        0.9963610657309615,
+        0.9997257210823479
+      ],
+      "conditional_m0": 0.25,
+      "delta_m": 0.749,
+      "uniform_shifted_interval": [
+        0.9877403760757891,
+        0.9911050314271755
+      ],
+      "matched_prior_only_available": false
+    },
+    {
+      "condition": "Templated",
+      "n": 2000,
+      "correct": 1998,
+      "count_basis": "reconstructed from rounded rate",
+      "m1": 0.999,
+      "raw_wilson_ci_m1": [
+        0.9963610657309615,
+        0.9997257210823479
+      ],
+      "conditional_m0": 0.5,
+      "delta_m": 0.499,
+      "uniform_shifted_interval": [
+        0.9877403760757891,
+        0.9911050314271755
+      ],
+      "matched_prior_only_available": false
+    }
+  ],
+  "Pang_Figure3_isolated_curves": [
+    {
+      "model": "Llama-2-70B",
+      "shared_tokens": 1,
+      "raw_auc": 0.488,
+      "symmetric_auc": 0.512,
+      "hanley_mcneil_ci95_raw_auc": [
+        0.463,
+        0.513
+      ],
+      "null_se": 0.012913171570144958,
+      "adjusted_p": 1.0,
+      "abs_z_null": 0.93,
+      "bonferroni_significant": false
+    },
+    {
+      "model": "Llama-2-70B",
+      "shared_tokens": 2,
+      "raw_auc": 0.464,
+      "symmetric_auc": 0.536,
+      "hanley_mcneil_ci95_raw_auc": [
+        0.439,
+        0.489
+      ],
+      "null_se": 0.012913171570144958,
+      "adjusted_p": 0.053058919307106996,
+      "abs_z_null": 2.79,
+      "bonferroni_significant": false
+    },
+    {
+      "model": "Llama-2-70B",
+      "shared_tokens": 4,
+      "raw_auc": 0.365,
+      "symmetric_auc": 0.635,
+      "hanley_mcneil_ci95_raw_auc": [
+        0.341,
+        0.389
+      ],
+      "null_se": 0.012913171570144958,
+      "adjusted_p": 1.398197298528523e-24,
+      "abs_z_null": 10.45,
+      "bonferroni_significant": true
+    },
+    {
+      "model": "Llama-2-70B",
+      "shared_tokens": 8,
+      "raw_auc": 0.499,
+      "symmetric_auc": 0.501,
+      "hanley_mcneil_ci95_raw_auc": [
+        0.474,
+        0.524
+      ],
+      "null_se": 0.012913171570144958,
+      "adjusted_p": 1.0,
+      "abs_z_null": 0.08,
+      "bonferroni_significant": false
+    },
+    {
+      "model": "Llama-2-70B",
+      "shared_tokens": 16,
+      "raw_auc": 0.432,
+      "symmetric_auc": 0.568,
+      "hanley_mcneil_ci95_raw_auc": [
+        0.407,
+        0.457
+      ],
+      "null_se": 0.012913171570144958,
+      "adjusted_p": 1.394730529101929e-06,
+      "abs_z_null": 5.27,
+      "bonferroni_significant": true
+    },
+    {
+      "model": "Llama-2-13B",
+      "shared_tokens": 1,
+      "raw_auc": 0.391,
+      "symmetric_auc": 0.609,
+      "hanley_mcneil_ci95_raw_auc": [
+        0.366,
+        0.416
+      ],
+      "null_se": 0.012913171570144958,
+      "adjusted_p": 3.146510825023052e-16,
+      "abs_z_null": 8.44,
+      "bonferroni_significant": true
+    },
+    {
+      "model": "Llama-2-13B",
+      "shared_tokens": 2,
+      "raw_auc": 0.504,
+      "symmetric_auc": 0.504,
+      "hanley_mcneil_ci95_raw_auc": [
+        0.479,
+        0.529
+      ],
+      "null_se": 0.012913171570144958,
+      "adjusted_p": 1.0,
+      "abs_z_null": 0.31,
+      "bonferroni_significant": false
+    },
+    {
+      "model": "Llama-2-13B",
+      "shared_tokens": 4,
+      "raw_auc": 0.455,
+      "symmetric_auc": 0.545,
+      "hanley_mcneil_ci95_raw_auc": [
+        0.43,
+        0.48
+      ],
+      "null_se": 0.012913171570144958,
+      "adjusted_p": 0.004924794034921993,
+      "abs_z_null": 3.48,
+      "bonferroni_significant": true
+    },
+    {
+      "model": "Llama-2-13B",
+      "shared_tokens": 8,
+      "raw_auc": 0.546,
+      "symmetric_auc": 0.546,
+      "hanley_mcneil_ci95_raw_auc": [
+        0.521,
+        0.571
+      ],
+      "null_se": 0.012913171570144958,
+      "adjusted_p": 0.003676840696284012,
+      "abs_z_null": 3.56,
+      "bonferroni_significant": true
+    },
+    {
+      "model": "Llama-2-13B",
+      "shared_tokens": 16,
+      "raw_auc": 0.491,
+      "symmetric_auc": 0.509,
+      "hanley_mcneil_ci95_raw_auc": [
+        0.466,
+        0.516
+      ],
+      "null_se": 0.012913171570144958,
+      "adjusted_p": 1.0,
+      "abs_z_null": 0.7,
+      "bonferroni_significant": false
+    }
+  ],
+  "Pang_bonferroni_significant_count": 5,
+  "assumptions": {
+    "MoEcho": "m1 is reported to one decimal percent; counts reconstructed as round(n*m1), m0 is conditional sensitivity input, and no matched prior-only predictions are available for the same 2,000 traces.",
+    "Pang": "AUC values are transcribed from Figure 3(b),(d), n1=n2=1000, null SE 0.012913, Hanley-McNeil intervals for raw signed AUC, folded AUC_sym used only for magnitude/null testing, Bonferroni critical |z|=2.807."
+  }
+}

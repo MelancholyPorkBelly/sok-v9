@@ -1,0 +1,210 @@
+manuscript_ref,cite_key,security_subset,placement
+1,r1,no,prose
+2,r2,no,prose
+3,r3,no,prose
+4,r4,yes,prose
+5,r5,yes,prose
+6,r6,no,prose
+7,r7,no,prose
+8,r8,yes,prose
+9,r9,yes,prose
+10,r10,yes,prose
+11,r11,yes,prose
+12,r12,yes,prose
+13,r13,yes,prose
+14,r14,yes,prose
+15,r15,yes,prose
+16,r16,yes,prose
+17,r17,yes,prose
+18,r18,no,prose
+19,r19,no,prose
+20,r20,no,prose
+21,r21,no,prose
+22,r22,no,prose
+23,r23,no,prose
+24,r24,no,prose
+25,r25,no,prose
+26,r26,no,prose
+27,r28,no,prose
+28,r29,no,prose
+29,r30,yes,prose
+30,r31,yes,prose
+31,r32,yes,prose
+32,r33,yes,prose
+33,r34,yes,prose
+34,r35,yes,prose
+35,r36,yes,prose
+36,r37,yes,prose
+37,r38,yes,prose
+38,r39,yes,prose
+39,r40,yes,prose
+40,r41,yes,prose
+41,r42,yes,prose
+42,r43,no,prose
+43,r44,no,prose
+44,r45,no,prose
+45,r46,no,prose
+46,r47,no,display or note only
+47,r48,no,display or note only
+48,r49,no,display or note only
+49,r50,no,display or note only
+50,r51,no,display or note only
+51,r52,no,display or note only
+52,r53,no,display or note only
+53,r54,no,display or note only
+54,r55,no,display or note only
+55,r56,no,display or note only
+56,r57,no,display or note only
+57,r58,no,display or note only
+58,r59,no,display or note only
+59,r60,no,display or note only
+60,r61,no,prose
+61,r62,no,prose
+62,r63,yes,prose
+63,r65,yes,prose
+64,r66,no,prose
+65,r67,no,prose
+66,r68,no,prose
+67,r69,no,prose
+68,r70,no,prose
+69,r71,no,prose
+70,r72,no,prose
+71,r73,no,prose
+72,r74,no,display or note only
+73,r75,no,display or note only
+74,r76,no,display or note only
+75,r77,no,display or note only
+76,r78,no,display or note only
+77,r79,yes,prose
+78,r80,yes,prose
+79,r81,yes,prose
+80,r82,yes,prose
+81,r83,yes,prose
+82,r84,no,prose
+83,r85,no,prose
+84,r86,no,prose
+85,r87,no,display or note only
+86,r88,no,display or note only
+87,r89,no,display or note only
+88,r90,no,prose
+89,r91,no,prose
+90,r92,no,prose
+91,r93,no,display or note only
+92,r94,no,display or note only
+93,r95,no,display or note only
+94,r96,no,display or note only
+95,r97,no,display or note only
+96,r98,no,display or note only
+97,r99,no,display or note only
+98,r100,no,display or note only
+99,r101,no,display or note only
+100,r102,no,display or note only
+101,r103,no,prose
+102,r104,no,display or note only
+103,r105,no,display or note only
+104,r106,no,prose
+105,r107,no,display or note only
+106,r108,no,display or note only
+107,r109,no,display or note only
+108,r110,no,display or note only
+109,r111,no,display or note only
+110,r112,no,prose
+111,r113,no,prose
+112,r114,no,prose
+113,r115,no,display or note only
+114,r116,no,prose
+115,r117,no,display or note only
+116,r118,no,prose
+117,r119,no,display or note only
+118,r120,no,display or note only
+119,r121,no,display or note only
+120,r122,no,display or note only
+121,r123,no,prose
+122,r124,no,display or note only
+123,r125,no,display or note only
+124,r126,no,display or note only
+125,r127,no,display or note only
+126,r128,no,display or note only
+127,r129,no,display or note only
+128,r130,no,display or note only
+129,r131,no,display or note only
+130,r132,no,display or note only
+131,r133,no,display or note only
+132,r134,no,display or note only
+133,r135,no,display or note only
+134,r136,no,display or note only
+135,r137,no,display or note only
+136,r138,no,display or note only
+137,r139,no,prose
+138,r140,no,prose
+139,r141,no,display or note only
+140,r142,no,prose
+141,r143,no,prose
+142,r144,no,prose
+143,r145,no,prose
+144,r146,yes,prose
+145,r147,yes,prose
+146,r148,yes,prose
+147,r149,yes,prose
+148,r150,no,prose
+149,r151,yes,prose
+150,r152,yes,prose
+151,r153,yes,prose
+152,r154,yes,prose
+153,r155,no,prose
+154,r156,yes,prose
+155,r157,no,prose
+156,r158,no,display or note only
+157,r159,no,prose
+158,r160,no,display or note only
+159,r161,no,prose
+160,r162,no,prose
+161,r163,yes,prose
+162,r164,yes,prose
+163,r165,yes,prose
+164,r166,yes,prose
+165,r167,yes,prose
+166,r168,yes,prose
+167,r169,yes,prose
+168,r170,yes,prose
+169,r171,yes,prose
+170,r172,yes,prose
+171,r173,yes,prose
+172,r174,yes,prose
+173,r175,yes,prose
+174,r176,yes,prose
+175,r177,no,prose
+176,r178,yes,prose
+177,r179,yes,prose
+178,r180,yes,prose
+179,r181,yes,prose
+180,r182,yes,prose
+181,r183,yes,prose
+182,r184,yes,prose
+183,r185,yes,prose
+184,r186,yes,prose
+185,r187,yes,prose
+186,r188,yes,prose
+187,r189,yes,prose
+188,r190,yes,prose
+189,r191,no,display or note only
+190,r192,no,display or note only
+191,r193,yes,prose
+192,r194,yes,prose
+193,r195,yes,prose
+194,r196,yes,prose
+195,r197,yes,prose
+196,r198,yes,prose
+197,r199,yes,prose
+198,r200,yes,prose
+199,r201,yes,prose
+200,r202,yes,prose
+201,r203,yes,prose
+202,r204,yes,prose
+203,r205,yes,prose
+204,r206,yes,prose
+205,r207,yes,prose
+206,r208,yes,prose
+207,r209,yes,prose
+208,r211,no,prose
+209,r212,no,prose

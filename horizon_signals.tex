@@ -1,0 +1,27 @@
+\begin{apptable}
+\caption{Horizon sensitivity by study. Thirteen public manuscripts outside the archival set at December 15, 2026}
+\label{tab:horizon-signals}
+\tabform
+\begin{tabularx}{\textwidth}{@{}L{.179\textwidth}L{.169\textwidth}L{.137\textwidth}Y@{}}
+\toprule
+\thdr{Study} & \thdr{Public record} & \thdr{Evidence} & \thdr{Implication and limit for the five tiers}\\
+\midrule
+SafeKV & \href{https://arxiv.org/abs/2508.08438}{arXiv:2508.08438} & Control & Tiers 1--2. Selective reuse changes the cost comparator.\\
+CachePrune & \href{https://arxiv.org/abs/2605.23640}{arXiv:2605.23640} & Control & Tiers 1--2. Fine-grained sharing depends on what is retained.\\
+Isonomy & \href{https://arxiv.org/abs/2611.27596}{arXiv:2611.27596} & Control & Tier 2. Throughput depends on the prefill configuration.\\
+Where the Savings Go & \href{https://arxiv.org/abs/2611.20291}{arXiv:2611.20291} & Limit & Tiers 1--2. Hiding hits can change the savings from reuse.\\
+API reseller cache study & \href{https://arxiv.org/abs/2608.20732}{arXiv:2608.20732} & Boundary & Tier 1. Resellers can extend the scope of shared state.\\
+\midrule
+Wei et al. & \href{https://arxiv.org/abs/2411.01076}{arXiv:2411.01076} & Speculation & Visible packet lengths may matter even on a dedicated host.\\
+Carlini and Nasr & \href{https://arxiv.org/abs/2410.17175}{arXiv:2410.17175} & Timing & Optimizations can interact. Batching alone remains unresolved.\\
+Yona et al. & \href{https://arxiv.org/abs/2410.22884}{arXiv:2410.22884} & Co-batching & Tier 1. MoE results depend on how requests share a batch.\\
+Zhang et al. & \href{https://arxiv.org/abs/2412.15431}{arXiv:2412.15431} & Timing & Length effects alone cannot establish speculative decoding.\\
+SparSEEty & \href{https://arxiv.org/abs/2608.02995}{arXiv:2608.02995} & Host & Tiers 3--4. Sparse execution in TDX adds conditional evidence. The joint H100 setting remains untested.\\
+\midrule
+McDonald and Bar Or & \href{https://arxiv.org/abs/2511.03675}{arXiv:2511.03675} & Network & Tier 5. Topic evidence depends on visible stream metadata.\\
+Soleimani et al. & \href{https://eprint.iacr.org/2025/167}{IACR ePrint 2025/167} & Network & Tier 5. Interactive delivery can change what is observable.\\
+Cachemir & \href{https://arxiv.org/abs/2602.11470}{arXiv:2602.11470} & Cost & Encrypted decoding uses a different trust and cost model.\\
+\bottomrule
+\end{tabularx}
+\tnote{Public records inform interpretation only. Their archival status was unverified at the cutoff. No row changes the 209 publications, the 11 core studies or the agreement statistics. Cost and control studies do not count as observations of a disclosure.}
+\end{apptable}

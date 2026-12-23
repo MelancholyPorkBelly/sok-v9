@@ -1,0 +1,21 @@
+\begin{table*}[t]
+\centering
+\caption{Evidence from observation to attribution across core testable claims}
+\label{tab:evidence}
+\tabform
+\begin{tabularx}{\linewidth}{@{}L{.143\linewidth}L{.138\linewidth}L{.145\linewidth}L{.165\linewidth}L{.178\linewidth}Y@{}}
+\toprule
+\thdr{Study and target $S$}&\thdr{Observer and trace $A,O$}&\thdr{Sharing dependence}&\thdr{Prior knowledge or comparator}&\thdr{Measured result in context}&\thdr{Attribution to user or request}\\
+\midrule
+API audit~\cite{r9}, cross-account hits&A1, own latency&Requires shared cache domain&Audit accounts known; content baseline inapplicable&7/17 providers (41.2\%, CI [18.4\%, 67.1\%]) had global sharing&Endpoint identified; real customer queries unknown\\
+PromptPeek~\cite{r8}, complete prompt&A1, response timing&Requires shared prefixes&Whole-prompt task, unpaired&56 full (31.1\%, CI [24.4\%, 38.4\%]), 102 partial, 22 fail / 180&Per-prompt scoring; open-population attribution untested\\
+InputSnatch~\cite{r65}, medical query&A1, hit feedback&Requires cross-user hits&Comparator also uses timing, unpaired&Full input recovery 9.50\% (prob.\ vocab) and 12.50\% (GaussianNB)&Test items fixed; user attribution requires separate linkage\\
+MoEcho~\cite{r5}, illness class&A2 (pre-noise idealized features, Table~3)&Shared host (CPU) or GPU; features persist&Uniform guess over 116 classes (0.86\%, weak floor)&56.5\% unstructured and 99.9\% templated (see Table~\ref{tab:calibration} bounds)&Per synthetic input; multi-user batch attribution untested\\
+TDXRay~\cite{r11}, whole question&A3, tokenization trace&Host privilege survives dedicated host&Offline localization + GPT-5 nano postprocessing, unpaired&287/500 (57.4\%) and 316/500 (63.2\%) exact SQuAD recoveries&Single-victim trace given; multi-user matching untested\\
+Behind Bars~\cite{r13}, output length&A2, MIG barrier timing&Requires shared physical GPU&Target slice known, batch size one, unpaired&97.4\% exact output-length accuracy over 30--100 tokens&Single request; mapping concurrent batch lengths open\\
+Merged replies~\cite{r10}, full text&A4, ciphertext chunk sizes&Network visibility survives dedicated host&Comparators also use lengths, unpaired&15.81\% $>0.9$ semantic cosine and 3.48\% verbatim match&Target stream given; shared-gateway tenant ID untested\\
+Agent egress~\cite{r42}, user traits&A4, ordered DNS/SNI domains&External lookups survive dedicated host&Seven linked sessions, threshold 0.7, unpaired&12--14 of 32 traits (max 19) at similarity $\ge 0.7$&Session links supplied per synthetic persona\\
+\bottomrule
+\end{tabularx}
+\tnote{Sharing dependence applies to the stated observation path. Unpaired denotes absence of a matched $(D,K)$ baseline removing only trace $O$; Table~\ref{tab:calibration} provides secondary confidence intervals and prior-sensitivity bounds. The MoEcho row covers the expert-feature task in Table~3 of~\cite{r5}, distinct from its end-to-end CPU/GPU token task in Table~\ref{tab:hardware}.}
+\end{table*}

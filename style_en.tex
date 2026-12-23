@@ -1,0 +1,32 @@
+\usepackage[no-math]{fontspec}
+\setmainfont{texgyretermes}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+\usepackage{amsmath,booktabs,graphicx,array,tabularx,multirow,stfloats,cite,xcolor}
+\usepackage{flushend}
+\usepackage[unicode,hidelinks,bookmarksnumbered=true]{hyperref}
+\hypersetup{pdftitle={SoK: Side-Channel Attacks and Defenses in Multi-Tenant LLM Serving},pdflang={en-US}}
+\urlstyle{same}
+\setlength{\emergencystretch}{1.4em}
+\hyphenation{con-fi-den-ti-al-i-ty op-ti-mi-za-tion sys-tem-a-ti-za-tion re-use auto-re-gres-sive ob-serv-ers}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\newcommand{\study}[1]{\par\noindent\textbf{#1}\enspace\ignorespaces}
+\newcommand{\thdr}[1]{\textbf{#1}}
+\newcommand{\tabform}{\footnotesize\renewcommand{\arraystretch}{1.12}\setlength{\tabcolsep}{3.7pt}}
+\newcommand{\tnote}[1]{\par\vspace{3pt}\noindent\begin{minipage}{\linewidth}\footnotesize #1\end{minipage}}
+\newcommand{\insight}[3]{\par\medskip\begingroup\clubpenalty=10000\widowpenalty=10000\noindent\textbf{Insight~#1.\enspace #2.}\enspace #3\par\endgroup\smallskip}
+\newenvironment{questions}{\begin{list}{\textbullet}{\setlength{\leftmargin}{1.26em}\setlength{\topsep}{4pt}\setlength{\itemsep}{3pt}\setlength{\parsep}{0pt}\setlength{\partopsep}{0pt}}}{\end{list}}
+\renewcommand{\dbltopfraction}{.82}
+\renewcommand{\topfraction}{.82}
+\renewcommand{\textfraction}{.10}
+\raggedbottom
+\title{SoK: Side-Channel Attacks and Defenses in Multi-Tenant LLM Serving}
+\author{\IEEEauthorblockN{Anonymous Authors}}
+
+\makeatletter
+\input{agreement_summary}
+\newcommand{\disagreementrows}{\@@input disagreement_rows.tex }
+\newcommand{\agreementrows}{\@@input agreement_rows.tex }
+\newenvironment{apptable}{\par\medskip\noindent\begin{minipage}{\linewidth}\def\@captype{table}\centering}{\end{minipage}\par\medskip}
+\newcommand{\studyrows}{\@@input study_rows.tex }
+\newcommand{\tierrows}{\@@input tier_rows.tex }
+\makeatother
