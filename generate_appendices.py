@@ -14,6 +14,8 @@ REQUIRED = ['manuscript_ref', 'cite_key', 'role_in_sok', 'variation_source',
             'prior_baseline_status']
 def tex(s: object) -> str:
     s = '' if s is None else str(s)
+    if s == '--':
+        return '---'
     for a, b in [('&', r'\&'), ('%', r'\%'), ('#', r'\#'), ('_', r'\_'),
                  ('{', r'\{'), ('}', r'\}'), ('^', r'\textasciicircum{}')]:
         s = s.replace(a, b)
@@ -116,7 +118,7 @@ for i,(a,b) in enumerate(zip(cuts,cuts[1:]),1):
 \caption{Security evidence, rows %d--%d of %d. The index follows the bibliography.}
 \label{tab:master-taxonomy-%d}
 \fontsize{8}{9.25}\selectfont\setlength{\tabcolsep}{2.6pt}\renewcommand{\arraystretch}{1.12}
-\begin{tabularx}{\linewidth}{@{}rYL{.102\linewidth}cL{.077\linewidth}L{.097\linewidth}L{.10\linewidth}L{.092\linewidth}L{.055\linewidth}@{}}
+\begin{tabularx}{\linewidth}{@{}rYL{.100\linewidth}c@{\hspace{8pt}}L{.073\linewidth}L{.097\linewidth}L{.10\linewidth}L{.092\linewidth}L{.055\linewidth}@{}}
 \toprule
 \thdr{Index} & \thdr{Study} & \thdr{Scope} & \thdr{Tags} & \thdr{Source} & \thdr{Observer} & \thdr{Verdict} & \thdr{Attribution} & \thdr{Prior}\\
 \midrule"""%(a+1,b,len(security),i))

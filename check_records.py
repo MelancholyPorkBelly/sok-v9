@@ -113,15 +113,25 @@ assert Counter(int(r['n']) for r in agreement)=={n:6 for n in [209,84,38,85,39]}
 diff=read_csv('interrater_disagreements.csv'); log=read_csv('adjudication_log.csv')
 assert len(diff)==len(log)==63 and len(set(r['source_key'] for r in diff))==39
 log_by_key={(l['source_key'],l['field']):l for l in log}
+c1_verified = c2_adopted = reclassified = 0
 for d in diff:
     l=log_by_key[(d['source_key'],d['field'])]
     assert all(d[k]==l[k] for k in d if k!='field_key')
-    assert l['final_adjudicated_label']==first[l['source_key']][d['field_key']]
+    assert 'pending' not in l['evidence_locator'].lower(), l
+    assert l['final_adjudicated_label']==by_key[l['source_key']][d['field_key']], l
+    if l['source_key']=='r173' and d['field']=='Attribution status':
+        reclassified += 1
+    elif l['final_adjudicated_label']==l['coder_2_label']:
+        c2_adopted += 1
+    else:
+        assert l['final_adjudicated_label']==first[l['source_key']][d['field_key']], l
+        c1_verified += 1
+assert (c1_verified, c2_adopted, reclassified) == (54, 8, 1), (c1_verified, c2_adopted, reclassified)
 changes={(r['source_key'],r['field']):(r['original'],r['revised']) for r in read_csv('post_adjudication_changes.csv')}
 assert changes=={(k,f):(r[f],by_key[k][f]) for k,r in first.items() for f in r if r[f]!=by_key[k][f]}
-assert {k for k,f in changes}=={'r173'} and len(changes)==6
+assert {k for k,f in changes}=={'r52','r97','r102','r113','r120','r146','r162','r166','r173'} and len(changes)==14
 print('Corpus 209, security 85, audits 39, defenses 43, core 11, adjacent 11, transferred 17')
-print('Ratings 210 x 211, 209 paired. 63 adjudicated fields on 39 records. Subsequent review: r173 only.')
+print('Ratings 210 x 211, 209 paired. 63 arbitrated fields on 39 records (54 C1, 8 C2, 1 reclassified).')
 
 
 

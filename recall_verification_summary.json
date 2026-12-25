@@ -1,0 +1,48 @@
+{
+  "arxiv_boolean_audit": {
+    "queries": 4,
+    "window": "2022-01-01 to 2026-12-15",
+    "in_window_hits": 79,
+    "deduplicated_candidates": 57,
+    "eligible_main_track_archival": 7,
+    "retained_in_corpus": 7,
+    "recall_rate": 1.0,
+    "cp95": [
+      0.5904,
+      1.0
+    ],
+    "tracked_in_horizon": 6,
+    "excluded_non_archival": 17,
+    "excluded_out_of_scope": 27
+  },
+  "prior_sok_capture_recapture": {
+    "source": "Smahi and Muhlberg (HS3 2026) [20]",
+    "total_references": 43,
+    "eligible_archival_in_scope": 19,
+    "retained_in_corpus": 18,
+    "recall_all_in_scope": 0.9474,
+    "cp95_all_in_scope": [
+      0.7397,
+      0.9987
+    ],
+    "peer_reviewed_llm_sc_retained": 12,
+    "peer_reviewed_llm_sc_with_pdf": 12,
+    "cp95_with_pdf": [
+      0.7354,
+      1.0
+    ],
+    "excluded_missing_fulltext": 1,
+    "tracked_in_horizon": 8,
+    "excluded_non_archival": 5,
+    "excluded_out_of_scope": 11
+  },
+  "pooled_eligible_archival": {
+    "retained": 18,
+    "eligible_total": 19,
+    "recall": 0.9474,
+    "cp95": [
+      0.7397,
+      0.9987
+    ]
+  }
+}

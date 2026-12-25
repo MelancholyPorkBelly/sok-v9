@@ -1,0 +1,44 @@
+prior_ref_id,title_short,venue_or_identifier,disposition,matched_key,stratum
+S09,Privacy Side Channels in ML Systems,USENIX Security 2024,included_archival,r18,peer_reviewed_context
+S10,MoEcho: Mixture-of-Experts Side-Channel Attacks,ACM CCS 2025,included_archival,r5,peer_reviewed_llm_sc
+S12,I Know What You Said: Local LLM Hardware Cache,USENIX Security 2025,included_archival,r12,peer_reviewed_llm_sc
+S13,Auditing Prompt Caching in Language Model APIs,ICML 2025,included_archival,r9,peer_reviewed_llm_sc
+S14,Behind Bars: NVIDIA MIG Memory-Barrier Side Channel,USENIX Security 2026,included_archival,r13,peer_reviewed_llm_sc
+S15,TDXRay: Intel TDX Microarchitectural Side Channels,IEEE S&P 2026,included_archival,r11,peer_reviewed_llm_sc
+S18,Fast Inference from Transformers via Speculative Decoding,ICML 2023,included_archival,r6,peer_reviewed_context
+S22,Shadow in the Cache: KV-Cache Privacy Risks,NDSS 2026,included_archival,r30,peer_reviewed_llm_sc
+S25,CacheSolidarity (PrefixWall): Prefix Caching Defense,Middleware 2026,included_archival,r15,peer_reviewed_llm_sc
+S34,What Was Your Prompt? Remote Keylogging on AI Assistants,USENIX Security 2024,included_archival,r4,peer_reviewed_llm_sc
+S36,I Know What You Asked: PromptPeek KV-Cache Sharing,NDSS 2025,included_archival,r8,peer_reviewed_llm_sc
+S39,Orca: Distributed Serving for Generative Models,USENIX OSDI 2022,included_archival,r3,peer_reviewed_context
+S42,SGLang: Efficient Execution of Structured LM Programs,NeurIPS 2024,included_archival,r2,peer_reviewed_context
+S43,InputSnatch: Cache-Sharing Timing Side-Channel Attacks,APPT 2026 / LNCS 2027,included_archival,r65,peer_reviewed_llm_sc
+S05,The Early Bird Catches the Leak: LLM Timing Channels,IEEE TIFS 2025,included_archival,r63,peer_reviewed_llm_sc
+S08,Efficient Memory Side-Channel Protection for Embeddings,IEEE HPCA 2025,included_archival,r189,peer_reviewed_context
+S21,TokenFlow: Preemptive LLM Text Streaming Serving,EuroSys 2026,included_archival,r85,peer_reviewed_context
+S28,Prompt Inference Attack on Distributed LLM Inference,ACM CCS 2025,included_archival,r31,peer_reviewed_llm_sc
+S30,GhostWriter: GPU-Cache Contention on Multi-Tenant LLM,SPACE 2025 (LNCS),excluded_missing_fulltext,,regional_workshop_no_verifiable_pdf
+S04,Remote Timing Attacks on Efficient LM Inference,arXiv:2410.17175,tracked_horizon,arXiv:2410.17175,preprint_no_archival_venue
+S06,SafeKV: Selective KV-Cache Sharing,arXiv:2508.08438,tracked_horizon,arXiv:2508.08438,preprint_no_archival_venue
+S23,Whisper Leak: Side-Channel Attack on LLMs,arXiv:2511.03675,tracked_horizon,arXiv:2511.03675,preprint_no_archival_venue
+S27,Wiretapping LLMs,IACR ePrint 2025/167,tracked_horizon,IACR ePrint 2025/167,preprint_no_archival_venue
+S33,When Speculation Spills Secrets,arXiv:2411.01076,tracked_horizon,arXiv:2411.01076,preprint_no_archival_venue
+S35,CachePrune: Fine-Grained KV Cache Sharing,arXiv:2605.23640,tracked_horizon,arXiv:2605.23640,preprint_no_archival_venue
+S38,Stealing User Prompts from Mixture of Experts,arXiv:2410.22884,tracked_horizon,arXiv:2410.22884,preprint_no_archival_venue
+S40,Time Will Tell: Output Token Count Timing,arXiv:2412.15431,tracked_horizon,arXiv:2412.15431,preprint_no_archival_venue
+S01,Spill the Beans: CPU Cache Side-Channels on LLMs,arXiv:2505.00817,excluded_non_archival,,preprint_no_archival_venue
+S17,Mixtral of Experts Technical Report,arXiv:2401.04088,excluded_non_archival,,preprint_model_report
+S29,LeftoverLocals: Listening to LLM Responses via GPU Memory,arXiv:2401.16603,excluded_non_archival,,preprint_direct_memory_residue
+S32,OptiLeak,arXiv:2602.20595,excluded_non_archival,,preprint_no_archival_venue
+S41,NetEcho: Streaming Side-Channels to LLM Conversations,arXiv:2510.25472,excluded_non_archival,,preprint_no_archival_venue
+S02,GPTCache: Open-Source Semantic Cache Tool,NLP-OSS Workshop 2023,excluded_out_of_scope,,workshop_tool_demo
+S03,Systematic Evaluation of Transient Execution Attacks,USENIX Security 2019,excluded_out_of_scope,,general_cpu_transient_execution
+S07,General Hardware/ML Side-Channel Survey (Das et al.),ACM CSUR 2025,excluded_out_of_scope,,broad_non_serving_survey
+S11,Switch Transformers: Scaling to Trillion Parameter Models,JMLR 2022,excluded_out_of_scope,,foundational_model_training
+S16,Toward Efficient Inference for Mixture of Experts,NeurIPS 2024,excluded_out_of_scope,,general_moe_architecture
+S19,Survey of Microarchitectural Side Channels (Lou et al.),ACM CSUR 2021,excluded_out_of_scope,,general_cpu_survey
+S20,General AI/LLM Security Review (Luo et al.),Artificial Intelligence Review 2026,excluded_out_of_scope,,broad_llm_lifecycle_survey
+S24,General Side-Channel Overview (Munoz et al.),Computers & Security 2023,excluded_out_of_scope,,broad_non_serving_survey
+S26,Outrageously Large Neural Networks: Sparsely-Gated MoE,ICLR 2017,excluded_out_of_scope,,foundational_model_training
+S31,Attention Is All You Need,NeurIPS 2017,excluded_out_of_scope,,foundational_transformer_architecture
+S37,General LLM Security and Privacy Survey (Yao et al.),High-Confidence Computing 2024,excluded_out_of_scope,,broad_llm_lifecycle_survey

@@ -92,7 +92,8 @@ for name,digest in json.loads(text('rating_inputs.json')).items():
 data=json.loads(text('interrater_agreement_results.json'))
 assert (data['archival'],data['normalized_disagreements'],data['records_with_disagreements'])==(209,63,39)
 assert '63 field-level disagreements remained across 39 records' in intro
-assert 'all 63 cases' in intro and 'All 63 initial adjudications' in body
+assert '54 cases' in intro and 'eight cases' in intro and '54 cases' in body
+assert '7/7 (100.0\\%' in body and '18/19 (94.7\\%' in body
 assert '63 mapped disagreements' in body and '125 normalized disagreements' not in body
 assert r'\disagreementrows' in body and r'\agreementrows' in body
 assert r'\input{agreement_summary}' in text('style_en.tex')

@@ -30,7 +30,7 @@ def run():
                 shutil.copyfile(src,temp/src.name)
         env=dict(os.environ,PYTHONIOENCODING='utf-8',PYTHONOPTIMIZE='')
         for task in ['generate_appendices','interrater_agreement','secondary_calibration',
-                     'sensitivity','check_records','citation_audit','reviewer_issue_audit']:
+                     'sensitivity','recall_verification','check_records','citation_audit','reviewer_issue_audit']:
             subprocess.run([sys.executable,task+'.py'],cwd=temp,check=True,env=env)
         for file in temp.iterdir():
             saved=root/file.name

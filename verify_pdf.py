@@ -72,7 +72,8 @@ assert '209archivalrecordsand209numberedreferences' in compact
 assert '21.1%(44/209)to97.6%(204/209)' in compact and '21.0%(44/210)' not in compact
 assert 'CounterfactualverdictRaw21.10.2020.152' in compact
 assert 'Counterfactualverdict1651605' in compact and 'Total26820563' in compact
-assert 'All63initialadjudications' in compact and '125initialadjudications' not in compact
+assert 'verifiedCoder1’slabelsin54cases' in compact or 'verifiedCoder1\'slabelsin54cases' in compact
+assert '7/7(100.0%' in compact and '18/19(94.7%' in compact and '125initialadjudications' not in compact
 assert 'A1RemoteAPIA2Co-residentA3UntrustedhostA4Passivenetwork' in compact
 assert 'CuadronLafuente' in compact and '1085–1104' in compact
 assert '10.18653/2026.emnlp-main.585' in compact and '10.1007/978-3-030-25540-4_8' in compact

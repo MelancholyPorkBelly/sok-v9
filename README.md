@@ -13,8 +13,9 @@ The numbered bibliography contains 209 archival publications through December 15
 | [Bibliographic metadata](reference_metadata.csv) | Verified page ranges, publication links and source PDF lengths. |
 | [Label dictionary](interrater_codebook.csv) | Original labels and their mappings for six fields. |
 | [Rating comparison](interrater_agreement_results.csv) | Five strata, with raw and mapped pre-adjudication statistics. |
-| [Decisions](adjudication_log.csv) | 63 normalized disagreements across 39 records. All initial resolutions retained Coder 1's labels. |
-| [Source review](post_adjudication_changes.csv) | Subsequent changes for r173, separate from the original ratings. |
+| [Decisions](adjudication_log.csv) | 63 normalized disagreements across 39 records resolved via third-pass primary-PDF arbitration (54 Coder 1 verified, 8 Coder 2 adopted, 1 reclassified). |
+| [Source review](post_adjudication_changes.csv) | All 14 post-initial-coding updates across 9 records (r173 reclassification plus 8 Coder 2 adoptions). |
+| [Recall audits](recall_verification_summary.json) | Deterministic arXiv Boolean screening ([ledger](recall_audit_arxiv_queries.csv)) and 43-reference capture-recapture audit ([ledger](recall_audit_prior_sok.csv)). |
 | [Secondary analyses](secondary_calibration_results.json) | Binomial intervals, conditional scenarios and nominal ROC diagnostics. |
 
 Excluding the two NeurIPS papers pending proceedings leaves 207 publications, 83 security records and the same 11 core studies. Matched prior-only predictions were unavailable for the 2,000 MoEcho examples.

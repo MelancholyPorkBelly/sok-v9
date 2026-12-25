@@ -1,4 +1,12 @@
-﻿source_key,field,original,revised,basis
+source_key,field,original,revised,basis
+r52,observer_tier,A2/A3,not specified,"Third-pass primary-PDF arbitration: Coder 2 adopted (pure KV-offloading systems study defines no threat model or adversary tier, matching non-adversarial mechanism coding rule)"
+r97,observer_tier,A1/A4,not specified,"Third-pass primary-PDF arbitration: Coder 2 adopted (pure hybrid-cache scheduling study defines no threat model or adversary tier, matching non-adversarial mechanism coding rule)"
+r102,observer_tier,A2/A3,not specified,"Third-pass primary-PDF arbitration: Coder 2 adopted (pure GPU memory-ballooning serving study defines no threat model or adversary tier, matching non-adversarial mechanism coding rule)"
+r113,observer_tier,A2/A3,not specified,"Third-pass primary-PDF arbitration: Coder 2 adopted (pure LLM inference simulator defines no threat model or adversary tier, matching non-adversarial mechanism coding rule)"
+r120,observer_tier,A2/A3,not specified,"Third-pass primary-PDF arbitration: Coder 2 adopted (pure speculative-decoding runtime study defines no threat model or adversary tier, matching non-adversarial mechanism coding rule)"
+r146,observer_tier,A1,A4,Third-pass primary-PDF arbitration: Coder 2 adopted (Sec. IV-B & Fig. 4 specify passive Wireshark/Tcpdump TLS stream timing capture on the network; black-box client queries serve offline profiling only)
+r162,observer_tier,A2/A3,not specified,"Third-pass primary-PDF arbitration: Coder 2 adopted (pure consumer-GPU temporal multiplexing study defines no threat model or adversary tier, matching non-adversarial mechanism coding rule)"
+r166,attribution_status,Content recovery reported; user attribution requires separate evidence,Not established in source record,Third-pass primary-PDF arbitration: Coder 2 adopted (Sec. II-B & V evaluate cooperative CPU-GPU covert-channel bit rate and a synthetic 4-set LLC memorygram without victim content recovery)
 r173,role_in_sok,survey/SoK,attack/audit,"CCS 2014, pp. 263-274; PDF pp. 5-7, 9-10"
 r173,scope_class,Survey / systematization context,Transferred Non-LLM Primitive,"CCS 2014, pp. 263-274; PDF pp. 5-7, 9-10"
 r173,counterfactual_verdict,Not assessed (survey/SoK),Survives Dedicated Physical Host,"CCS 2014, pp. 263-274; PDF pp. 5-7, 9-10"
